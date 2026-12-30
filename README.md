@@ -50,7 +50,7 @@ On some 2014 Mazda 6 sold in the USA, the vehicle control module's software coul
 drives: bulletin [01-016/14](https://static.nhtsa.gov/odi/tsbs/2014/SB-10059443-0335.pdf) and service program
 [SSPA1](https://static.nhtsa.gov/odi/tsbs/2016/MC-10117762-9999.pdf). The update stops the fault coming back;
 it does not realign the radar, and Mazda asks for the aiming after it when C1A67-78 was stored. Its software
-number then ends in 44 (`GHP9-67Y10---44`): the app reads it, and mentions the update only when it is not found.
+number then ends in 44 (`GHP9-67Y10---44`). The app reads it, and mentions the update unless it finds 44 or higher.
 The car above had it, installed by its owner with FORScan, and its aiming was still refused: that refusal is what this app gets past.
 
 ## What the app will not do

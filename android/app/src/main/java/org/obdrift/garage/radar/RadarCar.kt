@@ -41,11 +41,15 @@ data class Radar(val hardware: String?, val software: String?, val codes: List<S
     val isMazda: Boolean get() = listOfNotNull(hardware, software).any { MAZDA_RADAR.containsMatchIn(it) }
     /** The one module a full calibration was seen passing on (2026-12-29). */
     val isProven: Boolean get() = hardware?.startsWith("GHP9-67Y1X") == true
-    /** Mazda's update against C1A67-78 on long drives is in: bulletin 01-016/14 checks it by the 44 at the end. */
-    val hasUpdate: Boolean get() = software?.let { it.startsWith("GHP9-67Y10") && it.endsWith("44") } == true
+    /** Mazda's update against C1A67-78 on long drives is in: bulletin 01-016/14 checks it by the 44 at the end,
+     * and says that later versions hold the earlier ones. */
+    val hasUpdate: Boolean get() = (software?.let { UPDATED.find(it) }?.groupValues?.get(1)?.toIntOrNull() ?: 0) >= 44
     val axisFault: Boolean get() = codes.orEmpty().any { it.startsWith("C1A67") && it !in stored }
 
-    private companion object { val MAZDA_RADAR = Regex("^[A-Z0-9]{4}-67Y") }
+    private companion object {
+        val MAZDA_RADAR = Regex("^[A-Z0-9]{4}-67Y")
+        val UPDATED = Regex("^GHP9-67Y10-+(\\d+)$")
+    }
 }
 
 /** null: the car did not say. */

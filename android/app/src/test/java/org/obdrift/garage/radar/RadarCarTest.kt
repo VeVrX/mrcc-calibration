@@ -80,6 +80,8 @@ class RadarCarTest {
         assertFalse(r.copy(hardware = "KD49-67Y1X", software = null).isProven)
         assertTrue(r.hasUpdate)
         assertFalse(r.copy(software = "GHP9-67Y10---43").hasUpdate)
+        assertTrue(r.copy(software = "GHP9-67Y10---45").hasUpdate)
+        assertFalse(r.copy(software = "KD49-67Y10---44").hasUpdate)
         assertFalse(r.copy(software = null).hasUpdate)
     }
 
