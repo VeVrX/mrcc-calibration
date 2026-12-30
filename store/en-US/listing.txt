@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Realign a Mazda front radar stuck on code C1A67-78. Free and open source.
+
+FULL DESCRIPTION
+Does your Mazda's cruise control radar report C1A67-78, and does every tool refuse to start the calibration?
+
+The code comes back right after it is cleared, and it blocks the start. Tools that wait 15 seconds come too late. MRCC Calibration clears the radar's codes and starts the radar's own calibration at once.
+
+WHAT IT DOES
+• Reads the radar's part numbers and fault codes
+• Starts the radar's initialisation and its calibration (aiming)
+• Direct mode for a radar stuck on C1A67-78, standard mode for the others
+• Shows how to place the reflector, step by step, in metres or in feet
+• Explains the failure codes and what to check
+• Demo without a car
+
+WHAT YOU NEED
+• A Mazda with a first-generation front radar
+• An OBD adapter: tried on a car with OBDLink MX, CX and EX (USB cable)
+• A radar reflector, placed as your workshop manual says. Without it, no calibration.
+
+EXPERIMENTAL
+A full calibration has passed on one car so far: a 2014 Mazda 6 2.2D, radar GHP9-67Y1X. Other radars may answer differently.
+This radar also serves the emergency braking: badly aligned, it may brake late or for nothing. Use at your own risk.
+
+PRIVATE
+No account, no ads, no Internet permission. The logs stay on your phone unless you share them.
+
+Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Independent tool, not affiliated with or approved by Mazda. Mazda is a trademark of its owner. By the makers of OBDrift.

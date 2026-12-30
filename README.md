@@ -62,6 +62,10 @@ cd android
 
 "Look around without a car" in the app runs on a simulated radar.
 
+## Privacy
+
+No Internet permission, nothing collected: see [PRIVACY.md](PRIVACY.md).
+
 ## Licence
 
 GNU AGPL v3 only, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The OBDrift name and logo are not

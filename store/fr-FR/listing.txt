@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Réaligne un radar avant Mazda bloqué sur le code C1A67-78. Gratuit, open source.
+
+FULL DESCRIPTION
+Le radar de régulateur de votre Mazda affiche C1A67-78, et tous les outils refusent de lancer la calibration ?
+
+Le code revient juste après l'effacement et bloque le lancement. Les outils qui attendent 15 secondes arrivent trop tard. MRCC Calibration efface les codes du radar et lance aussitôt la calibration du radar lui-même.
+
+CE QUE FAIT L'APPLI
+• Lit les références et les codes défaut du radar
+• Lance l'initialisation du radar et sa calibration (aiming)
+• Mode direct pour un radar bloqué sur C1A67-78, mode standard pour les autres
+• Montre comment placer le réflecteur, étape par étape, en mètres ou en pieds
+• Explique les codes d'échec et quoi vérifier
+• Démo sans voiture
+
+CE QU'IL VOUS FAUT
+• Une Mazda avec un radar avant de première génération
+• Un adaptateur OBD : essayé en voiture avec les OBDLink MX, CX et EX (câble USB)
+• Un réflecteur radar, placé comme le dit votre manuel d'atelier. Sans lui, pas de calibration.
+
+EXPÉRIMENTAL
+Une calibration complète a réussi sur une seule voiture pour l'instant : une Mazda 6 2.2D de 2014, radar GHP9-67Y1X. D'autres radars peuvent répondre autrement.
+Ce radar sert aussi au freinage d'urgence : mal aligné, il peut freiner trop tard ou sans raison. À vos risques.
+
+PRIVÉ
+Pas de compte, pas de publicité, pas d'accès à Internet. Les journaux restent sur votre téléphone, sauf si vous les partagez.
+
+Open source (AGPL-3.0) : https://github.com/VeVrX/mrcc-calibration
+
+Outil indépendant, sans lien avec Mazda ni approbation de sa part. Mazda est une marque de son propriétaire. Par les créateurs d'OBDrift.
