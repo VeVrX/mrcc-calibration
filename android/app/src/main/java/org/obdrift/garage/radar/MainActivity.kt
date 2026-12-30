@@ -20,6 +20,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.core.content.ContextCompat
+import org.obdrift.garage.radar.link.virtualAdapter
 import org.obdrift.garage.radar.ui.Host
 import org.obdrift.garage.radar.ui.RadarApp
 import org.obdrift.garage.radar.ui.RadarTheme
@@ -44,6 +45,7 @@ class MainActivity : ComponentActivity(), Host {
         Units.load(this)
         enableEdgeToEdge()
         setContent { RadarTheme { RadarApp(model, this) } }
+        if (savedInstanceState == null) virtualAdapter(intent)?.let(model::connect)
     }
 
     override fun onStart() {

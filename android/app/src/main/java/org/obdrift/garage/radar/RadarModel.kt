@@ -22,10 +22,11 @@ import org.obdrift.garage.radar.link.BleElmTransport
 import org.obdrift.garage.radar.link.ClassicElmTransport
 import org.obdrift.garage.radar.link.ElmTransport
 import org.obdrift.garage.radar.link.UsbElmTransport
+import org.obdrift.garage.radar.link.virtualLink
 import java.io.File
 
 data class Adapter(val name: String, val kind: Kind, val device: BluetoothDevice? = null, val usb: UsbSerialDriver? = null) {
-    enum class Kind { USB, CLASSIC, BLE, DEMO }
+    enum class Kind { USB, CLASSIC, BLE, DEMO, VIRTUAL }
 }
 
 enum class Step { CONNECT, RADAR, PREPARE, RUN, RESULT }
@@ -122,6 +123,7 @@ class RadarModel(app: Application) : AndroidViewModel(app) {
             Adapter.Kind.USB -> UsbElmTransport(getApplication(), a.usb!!)
             Adapter.Kind.CLASSIC -> ClassicElmTransport(a.device!!)
             Adapter.Kind.BLE -> BleElmTransport(getApplication(), a.device!!)
+            Adapter.Kind.VIRTUAL -> virtualLink(a.name)
         }
         link = t
         try {

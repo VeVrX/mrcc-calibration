@@ -33,6 +33,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.obdrift.garage.radar.Adapter
 import org.obdrift.garage.radar.R
+import org.obdrift.garage.radar.link.virtualCars
 import org.obdrift.garage.radar.RadarModel
 import org.obdrift.garage.radar.Trouble
 import org.obdrift.garage.radar.link.Adapters
@@ -87,6 +88,7 @@ internal fun ColumnScope.Connect(m: RadarModel, host: Host) {
     if (guide) GuideSheet { guide = false }
     val demoName = stringResource(R.string.demo_name)
     PlainButton(stringResource(R.string.demo)) { m.connect(Adapter(demoName, Adapter.Kind.DEMO)) }
+    for ((label, car) in virtualCars) PlainButton(label) { m.connect(car) }
     if (m.lastLog != null) Text(stringResource(R.string.share_log),
         Modifier.fillMaxWidth().padding(top = 6.dp).clickable(role = Role.Button, onClick = host::shareLog).padding(vertical = 12.dp),
         ink.accent, style = Type.Note, textAlign = TextAlign.Center)
