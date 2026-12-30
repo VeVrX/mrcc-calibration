@@ -4,6 +4,9 @@ A free Android app that starts the front radar's own initialisation and
 calibration (aiming) on Mazdas with a first-generation cruise control radar, including
 when the radar reports a deviated axis (`C1A67-78`) and the usual tools are refused.
 
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=org.obdrift.garage.radar)** (the page opens
+once Google has approved the app).
+
 Independent tool, not affiliated with Mazda. No warranty.
 
 ## Safety
