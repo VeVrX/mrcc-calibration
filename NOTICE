@@ -1,0 +1,19 @@
+OBDrift Garage: MRCC Calibration
+Copyright 2026 HDT Software Ltd. and the OBDrift contributors
+
+Free software under the GNU Affero General Public License, version 3 only
+(LICENSE). Distributed without any warranty.
+
+The Bluetooth adapter code (link/) comes from OBDrift, same licence.
+
+USB serial drivers: usb-serial-for-android, Copyright 2011-2013 Google Inc.,
+2013 Mike Wakerly (https://github.com/mik3y/usb-serial-for-android), MIT License.
+
+Font: Familjen Grotesk, Copyright 2021 The Familjen Grotesk Project Authors
+(https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font License 1.1.
+
+Independent tool, not affiliated with or endorsed by Mazda. Mazda is a
+trademark of its owner, named only to say which cars the tool is for.
+
+The name OBDrift and its logo (android/app/src/main/res/drawable/obdrift_logo.xml) are not
+licensed with the code: a changed version must remove or replace them.
