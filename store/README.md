@@ -22,6 +22,7 @@ Build: `cd android && ./gradlew bundleRelease`, signed only when `android/keysto
 (never committed). Raise `versionCode` before each upload.
 
 Send to Play: `python tools/play_files.py`, then `./gradlew publishReleaseBundle` (internal test) or
-`./gradlew publishReleaseListing` (texts and pictures in every language).
+`./gradlew publishReleaseListing --rerun` (texts and pictures in every language; without `--rerun` it skips what an
+earlier refused attempt had sent). A new language: once with `play_files.py --texts`, then again with the pictures.
 
 Start with the internal test: the USB cable, then a calibration, on the version installed from Play.

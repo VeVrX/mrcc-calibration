@@ -1,5 +1,7 @@
-"""Lays store/ out as Gradle Play Publisher wants it (android/app/src/main/play, not committed): python tools/play_files.py"""
-import re, shutil
+"""Lays store/ out as Gradle Play Publisher wants it (android/app/src/main/play, not committed): python tools/play_files.py
+
+--texts leaves the pictures out: a new language needs its texts sent first."""
+import re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,6 +15,7 @@ def text(path, value):
 
 
 def picture(source, folder, name):
+    if "--texts" in sys.argv: return
     (folder / "graphics" / name).mkdir(parents=True, exist_ok=True)
     shutil.copy(source, folder / "graphics" / name)
 
