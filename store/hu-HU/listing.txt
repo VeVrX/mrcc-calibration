@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+A C1A67-78 kódon elakadt Mazda első radar beállítása. Ingyenes, nyílt forrású.
+
+FULL DESCRIPTION
+A Mazdája tempomatradarja C1A67-78 hibát jelez, és egyetlen eszköz sem hajlandó elindítani a kalibrálást?
+
+A kód a törlés után azonnal visszatér, és megakadályozza az indítást. A 15 másodpercet váró eszközök elkésnek. Az MRCC Calibration törli a radar kódjait, és azonnal elindítja a radar saját kalibrálását.
+
+MIT TUD
+• Kiolvassa a radar alkatrészszámait és hibakódjait
+• Elindítja a radar inicializálását és kalibrálását (célzás)
+• Közvetlen mód a C1A67-78 kódon elakadt radarhoz, normál mód a többihez
+• Lépésről lépésre megmutatja a reflektor elhelyezését, méterben vagy lábban
+• Elmagyarázza a sikertelenség kódjait és a teendőket
+• Demó autó nélkül
+
+MI KELL HOZZÁ
+• Első generációs első radarral szerelt Mazda
+• OBD-adapter: autón kipróbálva az OBDLink MX, CX és EX (USB-kábel)
+• Radarreflektor, a javítási kézikönyv szerint elhelyezve. Nélküle nincs kalibrálás.
+
+KÍSÉRLETI
+Teljes kalibrálás eddig egyetlen autón sikerült: 2014-es Mazda 6 2.2D, radar: GHP9-67Y1X. Más radarok másként válaszolhatnak.
+Ez a radar a vészfékezést is szolgálja: rosszul beállítva későn vagy indokolatlanul fékezhet. Saját felelősségére használja.
+
+ADATVÉDELEM
+Nincs fiók, nincs internetengedély. A naplók a telefonján maradnak, hacsak meg nem osztja őket.
+
+Nyílt forráskód (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Független eszköz, nem áll kapcsolatban a Mazdával, és a Mazda nem hagyta jóvá. A Mazda a tulajdonosa védjegye. Az OBDrift készítőitől.

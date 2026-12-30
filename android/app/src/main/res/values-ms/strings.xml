@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Log MRCC Calibration</string>
+    <string name="intro">Melaraskan semula radar hadapan Mazda yang tersekat pada kod C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Dikuasakan oleh OBDrift</string>
+    <string name="demo_banner">DEMO: tiada kereta disambungkan</string>
+    <string name="demo_name">Kereta demo</string>
+    <string name="demo">Terokai tanpa kereta</string>
+    <string name="connecting">Menyambung ke kereta…</string>
+    <string name="searching">Mencari…</string>
+    <string name="share_log">Kongsi log terakhir</string>
+    <string name="safety">Sebelum anda mula</string>
+    <string name="safety_note">Alat percubaan. Radar ini juga membrek semasa kecemasan: jika tersalah jajar, ia mungkin membrek lewat atau tanpa sebab.</string>
+    <string name="not_mazda">Alat bebas, tidak bergabung dengan Mazda. Tiada waranti: guna atas risiko anda sendiri. Kami tidak bertanggungjawab atas sebarang kerosakan.</string>
+    <string name="trouble_no_link">Penyesuai tidak menjawab. Pastikan ia dipasang dan tiada aplikasi lain menggunakannya.</string>
+    <string name="trouble_lost">Sambungan ke penyesuai terputus. Sambung semula.</string>
+    <string name="trouble_unfit">Penyesuai ini menolak arahan yang diperlukan radar. Tiruan ELM327 murah selalu begitu: cuba penyesuai lain.</string>
+    <string name="trouble_no_radar">Kereta menjawab, tetapi tiada radar menjawab. Pastikan suis pencucuh dihidupkan. Kereta ini mungkin tiada radar hadapan, atau radarnya daripada generasi lain.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Paksi radar tersasar</string>
+    <string name="radar_fault_note">Radar minta dihalakan semula.</string>
+    <string name="radar_ok">Tiada kerosakan paksi</string>
+    <string name="radar_ok_note">Radar tidak meminta penentukuran. Lakukannya hanya jika radar pernah ditanggalkan, diganti atau terlanggar.</string>
+    <string name="radar_other">Radar tidak dikenali aplikasi</string>
+    <string name="radar_other_note">Nombor alat gantinya bukan milik radar Mazda, jadi tiada apa akan dihantar kepadanya.</string>
+    <string name="part">Nombor alat ganti</string>
+    <string name="part_proven">Pernah ditentukur dengan kaedah aplikasi ini</string>
+    <string name="part_unproven">Belum dicuba dengan kaedah ini</string>
+    <string name="codes">Kod kerosakan</string>
+    <string name="none">tiada</string>
+    <string name="car">Kereta</string>
+    <string name="engine">Kelajuan enjin</string>
+    <string name="engine_note">rpm, mesti 0</string>
+    <string name="speed">Kelajuan</string>
+    <string name="battery">Bekalan kuasa radar</string>
+    <string name="battery_weak">rendah: sambungkan pengecas</string>
+    <string name="block_moving">Kereta sedang bergerak.</string>
+    <string name="block_engine">Matikan enjin dan hidupkan semula suis pencucuh.</string>
+    <string name="block_unknown">Kereta tidak memberikan kelajuan enjin, kelajuan atau voltannya. Tanpanya tiada apa dimulakan.</string>
+    <string name="block_battery">Bateri terlalu lemah. Sambungkan pengecas.</string>
+    <string name="mode">Cara memulakan</string>
+    <string name="mode_standard">Mod standard</string>
+    <string name="mode_standard_note">Menunggu 15 saat, kemudian bermula, seperti alat pengilang. Tidak memadam apa-apa.</string>
+    <string name="mode_direct">Mod terus</string>
+    <string name="mode_direct_note">Memadam kod radar dan bermula serta-merta. Untuk radar yang penentukurannya gagal dengan “conditions not met” kerana C1A67-78 asyik muncul semula.</string>
+    <string name="what">Apa yang perlu dibuat</string>
+    <string name="aim">Tentukur radar (penghalaan)</string>
+    <string name="aim_note">Mengukur reflektor di hadapan kereta dan menyimpan paksi baharu.</string>
+    <string name="init">Inisialisasi radar</string>
+    <string name="init_note">Rutin “System Initialize” radar, seperti dalam alat pengilang. Ia tidak menggantikan penentukuran.</string>
+    <string name="recheck">Baca semula</string>
+    <string name="reading">Membaca…</string>
+    <string name="prepare_aim">Letakkan reflektor</string>
+    <string name="prepare_init">Inisialisasi radar</string>
+    <string name="prepare_aim_note">Jangan tergesa-gesa: radar menyimpan arah ia melihat reflektor.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Sasaran dilihat pada</string>
+    <string name="target_none">Tiada sasaran</string>
+    <string name="target_angle">sudut %1$s°</string>
+    <string name="target_none_note">Radar tidak nampak apa-apa di hadapannya. Tanpa sasaran, penentukuran gagal (kod 7 pada kereta ujian).</string>
+    <string name="checklist">Periksa sendiri perkara ini</string>
+    <string name="check_engine">Suis pencucuh dihidupkan, enjin dimatikan</string>
+    <string name="check_brake">Kotak gear pada P atau neutral, brek parkir ditarik</string>
+    <string name="check_doors">Pintu dan bonet ditutup, tiada sesiapa di dalam kereta atau menyentuhnya</string>
+    <string name="check_target">Reflektor sudah dipasang, diukur dan rata</string>
+    <string name="check_clear">Tiada benda lain di kawasan lapang, terutama logam</string>
+    <string name="check_erase">Saya bersetuju kod kerosakan radar dipadam</string>
+    <string name="check_unproven">Saya tahu kaedah ini belum dicuba pada radar saya</string>
+    <string name="start_aim">Mulakan penentukuran</string>
+    <string name="start_init">Mulakan inisialisasi</string>
+    <string name="back">Kembali</string>
+    <string name="resting">Menunggu %1$d s</string>
+    <string name="starting">Memulakan…</string>
+    <string name="running_aim">Radar sedang mengukur…</string>
+    <string name="running_init">Radar sedang diinisialisasi…</string>
+    <string name="running_note">Jangan sentuh kereta, sasaran atau suis pencucuh. Ini boleh mengambil masa seminit.</string>
+    <string name="passed_aim">Penentukuran berjaya</string>
+    <string name="passed_aim_note">Radar menerima paksi baharunya.</string>
+    <string name="passed_init">Inisialisasi berjaya</string>
+    <string name="passed_init_note">Radar mungkin masih perlu ditentukur: baca semula.</string>
+    <string name="next">Pastikan ia kekal</string>
+    <string name="next_steps">1. Matikan suis pencucuh sekurang-kurangnya 15 saat.\n2. Hidupkan semula, enjin dimatikan.\n3. Sambung semula: C1A67-78 mesti sudah hilang.</string>
+    <string name="drive_carefully">Pada pemanduan pertama, jaga jarak dan bersedia untuk membrek sendiri.</string>
+    <string name="failed">Tidak berjaya: kod radar %1$d</string>
+    <string name="failed_init_note">Radar menjalankan inisialisasi tetapi tidak menyiapkannya. Baca radar semula sebelum mencuba lagi.</string>
+    <string name="refused">Radar enggan memulakan</string>
+    <string name="refused_standard_note">Jawapan %1$s. Ini berlaku apabila C1A67-78 asyik muncul semula. Cuba mod terus.</string>
+    <string name="refused_direct_note">Jawapan %1$s. Periksa suis pencucuh, kotak gear dan bateri, kemudian cuba lagi.</string>
+    <string name="try_direct">Cuba mod terus</string>
+    <string name="blocked">Tidak dimulakan</string>
+    <string name="no_result">Keputusan tidak diketahui</string>
+    <string name="no_result_note">Radar telah bermula tetapi keputusannya tidak pernah sampai. Matikan dan hidupkan suis pencucuh, sambung semula dan baca kodnya. Jangan bergantung pada brek kecemasan sehingga itu.</string>
+    <string name="no_answer">Radar berhenti menjawab</string>
+    <string name="no_answer_note">Rutin tidak dimulakan. Periksa suis pencucuh dan penyesuai, kemudian cuba lagi.</string>
+    <string name="again">Cuba lagi</string>
+    <string name="back_to_radar">Kembali ke radar</string>
+    <string name="get_obdrift">Lihat aplikasi</string>
+    <string name="usb">Kabel USB</string>
+    <string name="usb_none">Tiada kabel dipasang. Kabel OBDLink EX, ELS27 dan ELM327 lain disambung ke port USB telefon, dengan penyesuai OTG jika perlu.</string>
+    <string name="paired">Penyesuai berpasangan (Bluetooth Classic)</string>
+    <string name="paired_none">Belum ada yang dipasangkan. Pasangkan penyesuai dalam tetapan Bluetooth dahulu (OBDLink MX: tekan butangnya).</string>
+    <string name="pair_new">Pasangkan penyesuai baharu dalam tetapan Bluetooth</string>
+    <string name="ble">Penyesuai Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Cari semula</string>
+    <string name="bluetooth_why">Aplikasi memerlukan kebenaran Peranti berdekatan untuk berhubung dengan penyesuai Bluetooth. Ia hanya menyambung kepada yang anda pilih.</string>
+    <string name="bluetooth_allow">Benarkan Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth dimatikan.</string>
+    <string name="bluetooth_settings">Buka tetapan Bluetooth</string>
+    <string name="which">Penyesuai mana yang berfungsi?</string>
+    <string name="which_show">Tunjukkan senarai</string>
+    <string name="which_hide">Sembunyikan senarai</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic atau LE</string>
+    <string name="link_usb">Kabel USB</string>
+    <string name="status_tested">Diuji</string>
+    <string name="status_expected">Sepatutnya berfungsi</string>
+    <string name="status_clone">Tiruan berbeza-beza</string>
+    <string name="status_unsupported">Hanya berfungsi dengan aplikasi pembuatnya</string>
+    <string name="choose">Pilih penyesuai OBD anda</string>
+    <string name="ble_note">Jangan pasangkan ini dalam tetapan Android: pilih penyesuai anda di sini.</string>
+    <plurals name="others">
+        <item quantity="other">%d peranti lain</item>
+    </plurals>
+    <string name="software">Perisian dan penentukuran</string>
+    <string name="not_read">tidak dibaca</string>
+    <string name="radar_unread">Kod kerosakan tidak dibaca</string>
+    <string name="radar_unread_note">Radar menjawab, tetapi tidak menyenaraikan kodnya. Baca semula.</string>
+    <string name="mode_direct_warning">Ini bukan prosedur standard pengilang.</string>
+    <string name="live">Apa yang radar nampak</string>
+    <string name="live_note">Alihkan reflektor hanya jika ukuran anda salah: garis tengah kereta yang menentukan, bukan titik itu.</string>
+    <string name="guide_source">Untuk Mazda dengan radar hadapan generasi pertama. Jika manual bengkel anda memberikan ketinggian lain, gunakan yang itu.</string>
+    <string name="trouble_shared">Aplikasi lain sedang menggunakan penyesuai ini, dan jawapannya bercampur. Paksa henti aplikasi OBD lain (OBDrift juga), cabut penyesuai selama 5 saat, kemudian sambung semula.</string>
+    <string name="see_guide">Cara meletakkan reflektor</string>
+    <string name="obdrift_pitch">Mempelajari apa yang normal bagi kereta anda, dan memberitahu apabila ia menyimpang.</string>
+    <string name="guide_place">Pilih tempat</string>
+    <string name="guide_ground">Periksa lantai</string>
+    <string name="guide_car">Sediakan kereta</string>
+    <string name="guide_marks">Tandakan titik A dan B</string>
+    <string name="guide_line">Tarik garisan, tandakan titik C</string>
+    <string name="guide_stand">Dirikan reflektor di atas titik C</string>
+    <string name="guide_last">Sebelum memulakan penentukuran</string>
+    <string name="picture_place">Dari atas, ruang yang perlu dikosongkan bermula di lambang dan melebar hingga {4m} pada jarak {5m}, sehingga {8m} ke hadapan. Dari sisi, ia mencapai ketinggian {1.2m} pada jarak {8m}.</string>
+    <string name="ground_level">Aras sama</string>
+    <string name="ground_step">Ada anak tangga</string>
+    <string name="ground_slope">Ada cerun</string>
+    <string name="picture_marks">Kereta dari sisi: tali ladung tergantung dari lambang hadapan ke titik A di lantai, satu lagi dari lambang belakang ke titik B.</string>
+    <string name="guide_picture">Dilihat dari atas: satu garisan dari titik B di belakang kereta melalui titik A di bawah lambang hadapan ke titik C, {5m} di hadapan.</string>
+    <string name="picture_stand">Reflektor pada tripod yang rata, {710mm} di atas lantai, bahagian terbukanya menghadap kereta, dengan tali ladung ke titik C.</string>
+    <string name="to_the_car">kereta</string>
+    <string name="see_all_steps">Lihat keseluruhan prosedur</string>
+    <string name="codes_title">Jika penentukuran gagal</string>
+    <string name="codes_note">Radar memberikan kod. Ini penjelasan manual bengkel bagi setiap satu:</string>
+    <string name="code_row">Kod %1$d: %2$s</string>
+    <string name="causes">Punca yang mungkin</string>
+    <string name="checks">Apa yang perlu diperiksa</string>
+    <string name="code_again">Jika ia muncul semula walaupun semuanya betul, radar, pendakapnya atau modul kawalan kenderaan mungkin rosak: baca kod kerosakannya.</string>
+    <string name="code_1">reflektor di kedudukan yang salah</string>
+    <string name="code_2">reflektor pada sudut yang salah</string>
+    <string name="code_3">beberapa sasaran</string>
+    <string name="code_4">sasaran bergerak</string>
+    <string name="code_5">tiada sasaran</string>
+    <string name="code_7">kereta belum sedia</string>
+    <string name="code_8">keputusan tidak disimpan</string>
+    <string name="failed_note">Kod ini tiada dalam jadual manual bengkel. Periksa kedudukan reflektor, alihkan objek logam lain, dan jangan biarkan sesiapa menyentuh kereta.</string>
+    <string-array name="guide_place_steps">
+        <item>Kosongkan {8m} di hadapan kereta, selebar {4m}.</item>
+        <item>Tiada apa-apa dalam ruang berwarna, sama ada logam atau plastik: pada jarak {8m}, lapang sehingga ketinggian {1.2m}.</item>
+        <item>Bekerja pada suhu antara {-30} dan {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Kereta dan reflektor berdiri di atas lantai rata yang sama.</item>
+        <item>Kecerunan tidak lebih daripada 1°, dari depan ke belakang dan dari sisi ke sisi.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Kosongkan ruang penumpang dan but.</item>
+        <item>Laraskan tekanan tayar mengikut spesifikasi.</item>
+        <item>Bersihkan lambang hadapan dan permukaan radar. Tiada apa-apa boleh dilekatkan padanya, terutama logam.</item>
+        <item>Bekalan kuasa radar antara 9.5 dan 15.5 V: pasang pengecas jika bateri lemah.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Hadapan: gantung tali ladung di tengah lambang dan tandakan titik A di lantai.</item>
+        <item>Belakang: buat perkara sama di tengah lambang dan tandakan titik B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Ikat tali pada titik B, tegangkan ke hadapan, dan gerakkan hujung bebasnya sehingga tali melalui A dengan tepat. Laser garisan juga boleh digunakan.</item>
+        <item>Pada garisan itu, ukur {5m} di hadapan A dan tandakan titik C.</item>
+        <item>Sentiasa B, C, kemudian A: tali yang dipegang di A boleh tersasar ke tepi.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Pasang reflektor pada tripod, {710mm} di atas lantai.</item>
+        <item>Ratakannya dengan gelembung aras pada tripod.</item>
+        <item>Gantung tali ladung di bawah reflektor dan bawa ke atas titik C.</item>
+        <item>Lihat: bahagian pemantul menghadap kereta.</item>
+        <item>Periksa semula ketinggian dan kerataannya.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Suis pencucuh dihidupkan, enjin dimatikan: getarannya merosakkan ukuran.</item>
+        <item>Kotak gear pada P, atau neutral bagi manual.</item>
+        <item>Tiada sesiapa masuk, membuka pintu atau menyentuh kereta sehingga selesai.</item>
+        <item>Jangan matikan suis pencucuh semasa penentukuran.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflektor tidak dipasang dengan betul.</item>
+        <item>Titik A, B atau C ditanda dengan salah.</item>
+        <item>Radar tidak dipasang dengan betul.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflektor: tinggi {710mm}, rata, menghadap kereta.</item>
+        <item>Tanda dan tali: B, C, A pada satu garisan, {5m} dari A ke C.</item>
+        <item>Radar dan pendakapnya: ketat, lurus, tidak bengkok.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Ada benda lain berhampiran reflektor yang memantulkan gelombang.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Alihkan semua objek pemantul di sekeliling reflektor: perkakas, tin, pintu logam, kereta yang diparkir.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Reflektor bergerak di hadapan radar semasa pengukuran.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Tripod berdiri kukuh: tiada angin, tali ladung tidak berbuai, tiada orang berdekatan.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Bekalan kuasa radar di luar julat 9.5 hingga 15.5 V.</item>
+        <item>Suhu terlalu sejuk atau terlalu panas.</item>
+        <item>Radar, lambang atau reflektor kotor.</item>
+        <item>Reflektor bengkok.</item>
+        <item>Tiada reflektor dalam pandangan radar.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Voltan: pasang pengecas pada bateri.</item>
+        <item>Suhu: antara {-30} dan {60C}.</item>
+        <item>Bersihkan radar, lambang dan reflektor.</item>
+        <item>Ganti reflektor yang bengkok.</item>
+        <item>Kedudukan, ketinggian dan arah reflektor.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Kereta bergerak: pintu, orang masuk, roda berpusing.</item>
+        <item>Dilihat pada kereta ujian: tiada sasaran di hadapan radar.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automatik: tuas pada P. Manual: tuas pada neutral.</item>
+        <item>Brek parkir ditarik, pintu ditutup, tiada sesiapa di dalam kereta.</item>
+        <item>Reflektor berada di tempatnya.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar dan modul kawalan kenderaan tidak berkomunikasi dengan betul.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Baca radar semula sebelum mencuba lagi.</item>
+        <item>Baca kod kerosakan modul lain dengan alat diagnostik penuh.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Reflektor radar: tanpanya tiada penentukuran.</item>
+        <item>Penyesuai OBD dipasang, suis pencucuh dihidupkan, enjin dimatikan.</item>
+        <item>Aplikasi OBD lain ditutup.</item>
+    </string-array>
+    <string name="unit_metres">Meter</string>
+    <string name="unit_feet">Kaki dan inci</string>
+    <string name="code_stored">%1$s (disimpan)</string>
+    <string name="trouble_no_cable">Kabel tidak menjawab. Paksa henti aplikasi OBD lain (OBDrift juga), cabut kabel dari kereta dan telefon selama 5 saat, kemudian pasang semula: kereta dahulu.</string>
+    <string name="start_usb">Mula dengan kabel USB</string>
+    <string name="other_adapter">Guna penyesuai lain</string>
+    <string name="privacy">Dasar privasi</string>
+</resources>

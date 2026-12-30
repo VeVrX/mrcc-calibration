@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration žurnalas</string>
+    <string name="intro">Iš naujo nustato Mazda priekinį radarą, užstrigusį ties kodu C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Veikia su OBDrift</string>
+    <string name="demo_banner">DEMO: automobilis neprijungtas</string>
+    <string name="demo_name">Demonstracinis automobilis</string>
+    <string name="demo">Apžiūrėti be automobilio</string>
+    <string name="connecting">Jungiamasi prie automobilio…</string>
+    <string name="searching">Ieškoma…</string>
+    <string name="share_log">Bendrinti paskutinį žurnalą</string>
+    <string name="safety">Prieš pradėdami</string>
+    <string name="safety_note">Eksperimentinis įrankis. Šis radaras stabdo ir avariniu atveju: blogai nukreiptas jis gali stabdyti per vėlai arba be reikalo.</string>
+    <string name="not_mazda">Nepriklausomas įrankis, nesusijęs su Mazda. Jokios garantijos: naudojate savo rizika. Neatsakome už jokią žalą.</string>
+    <string name="trouble_no_link">Adapteris neatsakė. Patikrinkite, ar jis įjungtas į lizdą ir ar jo nenaudoja kita programėlė.</string>
+    <string name="trouble_lost">Ryšys su adapteriu nutrūko. Prisijunkite iš naujo.</string>
+    <string name="trouble_unfit">Šis adapteris atmeta komandą, kurios reikia radarui. Pigios ELM327 kopijos dažnai taip daro: pabandykite kitą adapterį.</string>
+    <string name="trouble_no_radar">Automobilis atsako, bet joks radaras neatsako. Patikrinkite, ar įjungtas degimas. Šiame automobilyje gali nebūti priekinio radaro arba jis yra kitos kartos.</string>
+    <string name="radar">Radaras</string>
+    <string name="radar_fault">Radaro ašis nukrypusi</string>
+    <string name="radar_fault_note">Radarą reikia nukreipti iš naujo.</string>
+    <string name="radar_ok">Ašies gedimo nėra</string>
+    <string name="radar_ok_note">Radaras neprašo kalibravimo. Atlikite jį tik jei radaras buvo nuimtas, pakeistas ar sutrenktas.</string>
+    <string name="radar_other">Programėlei nežinomas radaras</string>
+    <string name="radar_other_note">Jo detalės numeris nėra Mazda radaro, todėl jam nieko nebus siunčiama.</string>
+    <string name="part">Detalės numeris</string>
+    <string name="part_proven">Jau kalibruotas šiuo būdu</string>
+    <string name="part_unproven">Šiuo būdu dar nebandytas</string>
+    <string name="codes">Gedimų kodai</string>
+    <string name="none">nėra</string>
+    <string name="car">Automobilis</string>
+    <string name="engine">Variklio sūkiai</string>
+    <string name="engine_note">aps./min., turi būti 0</string>
+    <string name="speed">Greitis</string>
+    <string name="battery">Radaro maitinimas</string>
+    <string name="battery_weak">žema įtampa: prijunkite įkroviklį</string>
+    <string name="block_moving">Automobilis juda.</string>
+    <string name="block_engine">Išjunkite variklį ir vėl įjunkite degimą.</string>
+    <string name="block_unknown">Automobilis nepateikė variklio sūkių, greičio arba įtampos. Be jų niekas nepaleidžiama.</string>
+    <string name="block_battery">Akumuliatorius per daug išsikrovęs. Prijunkite įkroviklį.</string>
+    <string name="mode">Paleidimo būdas</string>
+    <string name="mode_standard">Standartinis režimas</string>
+    <string name="mode_standard_note">Palaukia 15 sekundžių ir paleidžia, kaip gamintojo įrankis. Nieko neištrina.</string>
+    <string name="mode_direct">Tiesioginis režimas</string>
+    <string name="mode_direct_note">Ištrina radaro kodus ir iš karto paleidžia. Skirta radarui, kurio kalibravimas nepavyksta su pranešimu „sąlygos netenkinamos“, nes C1A67-78 vis sugrįžta.</string>
+    <string name="what">Ką daryti</string>
+    <string name="aim">Kalibruoti radarą (aiming)</string>
+    <string name="aim_note">Išmatuoja priešais automobilį esantį reflektorių ir įrašo naują ašį.</string>
+    <string name="init">Inicijuoti radarą</string>
+    <string name="init_note">Radaro procedūra „System Initialize“, kaip gamintojo įrankyje. Ji nepakeičia kalibravimo.</string>
+    <string name="recheck">Nuskaityti vėl</string>
+    <string name="reading">Skaitoma…</string>
+    <string name="prepare_aim">Pastatykite reflektorių</string>
+    <string name="prepare_init">Radaro inicijavimas</string>
+    <string name="prepare_aim_note">Neskubėkite: radaras įrašo kryptį, kuria mato reflektorių.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Taikinys matomas ties</string>
+    <string name="target_none">Taikinio nėra</string>
+    <string name="target_angle">kampas %1$s°</string>
+    <string name="target_none_note">Radaras priešais nieko nemato. Be taikinio kalibravimas nepavyksta (kodas 7 išbandytame automobilyje).</string>
+    <string name="checklist">Patikrinkite patys</string>
+    <string name="check_engine">Degimas įjungtas, variklis išjungtas</string>
+    <string name="check_brake">Pavarų dėžė padėtyje P arba neutrali, stovėjimo stabdys įjungtas</string>
+    <string name="check_doors">Durys ir variklio dangtis uždaryti, automobilyje nieko nėra ir niekas jo neliečia</string>
+    <string name="check_target">Reflektorius vietoje, išmatuotas ir išlygintas</string>
+    <string name="check_clear">Laisvoje zonoje nieko daugiau nėra, ypač metalo</string>
+    <string name="check_erase">Sutinku ištrinti radaro gedimų kodus</string>
+    <string name="check_unproven">Žinau, kad šis būdas su mano radaru nebandytas</string>
+    <string name="start_aim">Pradėti kalibravimą</string>
+    <string name="start_init">Pradėti inicijavimą</string>
+    <string name="back">Atgal</string>
+    <string name="resting">Laukiama %1$d s</string>
+    <string name="starting">Paleidžiama…</string>
+    <string name="running_aim">Radaras matuoja…</string>
+    <string name="running_init">Radaras inicijuojamas…</string>
+    <string name="running_note">Nelieskite automobilio, taikinio ir degimo. Tai gali užtrukti minutę.</string>
+    <string name="passed_aim">Kalibravimas pavyko</string>
+    <string name="passed_aim_note">Radaras priėmė naują ašį.</string>
+    <string name="passed_init">Inicijavimas pavyko</string>
+    <string name="passed_init_note">Radarui dar gali reikėti kalibravimo: nuskaitykite jį vėl.</string>
+    <string name="next">Patikrinkite, ar išlieka</string>
+    <string name="next_steps">1. Išjunkite degimą bent 15 sekundžių.\n2. Vėl jį įjunkite, neužvesdami variklio.\n3. Prisijunkite iš naujo: C1A67-78 turi būti dingęs.</string>
+    <string name="drive_carefully">Per pirmą važiavimą laikykitės atstumo ir būkite pasirengę stabdyti patys.</string>
+    <string name="failed">Neatlikta: radaro kodas %1$d</string>
+    <string name="failed_init_note">Radaras pradėjo inicijavimą, bet jo nebaigė. Prieš bandydami dar kartą, nuskaitykite radarą vėl.</string>
+    <string name="refused">Radaras atsisakė pradėti</string>
+    <string name="refused_standard_note">Atsakymas %1$s. Taip nutinka, kai C1A67-78 vis sugrįžta. Pabandykite tiesioginį režimą.</string>
+    <string name="refused_direct_note">Atsakymas %1$s. Patikrinkite degimą, pavarų dėžę ir akumuliatorių, tada bandykite dar kartą.</string>
+    <string name="try_direct">Bandyti tiesioginį režimą</string>
+    <string name="blocked">Nepaleista</string>
+    <string name="no_result">Rezultatas nežinomas</string>
+    <string name="no_result_note">Radaras pradėjo, bet rezultato taip ir negauta. Išjunkite ir įjunkite degimą, prisijunkite iš naujo ir nuskaitykite jo kodus. Iki tol nepasikliaukite avariniu stabdymu.</string>
+    <string name="no_answer">Radaras nustojo atsakyti</string>
+    <string name="no_answer_note">Procedūra nebuvo paleista. Patikrinkite degimą ir adapterį, tada bandykite dar kartą.</string>
+    <string name="again">Bandyti dar kartą</string>
+    <string name="back_to_radar">Grįžti prie radaro</string>
+    <string name="get_obdrift">Peržiūrėti programėlę</string>
+    <string name="usb">USB kabelis</string>
+    <string name="usb_none">Kabelis neprijungtas. OBDLink EX, ELS27 ir kiti ELM327 kabeliai jungiami į telefono USB prievadą, jei reikia, per OTG adapterį.</string>
+    <string name="paired">Susieti adapteriai (Bluetooth Classic)</string>
+    <string name="paired_none">Dar niekas nesusieta. Pirmiausia susiekite adapterį Bluetooth nustatymuose (OBDLink MX: paspauskite jo mygtuką).</string>
+    <string name="pair_new">Susieti naują adapterį Bluetooth nustatymuose</string>
+    <string name="ble">Bluetooth LE adapteriai (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Ieškoti vėl</string>
+    <string name="bluetooth_why">Programėlei reikia leidimo „Netoliese esantys įrenginiai“, kad galėtų bendrauti su Bluetooth adapteriu. Ji jungiasi tik prie jūsų pasirinkto.</string>
+    <string name="bluetooth_allow">Leisti Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth išjungtas.</string>
+    <string name="bluetooth_settings">Atidaryti Bluetooth nustatymus</string>
+    <string name="which">Kurie adapteriai tinka?</string>
+    <string name="which_show">Rodyti sąrašą</string>
+    <string name="which_hide">Slėpti sąrašą</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic arba LE</string>
+    <string name="link_usb">USB kabelis</string>
+    <string name="status_tested">Išbandyta</string>
+    <string name="status_expected">Turėtų veikti</string>
+    <string name="status_clone">Kopijos skiriasi</string>
+    <string name="status_unsupported">Veikia tik su gamintojo programėle</string>
+    <string name="choose">Pasirinkite OBD adapterį</string>
+    <string name="ble_note">Nesusiekite jų „Android“ nustatymuose: savąjį pasirinkite čia.</string>
+    <plurals name="others">
+        <item quantity="one">%d kitas įrenginys</item>
+        <item quantity="few">%d kiti įrenginiai</item>
+        <item quantity="many">%d kito įrenginio</item>
+        <item quantity="other">%d kitų įrenginių</item>
+    </plurals>
+    <string name="software">Programinė įranga ir kalibracija</string>
+    <string name="not_read">nenuskaityta</string>
+    <string name="radar_unread">Gedimų kodai nenuskaityti</string>
+    <string name="radar_unread_note">Radaras atsakė, bet nepateikė kodų. Nuskaitykite vėl.</string>
+    <string name="mode_direct_warning">Tai nėra standartinė gamintojo procedūra.</string>
+    <string name="live">Ką mato radaras</string>
+    <string name="live_note">Perstatykite reflektorių tik jei matavimai buvo klaidingi: lemia automobilio vidurio linija, o ne taškas.</string>
+    <string name="guide_source">Mazda automobiliams su pirmos kartos priekiniu radaru. Jei jūsų remonto vadove nurodytas kitas aukštis, naudokite jį.</string>
+    <string name="trouble_shared">Šį adapterį naudoja kita programėlė, ir atsakymai susimaišo. Priverstinai sustabdykite kitas OBD programėles (ir OBDrift), atjunkite adapterį 5 sekundėms, tada prisijunkite iš naujo.</string>
+    <string name="see_guide">Kaip pastatyti reflektorių</string>
+    <string name="obdrift_pitch">Išmoksta, kas jūsų automobiliui normalu, ir praneša, kai nukrypsta.</string>
+    <string name="guide_place">Pasirinkite vietą</string>
+    <string name="guide_ground">Patikrinkite grindis</string>
+    <string name="guide_car">Paruoškite automobilį</string>
+    <string name="guide_marks">Pažymėkite taškus A ir B</string>
+    <string name="guide_line">Nubrėžkite liniją, pažymėkite tašką C</string>
+    <string name="guide_stand">Pastatykite reflektorių virš taško C</string>
+    <string name="guide_last">Prieš pradedant kalibravimą</string>
+    <string name="picture_place">Iš viršaus: laisva erdvė prasideda ties emblema ir platėja iki {4m} ties {5m}, tęsiasi iki {8m} į priekį. Iš šono: ties {8m} ji siekia {1.2m} aukštį.</string>
+    <string name="ground_level">Tas pats lygis</string>
+    <string name="ground_step">Laiptelis</string>
+    <string name="ground_slope">Nuolydis</string>
+    <string name="picture_marks">Automobilis iš šono: svambalas kabo nuo priekinės emblemos iki taško A ant grindų, kitas – nuo galinės emblemos iki taško B.</string>
+    <string name="guide_picture">Vaizdas iš viršaus: linija eina nuo taško B už automobilio per tašką A po priekine emblema iki taško C, esančio {5m} priekyje.</string>
+    <string name="picture_stand">Reflektorius ant išlyginto trikojo, {710mm} virš grindų, atvira puse į automobilį, svambalas nuleistas į tašką C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Visa procedūra</string>
+    <string name="codes_title">Jei kalibravimas nepavyksta</string>
+    <string name="codes_note">Radaras pateikia kodą. Ką apie kiekvieną sako remonto vadovas:</string>
+    <string name="code_row">Kodas %1$d: %2$s</string>
+    <string name="causes">Galimos priežastys</string>
+    <string name="checks">Ką patikrinti</string>
+    <string name="code_again">Jei kodas sugrįžta, nors viskas tvarkoje, gali būti sugedęs radaras, jo laikiklis arba automobilio valdymo blokas: nuskaitykite jų gedimų kodus.</string>
+    <string name="code_1">reflektorius netinkamoje vietoje</string>
+    <string name="code_2">reflektorius netinkamu kampu</string>
+    <string name="code_3">keli taikiniai</string>
+    <string name="code_4">taikinys pajudėjo</string>
+    <string name="code_5">nėra taikinio</string>
+    <string name="code_7">automobilis nebuvo paruoštas</string>
+    <string name="code_8">rezultatas neįrašytas</string>
+    <string name="failed_note">Šio kodo remonto vadovo lentelėje nėra. Patikrinkite reflektoriaus vietą, pašalinkite kitus metalinius daiktus ir neleiskite niekam liesti automobilio.</string>
+    <string-array name="guide_place_steps">
+        <item>Priešais automobilį palikite {8m} laisvos vietos, {4m} pločio.</item>
+        <item>Nuspalvintoje erdvėje nieko, nei metalo, nei plastiko: ties {8m} laisva iki {1.2m} aukščio.</item>
+        <item>Dirbkite, kai temperatūra nuo {-30} iki {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Automobilis ir reflektorius stovi ant tų pačių lygių grindų.</item>
+        <item>Ne didesnis kaip 1° nuolydis – iš priekio į galą ir iš šono į šoną.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Ištuštinkite saloną ir bagažinę.</item>
+        <item>Pripūskite padangas iki nurodyto slėgio.</item>
+        <item>Nuvalykite priekinę emblemą ir radaro priekį. Ant jų neturi būti nieko priklijuota, ypač metalo.</item>
+        <item>Radaro maitinimas nuo 9,5 iki 15,5 V: jei akumuliatorius nusilpęs, prijunkite įkroviklį.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Priekyje: nuleiskite svambalą nuo emblemos centro ir pažymėkite ant grindų tašką A.</item>
+        <item>Gale: tą patį padarykite nuo emblemos centro ir pažymėkite tašką B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Pritvirtinkite virvelę taške B, stipriai įtempkite į priekį ir stumkite laisvąjį galą, kol ji eis tiksliai virš A. Linijinis lazeris atlieka tą patį.</item>
+        <item>Šioje linijoje atmatuokite {5m} į priekį nuo A ir pažymėkite tašką C.</item>
+        <item>Visada B, C, tada A: ties A laikoma virvelė gali nukrypti į šoną.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Pritvirtinkite reflektorių ant trikojo, {710mm} virš grindų.</item>
+        <item>Išlyginkite jį pagal trikojo gulsčiuko burbuliuką.</item>
+        <item>Pakabinkite svambalą po reflektoriumi ir nustatykite virš taško C.</item>
+        <item>Įsitikinkite: atspindinti pusė atsukta į automobilį.</item>
+        <item>Dar kartą patikrinkite aukštį ir lygį.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Degimas įjungtas, variklis išjungtas: jo vibracija iškreipia matavimą.</item>
+        <item>Pavarų dėžė padėtyje P, mechaninė – neutrali.</item>
+        <item>Iki pabaigos niekas nelipa į vidų, neatidaro durų ir neliečia automobilio.</item>
+        <item>Kalibravimo metu neišjunkite degimo.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflektorius pastatytas netinkamai.</item>
+        <item>Taškai A, B arba C pažymėti netinkamai.</item>
+        <item>Radaras sumontuotas netinkamai.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflektorius: {710mm} aukštyje, išlygintas, atsuktas į automobilį.</item>
+        <item>Žymos ir virvelė: B, C, A vienoje linijoje, {5m} nuo A iki C.</item>
+        <item>Radaras ir jo laikiklis: priveržti, tiesūs, nesulankstyti.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Bangas atspindi dar kažkas šalia reflektoriaus.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Patraukite visus atspindinčius daiktus aplink reflektorių: įrankius, kanistrus, metalines duris, pastatytus automobilius.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Matavimo metu reflektorius priešais radarą pajudėjo.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Trikojis stovi tvirtai: nėra vėjo, svambalas nesisiūbuoja, šalia nieko nėra.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Radaro maitinimo įtampa nepatenka į intervalą nuo 9,5 iki 15,5 V.</item>
+        <item>Per šalta arba per karšta.</item>
+        <item>Radaras, emblema arba reflektorius nešvarūs.</item>
+        <item>Reflektorius sulankstytas.</item>
+        <item>Radaro matymo lauke nėra reflektoriaus.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Įtampa: prijunkite prie akumuliatoriaus įkroviklį.</item>
+        <item>Temperatūra: nuo {-30} iki {60C}.</item>
+        <item>Nuvalykite radarą, emblemą ir reflektorių.</item>
+        <item>Pakeiskite sulankstytą reflektorių.</item>
+        <item>Reflektoriaus vieta, aukštis ir kryptis.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Automobilis pajudėjo: durys, kažkas lipa į vidų, pasisuko ratas.</item>
+        <item>Pastebėta išbandytame automobilyje: priešais radarą nėra taikinio.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automatinė: svirtis padėtyje P. Mechaninė: svirtis neutralioje padėtyje.</item>
+        <item>Stovėjimo stabdys įjungtas, durys uždarytos, automobilyje nieko.</item>
+        <item>Reflektorius vietoje.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radaras ir automobilio valdymo blokas tarpusavyje netinkamai susisiekia.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Prieš bandydami dar kartą, nuskaitykite radarą vėl.</item>
+        <item>Visaverte diagnostikos įranga nuskaitykite kitų blokų gedimų kodus.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Kampinis radaro reflektorius: be jo kalibravimas neįmanomas.</item>
+        <item>OBD adapteris prijungtas, degimas įjungtas, variklis išjungtas.</item>
+        <item>Kitos OBD programėlės uždarytos.</item>
+    </string-array>
+    <string name="unit_metres">Metrai</string>
+    <string name="unit_feet">Pėdos ir coliai</string>
+    <string name="code_stored">%1$s (atmintyje)</string>
+    <string name="trouble_no_cable">Kabelis neatsako. Priverstinai sustabdykite kitas OBD programėles (ir OBDrift), 5 sekundėms atjunkite kabelį nuo automobilio ir telefono, tada vėl prijunkite: pirmiausia prie automobilio.</string>
+    <string name="start_usb">Pradėti su USB kabeliu</string>
+    <string name="other_adapter">Naudoti kitą adapterį</string>
+    <string name="privacy">Privatumo politika</string>
+</resources>

@@ -265,4 +265,5 @@
     <string name="trouble_no_cable">Le câble ne répond pas. Forcez l’arrêt des autres applis OBD (OBDrift aussi), débranchez le câble de la voiture et du téléphone 5 secondes, puis rebranchez-le : la voiture d’abord.</string>
     <string name="start_usb">Commencer avec le câble USB</string>
     <string name="other_adapter">Utiliser un autre adaptateur</string>
+    <string name="privacy">Politique de confidentialité</string>
 </resources>

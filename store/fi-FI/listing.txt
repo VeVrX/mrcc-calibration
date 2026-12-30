@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Suuntaa koodiin C1A67-78 jumiutunut Mazdan etututka. Ilmainen, avoin koodi.
+
+FULL DESCRIPTION
+Ilmoittaako Mazdasi vakionopeussäätimen tutka koodia C1A67-78, eikä yksikään testeri suostu käynnistämään kalibrointia?
+
+Koodi palaa heti poistamisen jälkeen ja estää käynnistyksen. 15 sekuntia odottavat testerit ehtivät liian myöhään. MRCC Calibration poistaa tutkan koodit ja käynnistää heti tutkan oman kalibroinnin.
+
+MITÄ SOVELLUS TEKEE
+• Lukee tutkan osanumerot ja vikakoodit
+• Käynnistää tutkan alustuksen ja kalibroinnin (aiming)
+• Suora tila koodiin C1A67-78 jumiutuneelle tutkalle, vakiotila muille
+• Näyttää vaihe vaiheelta, miten tutkaheijastin asetetaan, metreinä tai jalkoina
+• Selittää virhekoodit ja mitä pitää tarkistaa
+• Demo ilman autoa
+
+MITÄ TARVITSET
+• Mazdan, jossa on ensimmäisen sukupolven etututka
+• OBD-sovittimen: kokeiltu autossa sovittimilla OBDLink MX, CX ja EX (USB-kaapeli)
+• Tutkaheijastimen, asetettuna korjaamokäsikirjasi mukaan. Ilman sitä ei voi kalibroida.
+
+KOKEELLINEN
+Täysi kalibrointi on toistaiseksi onnistunut yhdessä autossa: Mazda 6 2.2D vuodelta 2014, tutka GHP9-67Y1X. Muut tutkat voivat vastata eri tavalla.
+Tämä tutka hoitaa myös hätäjarrutuksen: väärin suunnattuna se voi jarruttaa myöhään tai turhaan. Käytät omalla vastuullasi.
+
+YKSITYINEN
+Ei tiliä, ei internetin käyttölupaa. Lokit pysyvät puhelimessasi, ellet jaa niitä.
+
+Avoin lähdekoodi (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Riippumaton työkalu, ei yhteydessä Mazdaan eikä sen hyväksymä. Mazda on omistajansa tavaramerkki. OBDriftin tekijöiltä.

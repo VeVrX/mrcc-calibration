@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration-logg</string>
+    <string name="intro">Riktar om en Mazda-frontradar som fastnat på kod C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Drivs av OBDrift</string>
+    <string name="demo_banner">DEMO: ingen bil är ansluten</string>
+    <string name="demo_name">Demobil</string>
+    <string name="demo">Titta runt utan bil</string>
+    <string name="connecting">Ansluter till bilen…</string>
+    <string name="searching">Söker…</string>
+    <string name="share_log">Dela den senaste loggen</string>
+    <string name="safety">Innan du börjar</string>
+    <string name="safety_note">Experimentellt verktyg. Den här radarn bromsar även i nödlägen: är den dåligt inriktad kan den bromsa för sent eller utan anledning.</string>
+    <string name="not_mazda">Fristående verktyg, inte knutet till Mazda. Ingen garanti: användning på egen risk. Vi ansvarar inte för några skador.</string>
+    <string name="trouble_no_link">Adaptern svarade inte. Kontrollera att den sitter i och att ingen annan app använder den.</string>
+    <string name="trouble_lost">Anslutningen till adaptern bröts. Anslut igen.</string>
+    <string name="trouble_unfit">Den här adaptern nekar ett kommando som radarn behöver. Billiga ELM327-kopior gör ofta det: prova en annan adapter.</string>
+    <string name="trouble_no_radar">Bilen svarar, men ingen radar gör det. Kontrollera att tändningen är på. Bilen kanske saknar frontradar eller har en av en annan generation.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Radaraxeln avviker</string>
+    <string name="radar_fault_note">Radarn begär att riktas in på nytt.</string>
+    <string name="radar_ok">Inget axelfel</string>
+    <string name="radar_ok_note">Radarn begär ingen kalibrering. Gör en bara om den har demonterats, bytts eller fått en stöt.</string>
+    <string name="radar_other">Appen känner inte radarn</string>
+    <string name="radar_other_note">Artikelnumret tillhör inte en Mazda-radar, så inget skickas till den.</string>
+    <string name="part">Artikelnummer</string>
+    <string name="part_proven">Kalibrerad med appens metod</string>
+    <string name="part_unproven">Inte provad med denna metod än</string>
+    <string name="codes">Felkoder</string>
+    <string name="none">inga</string>
+    <string name="car">Bil</string>
+    <string name="engine">Motorvarvtal</string>
+    <string name="engine_note">varv/min, måste vara 0</string>
+    <string name="speed">Hastighet</string>
+    <string name="battery">Radarns matning</string>
+    <string name="battery_weak">låg: anslut en laddare</string>
+    <string name="block_moving">Bilen rör sig.</string>
+    <string name="block_engine">Stäng av motorn och slå på tändningen igen.</string>
+    <string name="block_unknown">Bilen lämnade inte varvtal, hastighet eller spänning. Utan dem startas ingenting.</string>
+    <string name="block_battery">Batteriet är för svagt. Anslut en laddare.</string>
+    <string name="mode">Så startas den</string>
+    <string name="mode_standard">Standardläge</string>
+    <string name="mode_standard_note">Väntar 15 sekunder och startar sedan, som tillverkarens verktyg. Raderar inget.</string>
+    <string name="mode_direct">Direktläge</string>
+    <string name="mode_direct_note">Raderar radarns koder och startar direkt. För en radar vars kalibrering misslyckas med ”villkoren inte uppfyllda” för att C1A67-78 hela tiden kommer tillbaka.</string>
+    <string name="what">Vad vill du göra</string>
+    <string name="aim">Kalibrera radarn (aiming)</string>
+    <string name="aim_note">Mäter reflektorn framför bilen och sparar den nya axeln.</string>
+    <string name="init">Initiera radarn</string>
+    <string name="init_note">Radarns rutin ”System Initialize”, som i tillverkarens verktyg. Den ersätter inte kalibreringen.</string>
+    <string name="recheck">Läs av igen</string>
+    <string name="reading">Läser av…</string>
+    <string name="prepare_aim">Placera reflektorn</string>
+    <string name="prepare_init">Initiera radarn</string>
+    <string name="prepare_aim_note">Ta god tid på dig: radarn sparar den riktning där den ser reflektorn.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Mål sett vid</string>
+    <string name="target_none">Inget mål</string>
+    <string name="target_angle">vinkel %1$s°</string>
+    <string name="target_none_note">Radarn ser ingenting framför sig. Utan mål misslyckas kalibreringen (kod 7 på testbilen).</string>
+    <string name="checklist">Kontrollera själv</string>
+    <string name="check_engine">Tändningen på, motorn av</string>
+    <string name="check_brake">Växellådan i P eller neutralläge, parkeringsbromsen åtdragen</string>
+    <string name="check_doors">Dörrar och motorhuv stängda, ingen i bilen eller rör den</string>
+    <string name="check_target">Reflektorn är på plats, uppmätt och i våg</string>
+    <string name="check_clear">Inget annat i det fria området, framför allt ingen metall</string>
+    <string name="check_erase">Jag godkänner att radarns felkoder raderas</string>
+    <string name="check_unproven">Jag vet att metoden inte är provad på min radar</string>
+    <string name="start_aim">Starta kalibreringen</string>
+    <string name="start_init">Starta initieringen</string>
+    <string name="back">Tillbaka</string>
+    <string name="resting">Väntar %1$d s</string>
+    <string name="starting">Startar…</string>
+    <string name="running_aim">Radarn mäter…</string>
+    <string name="running_init">Radarn initieras…</string>
+    <string name="running_note">Rör inte bilen, målet eller tändningen. Det kan ta en minut.</string>
+    <string name="passed_aim">Kalibreringen lyckades</string>
+    <string name="passed_aim_note">Radarn har godtagit sin nya axel.</string>
+    <string name="passed_init">Initieringen lyckades</string>
+    <string name="passed_init_note">Radarn kan fortfarande behöva kalibreras: läs av den igen.</string>
+    <string name="next">Kontrollera att det håller</string>
+    <string name="next_steps">1. Stäng av tändningen i minst 15 sekunder.\n2. Slå på den igen, motorn av.\n3. Anslut igen: C1A67-78 ska vara borta.</string>
+    <string name="drive_carefully">Håll avstånd under den första körningen och var beredd att bromsa själv.</string>
+    <string name="failed">Inte utfört: radarkod %1$d</string>
+    <string name="failed_init_note">Radarn körde initieringen men slutförde den inte. Läs av radarn igen före ett nytt försök.</string>
+    <string name="refused">Radarn vägrade starta</string>
+    <string name="refused_standard_note">Svar %1$s. Det här händer när C1A67-78 hela tiden kommer tillbaka. Prova direktläget.</string>
+    <string name="refused_direct_note">Svar %1$s. Kontrollera tändningen, växellådan och batteriet och försök igen.</string>
+    <string name="try_direct">Prova direktläget</string>
+    <string name="blocked">Inte startad</string>
+    <string name="no_result">Resultatet är okänt</string>
+    <string name="no_result_note">Radarn startade men resultatet kom aldrig. Stäng av och slå på tändningen, anslut igen och läs av koderna. Lita inte på nödbromsningen förrän dess.</string>
+    <string name="no_answer">Radarn slutade svara</string>
+    <string name="no_answer_note">Rutinen startades inte. Kontrollera tändningen och adaptern och försök igen.</string>
+    <string name="again">Försök igen</string>
+    <string name="back_to_radar">Tillbaka till radarn</string>
+    <string name="get_obdrift">Se appen</string>
+    <string name="usb">USB-kabel</string>
+    <string name="usb_none">Ingen kabel isatt. OBDLink EX, ELS27 och andra ELM327-kablar ansluts till telefonens USB-port, vid behov med en OTG-adapter.</string>
+    <string name="paired">Parkopplade adaptrar (Bluetooth Classic)</string>
+    <string name="paired_none">Inget är parkopplat än. Parkoppla adaptern i Bluetooth-inställningarna först (OBDLink MX: tryck på dess knapp).</string>
+    <string name="pair_new">Parkoppla ny adapter i Bluetooth-inställningar</string>
+    <string name="ble">Bluetooth LE-adaptrar (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Sök igen</string>
+    <string name="bluetooth_why">Appen behöver behörigheten Enheter i närheten för att kommunicera med en Bluetooth-adapter. Den ansluter bara till den du väljer.</string>
+    <string name="bluetooth_allow">Tillåt Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth är avstängt.</string>
+    <string name="bluetooth_settings">Öppna Bluetooth-inställningar</string>
+    <string name="which">Vilka adaptrar fungerar?</string>
+    <string name="which_show">Visa listan</string>
+    <string name="which_hide">Dölj listan</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic eller LE</string>
+    <string name="link_usb">USB-kabel</string>
+    <string name="status_tested">Testad</string>
+    <string name="status_expected">Bör fungera</string>
+    <string name="status_clone">Kopior varierar</string>
+    <string name="status_unsupported">Fungerar bara med tillverkarens app</string>
+    <string name="choose">Välj din OBD-adapter</string>
+    <string name="ble_note">Parkoppla inte dessa i Androids inställningar: välj din här.</string>
+    <plurals name="others">
+        <item quantity="one">%d annan enhet</item>
+        <item quantity="other">%d andra enheter</item>
+    </plurals>
+    <string name="software">Programvara och kalibrering</string>
+    <string name="not_read">inte avläst</string>
+    <string name="radar_unread">Felkoder inte avlästa</string>
+    <string name="radar_unread_note">Radarn svarade men listade inte sina koder. Läs av igen.</string>
+    <string name="mode_direct_warning">Detta är inte tillverkarens standardprocedur.</string>
+    <string name="live">Det radarn ser</string>
+    <string name="live_note">Flytta reflektorn bara om dina mått var fel: bilens mittlinje avgör, inte pricken.</string>
+    <string name="guide_source">För Mazda-bilar med frontradar av första generationen. Anger din verkstadshandbok en annan höjd, använd den.</string>
+    <string name="trouble_shared">En annan app använder adaptern och svaren blandas ihop. Tvångsstoppa de andra OBD-apparna (även OBDrift), dra ur adaptern i 5 sekunder och anslut igen.</string>
+    <string name="see_guide">Så placerar du reflektorn</string>
+    <string name="obdrift_pitch">Lär sig vad som är normalt för din bil och säger till när den avviker.</string>
+    <string name="guide_place">Välj platsen</string>
+    <string name="guide_ground">Kontrollera underlaget</string>
+    <string name="guide_car">Förbered bilen</string>
+    <string name="guide_marks">Markera punkt A och B</string>
+    <string name="guide_line">Dra linjen, markera punkt C</string>
+    <string name="guide_stand">Ställ reflektorn över punkt C</string>
+    <string name="guide_last">Innan du startar kalibreringen</string>
+    <string name="picture_place">Sett ovanifrån börjar området som ska röjas vid emblemet och vidgas till {4m} bredd vid {5m}, upp till {8m} framåt. Från sidan når det {1.2m} i höjd vid {8m}.</string>
+    <string name="ground_level">Samma nivå</string>
+    <string name="ground_step">Ett steg</string>
+    <string name="ground_slope">En lutning</string>
+    <string name="picture_marks">Bilen från sidan: ett lod hänger från det främre emblemet till punkt A på golvet, ett annat från det bakre emblemet till punkt B.</string>
+    <string name="guide_picture">Sett ovanifrån: en linje går från punkt B bakom bilen genom punkt A under det främre emblemet till punkt C, {5m} framför.</string>
+    <string name="picture_stand">Reflektorn på ett stativ i våg, {710mm} över golvet, den öppna sidan mot bilen, ett lod ned till punkt C.</string>
+    <string name="to_the_car">bil</string>
+    <string name="see_all_steps">Se hela proceduren</string>
+    <string name="codes_title">Om kalibreringen misslyckas</string>
+    <string name="codes_note">Radarn ger en kod. Så här säger verkstadshandboken om var och en:</string>
+    <string name="code_row">Kod %1$d: %2$s</string>
+    <string name="causes">Möjliga orsaker</string>
+    <string name="checks">Vad du ska kontrollera</string>
+    <string name="code_again">Kommer den tillbaka fast allt är i ordning kan felet sitta i radarn, dess fäste eller fordonets styrenhet: läs av deras felkoder.</string>
+    <string name="code_1">reflektorn står på fel plats</string>
+    <string name="code_2">reflektorn har fel vinkel</string>
+    <string name="code_3">flera mål</string>
+    <string name="code_4">målet rörde sig</string>
+    <string name="code_5">inget mål</string>
+    <string name="code_7">bilen var inte klar</string>
+    <string name="code_8">resultatet sparades inte</string>
+    <string name="failed_note">Den här koden finns inte i verkstadshandbokens tabell. Kontrollera reflektorns placering, ta bort andra metallföremål och låt ingen röra bilen.</string>
+    <string-array name="guide_place_steps">
+        <item>Håll {8m} fritt framför bilen, {4m} brett.</item>
+        <item>Inget i det färgade området, varken metall eller plast: vid {8m} fritt upp till {1.2m} höjd.</item>
+        <item>Arbeta mellan {-30} och {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Bilen och reflektorn står på samma plana golv.</item>
+        <item>Högst 1° lutning, på längden och på bredden.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Töm kupén och bagageutrymmet.</item>
+        <item>Ställ in angivet lufttryck i däcken.</item>
+        <item>Rengör det främre emblemet och radarns framsida. Inget påklistrat, framför allt ingen metall.</item>
+        <item>Radarns matning mellan 9,5 och 15,5 V: sätt en laddare på ett trött batteri.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Fram: häng lodet mitt på emblemet och markera punkt A på golvet.</item>
+        <item>Bak: gör likadant mitt på emblemet och markera punkt B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Fäst ett snöre i punkt B, spänn det framåt och flytta den fria änden tills det går exakt över A. En linjelaser gör samma sak.</item>
+        <item>Mät {5m} framför A längs linjen och markera punkt C.</item>
+        <item>Alltid B, C och sedan A: ett snöre som hålls vid A kan hamna snett.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Fäst reflektorn på ett stativ, {710mm} över golvet.</item>
+        <item>Ställ den i våg med stativets libell.</item>
+        <item>Häng lodet under reflektorn och för det över punkt C.</item>
+        <item>Titta: den reflekterande sidan är vänd mot bilen.</item>
+        <item>Kontrollera höjden och vågen igen.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Tändningen på, motorn avstängd: dess vibrationer förstör mätningen.</item>
+        <item>Växellådan i P, eller neutralläge med manuell låda.</item>
+        <item>Ingen stiger in, öppnar en dörr eller rör bilen förrän det är klart.</item>
+        <item>Bryt inte tändningen under kalibreringen.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflektorn är fel uppställd.</item>
+        <item>Punkt A, B eller C är fel markerad.</item>
+        <item>Radarn är fel monterad.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflektorn: {710mm} högt, i våg, vänd mot bilen.</item>
+        <item>Markeringarna och snöret: B, C, A på en linje, {5m} från A till C.</item>
+        <item>Radarn och fästet: ordentligt fastsatta, raka, inte böjda.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Något annat nära reflektorn kastar tillbaka vågorna.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Ta bort alla reflekterande föremål runt reflektorn: verktyg, burkar, metallportar, parkerade bilar.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Reflektorn rörde sig framför radarn under mätningen.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Stativet står stadigt: ingen vind, inget svängande lod, ingen i närheten.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Radarns matning är utanför 9,5 till 15,5 V.</item>
+        <item>Det är för kallt eller för varmt.</item>
+        <item>Radarn, emblemet eller reflektorn är smutsig.</item>
+        <item>Reflektorn är böjd.</item>
+        <item>Ingen reflektor i radarns synfält.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Spänningen: sätt en laddare på batteriet.</item>
+        <item>Temperaturen: mellan {-30} och {60C}.</item>
+        <item>Rengör radarn, emblemet och reflektorn.</item>
+        <item>Byt en böjd reflektor.</item>
+        <item>Reflektorns plats, höjd och riktning.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Bilen rörde sig: en dörr, någon som stiger in, ett hjul som vrids.</item>
+        <item>Sett på testbilen: inget mål framför radarn.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automatlåda: väljaren i P. Manuell: spaken i neutralläge.</item>
+        <item>Parkeringsbromsen åtdragen, dörrarna stängda, ingen i bilen.</item>
+        <item>Reflektorn är på plats.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radarn och fordonets styrenhet kommunicerar inte ordentligt med varandra.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Läs av radarn igen före ett nytt försök.</item>
+        <item>Läs av de andra styrenheternas felkoder med ett komplett diagnosverktyg.</item>
+    </string-array>
+    <string-array name="before">
+        <item>En radarreflektor: ingen kalibrering utan den.</item>
+        <item>OBD-adaptern isatt, tändningen på, motorn av.</item>
+        <item>Andra OBD-appar stängda.</item>
+    </string-array>
+    <string name="unit_metres">Meter</string>
+    <string name="unit_feet">Fot och tum</string>
+    <string name="code_stored">%1$s (lagrad)</string>
+    <string name="trouble_no_cable">Kabeln svarar inte. Tvångsstoppa de andra OBD-apparna (även OBDrift), koppla ur kabeln från bilen och telefonen i 5 sekunder och sätt i den igen: bilen först.</string>
+    <string name="start_usb">Starta med USB-kabeln</string>
+    <string name="other_adapter">Använd en annan adapter</string>
+    <string name="privacy">Integritetspolicy</string>
+</resources>

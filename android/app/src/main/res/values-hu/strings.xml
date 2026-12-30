@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration napló</string>
+    <string name="intro">Újra beállítja a C1A67-78 hibakódon elakadt Mazda első radart.</string>
+    <string name="powered_by">OBDrift Garage · OBDrift technológiával</string>
+    <string name="demo_banner">DEMÓ: nincs autó csatlakoztatva</string>
+    <string name="demo_name">Demóautó</string>
+    <string name="demo">Körülnézés autó nélkül</string>
+    <string name="connecting">Csatlakozás az autóhoz…</string>
+    <string name="searching">Keresés…</string>
+    <string name="share_log">Utolsó napló megosztása</string>
+    <string name="safety">Mielőtt elkezdi</string>
+    <string name="safety_note">Kísérleti eszköz. Ez a radar vészfékez is: rosszul beállítva későn vagy indokolatlanul fékezhet.</string>
+    <string name="not_mazda">Független eszköz, nem áll kapcsolatban a Mazda vállalattal. Nincs garancia: saját felelősségére használja. Semmilyen kárért nem vállalunk felelősséget.</string>
+    <string name="trouble_no_link">Az adapter nem válaszolt. Ellenőrizze, hogy be van-e dugva, és nem használja-e másik alkalmazás.</string>
+    <string name="trouble_lost">Megszakadt a kapcsolat az adapterrel. Csatlakozzon újra.</string>
+    <string name="trouble_unfit">Ez az adapter elutasít egy parancsot, amely a radarhoz kell. Az olcsó ELM327 másolatoknál ez gyakori: próbáljon másik adaptert.</string>
+    <string name="trouble_no_radar">Az autó válaszol, de radar nem. Ellenőrizze, hogy a gyújtás be van-e kapcsolva. Lehet, hogy az autóban nincs első radar, vagy más generációs.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">A radar tengelye elállítódott</string>
+    <string name="radar_fault_note">A radar újbóli beállítást kér.</string>
+    <string name="radar_ok">Nincs tengelyhiba</string>
+    <string name="radar_ok_note">A radar nem kér kalibrálást. Csak akkor végezze el, ha ki volt szerelve, kicserélték vagy ütés érte.</string>
+    <string name="radar_other">Az alkalmazás nem ismeri ezt a radart</string>
+    <string name="radar_other_note">Az alkatrészszáma nem Mazda radaré, ezért semmit nem küldünk neki.</string>
+    <string name="part">Alkatrészszám</string>
+    <string name="part_proven">Kalibrálva az alkalmazás módszerével</string>
+    <string name="part_unproven">Ezzel a módszerrel még nem próbálták</string>
+    <string name="codes">Hibakódok</string>
+    <string name="none">nincs</string>
+    <string name="car">Autó</string>
+    <string name="engine">Motorfordulatszám</string>
+    <string name="engine_note">ford./perc, 0 kell legyen</string>
+    <string name="speed">Sebesség</string>
+    <string name="battery">Radar tápfeszültsége</string>
+    <string name="battery_weak">alacsony: kössön rá töltőt</string>
+    <string name="block_moving">Az autó mozog.</string>
+    <string name="block_engine">Állítsa le a motort, majd adja rá újra a gyújtást.</string>
+    <string name="block_unknown">Az autó nem adta meg a fordulatszámot, a sebességet vagy a feszültséget. Ezek nélkül semmi nem indul el.</string>
+    <string name="block_battery">Az akkumulátor túl gyenge. Kössön rá töltőt.</string>
+    <string name="mode">Indítás módja</string>
+    <string name="mode_standard">Normál mód</string>
+    <string name="mode_standard_note">15 másodpercet vár, majd indít, mint a gyártó eszköze. Nem töröl semmit.</string>
+    <string name="mode_direct">Közvetlen mód</string>
+    <string name="mode_direct_note">Törli a radar hibakódjait és azonnal indít. Olyan radarhoz, amelynek kalibrálása „conditions not met” hibával meghiúsul, mert a C1A67-78 folyton visszatér.</string>
+    <string name="what">Teendő</string>
+    <string name="aim">Radar kalibrálása (célzás)</string>
+    <string name="aim_note">Beméri az autó elé állított reflektort, és eltárolja az új tengelyt.</string>
+    <string name="init">Radar inicializálása</string>
+    <string name="init_note">A radar „System Initialize” eljárása, mint a gyártó eszközében. Nem helyettesíti a kalibrálást.</string>
+    <string name="recheck">Újraolvasás</string>
+    <string name="reading">Olvasás…</string>
+    <string name="prepare_aim">Állítsa fel a reflektort</string>
+    <string name="prepare_init">Radar inicializálása</string>
+    <string name="prepare_aim_note">Ne siessen: a radar eltárolja azt az irányt, amerre a reflektort látja.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Cél észlelve itt</string>
+    <string name="target_none">Nincs cél</string>
+    <string name="target_angle">szög %1$s°</string>
+    <string name="target_none_note">A radar semmit nem lát maga előtt. Cél nélkül a kalibrálás meghiúsul (a kipróbált autón 7-es kód).</string>
+    <string name="checklist">Ezeket ellenőrizze saját maga</string>
+    <string name="check_engine">Gyújtás bekapcsolva, motor leállítva</string>
+    <string name="check_brake">Váltó P vagy üres állásban, rögzítőfék behúzva</string>
+    <string name="check_doors">Ajtók és motorháztető zárva, senki nem ül az autóban és nem ér hozzá</string>
+    <string name="check_target">A reflektor a helyén, kimérve és vízszintben</string>
+    <string name="check_clear">Semmi más nincs a szabad területen, különösen fém nem</string>
+    <string name="check_erase">Hozzájárulok a radar hibakódjainak törléséhez</string>
+    <string name="check_unproven">Tudom, hogy ezt a módszert az én radaromon még nem próbálták</string>
+    <string name="start_aim">Kalibrálás indítása</string>
+    <string name="start_init">Inicializálás indítása</string>
+    <string name="back">Vissza</string>
+    <string name="resting">Várakozás %1$d s</string>
+    <string name="starting">Indítás…</string>
+    <string name="running_aim">A radar mér…</string>
+    <string name="running_init">A radar inicializálódik…</string>
+    <string name="running_note">Ne nyúljon az autóhoz, a célhoz vagy a gyújtáshoz. Ez egy percig is eltarthat.</string>
+    <string name="passed_aim">Sikeres kalibrálás</string>
+    <string name="passed_aim_note">A radar elfogadta az új tengelyt.</string>
+    <string name="passed_init">Sikeres inicializálás</string>
+    <string name="passed_init_note">A radarnak még szüksége lehet kalibrálásra: olvassa ki újra.</string>
+    <string name="next">Ellenőrizze, hogy megmarad-e</string>
+    <string name="next_steps">1. Kapcsolja ki a gyújtást legalább 15 másodpercre.\n2. Kapcsolja be újra, leállított motorral.\n3. Csatlakozzon újra: a C1A67-78 kódnak el kell tűnnie.</string>
+    <string name="drive_carefully">Az első úton tartson távolságot, és legyen kész saját maga fékezni.</string>
+    <string name="failed">Nem sikerült: radarkód %1$d</string>
+    <string name="failed_init_note">A radar elindította az inicializálást, de nem fejezte be. Újabb próba előtt olvassa ki újra a radart.</string>
+    <string name="refused">A radar megtagadta az indítást</string>
+    <string name="refused_standard_note">Válasz: %1$s. Ez történik, ha a C1A67-78 folyton visszatér. Próbálja a közvetlen módot.</string>
+    <string name="refused_direct_note">Válasz: %1$s. Ellenőrizze a gyújtást, a váltót és az akkumulátort, majd próbálja újra.</string>
+    <string name="try_direct">Közvetlen mód kipróbálása</string>
+    <string name="blocked">Nem indult el</string>
+    <string name="no_result">Az eredmény ismeretlen</string>
+    <string name="no_result_note">A radar elindult, de az eredmény nem érkezett meg. Kapcsolja ki és be a gyújtást, csatlakozzon újra, és olvassa ki a kódokat. Addig ne számítson a vészfékezésre.</string>
+    <string name="no_answer">A radar nem válaszol többé</string>
+    <string name="no_answer_note">Az eljárás nem indult el. Ellenőrizze a gyújtást és az adaptert, majd próbálja újra.</string>
+    <string name="again">Újra</string>
+    <string name="back_to_radar">Vissza a radarhoz</string>
+    <string name="get_obdrift">Alkalmazás megtekintése</string>
+    <string name="usb">USB-kábel</string>
+    <string name="usb_none">Nincs bedugott kábel. Az OBDLink EX, ELS27 és más ELM327 kábelek a telefon USB-portjára csatlakoznak, szükség esetén OTG-átalakítóval.</string>
+    <string name="paired">Párosított adapterek (Bluetooth Classic)</string>
+    <string name="paired_none">Még nincs párosítás. Előbb párosítsa az adaptert a Bluetooth-beállításokban (OBDLink MX: nyomja meg a gombját).</string>
+    <string name="pair_new">Új adapter párosítása a Bluetooth-beállításokban</string>
+    <string name="ble">Bluetooth LE adapterek (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Keresés újra</string>
+    <string name="bluetooth_why">Az alkalmazásnak a Közeli eszközök engedélyre van szüksége a Bluetooth-adapterrel való kommunikációhoz. Csak ahhoz csatlakozik, amelyet Ön választ.</string>
+    <string name="bluetooth_allow">Bluetooth engedélyezése</string>
+    <string name="bluetooth_off">A Bluetooth ki van kapcsolva.</string>
+    <string name="bluetooth_settings">Bluetooth-beállítások megnyitása</string>
+    <string name="which">Mely adapterek működnek?</string>
+    <string name="which_show">Lista megjelenítése</string>
+    <string name="which_hide">Lista elrejtése</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic vagy LE</string>
+    <string name="link_usb">USB-kábel</string>
+    <string name="status_tested">Tesztelve</string>
+    <string name="status_expected">Várhatóan működik</string>
+    <string name="status_clone">Másolatonként eltér</string>
+    <string name="status_unsupported">Csak a saját gyártója alkalmazásával működik</string>
+    <string name="choose">Válassza ki az OBD-adaptert</string>
+    <string name="ble_note">Ezeket ne az Android beállításaiban párosítsa: itt válassza ki a sajátját.</string>
+    <plurals name="others">
+        <item quantity="one">%d további eszköz</item>
+        <item quantity="other">%d további eszköz</item>
+    </plurals>
+    <string name="software">Szoftver és kalibráció</string>
+    <string name="not_read">nincs kiolvasva</string>
+    <string name="radar_unread">Hibakódok nincsenek kiolvasva</string>
+    <string name="radar_unread_note">A radar válaszolt, de nem sorolta fel a kódjait. Olvassa ki újra.</string>
+    <string name="mode_direct_warning">Ez nem a gyártó szabványos eljárása.</string>
+    <string name="live">Amit a radar lát</string>
+    <string name="live_note">A reflektort csak akkor mozdítsa el, ha a mérése hibás volt: az autó középvonala dönt, nem a pont.</string>
+    <string name="guide_source">Első generációs első radarral szerelt Mazda modellekhez. Ha a javítási kézikönyve más magasságot ad meg, azt használja.</string>
+    <string name="trouble_shared">Másik alkalmazás is használja ezt az adaptert, és a válaszok összekeverednek. Kényszerítse leállásra a többi OBD-alkalmazást (az OBDriftet is), húzza ki az adaptert 5 másodpercre, majd csatlakozzon újra.</string>
+    <string name="see_guide">A reflektor elhelyezése</string>
+    <string name="obdrift_pitch">Megtanulja, mi a normális az autójánál, és szól, ha eltér tőle.</string>
+    <string name="guide_place">Válasszon helyet</string>
+    <string name="guide_ground">Ellenőrizze a talajt</string>
+    <string name="guide_car">Készítse elő az autót</string>
+    <string name="guide_marks">Jelölje meg az A és B pontot</string>
+    <string name="guide_line">Húzza meg a vonalat, jelölje a C pontot</string>
+    <string name="guide_stand">Állítsa a reflektort a C pont fölé</string>
+    <string name="guide_last">A kalibrálás indítása előtt</string>
+    <string name="picture_place">Felülnézetben a szabadon hagyandó terület az emblémától indul, {5m} távolságban {4m} szélesre nyílik, és {8m} távolságig tart előre. Oldalnézetben {8m} távolságban {1.2m} magasságig ér.</string>
+    <string name="ground_level">Azonos szint</string>
+    <string name="ground_step">Lépcső</string>
+    <string name="ground_slope">Lejtő</string>
+    <string name="picture_marks">Az autó oldalról: az első emblémától függőón lóg a padlón lévő A pontig, a hátsó emblémától egy másik a B pontig.</string>
+    <string name="guide_picture">Felülnézet: az autó mögötti B pontból induló vonal az első embléma alatti A ponton át a C pontig halad, {5m} távolságra előre.</string>
+    <string name="picture_stand">A reflektor vízszintbe állított állványon, {710mm} magasan a padló fölött, nyitott oldalával az autó felé, függőónnal a C pontig.</string>
+    <string name="to_the_car">autó</string>
+    <string name="see_all_steps">A teljes eljárás megtekintése</string>
+    <string name="codes_title">Ha a kalibrálás nem sikerül</string>
+    <string name="codes_note">A radar kódot ad. Ezt írja róluk a javítási kézikönyv:</string>
+    <string name="code_row">%1$d. kód: %2$s</string>
+    <string name="causes">Lehetséges okok</string>
+    <string name="checks">Mit ellenőrizzen</string>
+    <string name="code_again">Ha minden rendben, mégis visszatér, a radar, a tartója vagy a jármű vezérlőegysége lehet hibás: olvassa ki a hibakódjaikat.</string>
+    <string name="code_1">a reflektor rossz helyen van</string>
+    <string name="code_2">a reflektor rossz szögben áll</string>
+    <string name="code_3">több cél</string>
+    <string name="code_4">a cél elmozdult</string>
+    <string name="code_5">nincs cél</string>
+    <string name="code_7">az autó nem volt kész</string>
+    <string name="code_8">az eredmény nem tárolódott</string>
+    <string name="failed_note">Ez a kód nem szerepel a javítási kézikönyv táblázatában. Ellenőrizze a reflektor helyét, távolítsa el a többi fémtárgyat, és senki ne érjen az autóhoz.</string>
+    <string-array name="guide_place_steps">
+        <item>Hagyjon szabadon {8m} hosszú, {4m} széles területet az autó előtt.</item>
+        <item>A színezett térben semmi ne legyen, se fém, se műanyag: {8m} távolságban {1.2m} magasságig legyen szabad.</item>
+        <item>{-30} és {60C} között dolgozzon.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Az autó és a reflektor ugyanazon a sík padlón álljon.</item>
+        <item>A lejtés legfeljebb 1° lehet, hosszirányban és keresztirányban is.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Ürítse ki az utasteret és a csomagtartót.</item>
+        <item>Állítsa be az előírt guminyomást.</item>
+        <item>Tisztítsa meg az első emblémát és a radar homlokfelületét. Semmi ne legyen rájuk ragasztva, különösen fém nem.</item>
+        <item>A radar tápfeszültsége 9,5 és 15,5 V között legyen: gyenge akkumulátorra kössön töltőt.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Elöl: lógassa a függőónt az embléma közepéről, és jelölje meg az A pontot a padlón.</item>
+        <item>Hátul: tegye ugyanezt az embléma közepén, és jelölje meg a B pontot.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Rögzítsen zsinórt a B ponthoz, feszítse előre, és a szabad végét mozgassa, amíg pontosan az A pont fölött halad át. Vonallézer is megfelel.</item>
+        <item>Ezen a vonalon mérjen az A ponttól {5m} távolságot előre, és jelölje meg a C pontot.</item>
+        <item>Mindig B, C, majd A: az A pontnál tartott zsinór oldalra csúszhat.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Rögzítse a reflektort állványra, {710mm} magasan a padló fölött.</item>
+        <item>Állítsa vízszintbe az állvány libellájával.</item>
+        <item>Lógassa a függőónt a reflektor alá, és vigye a C pont fölé.</item>
+        <item>Nézze meg: a visszaverő oldal az autó felé nézzen.</item>
+        <item>Ellenőrizze újra a magasságot és a vízszintet.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Gyújtás bekapcsolva, motor leállítva: a rezgése elrontja a mérést.</item>
+        <item>Váltó P állásban, kézi váltónál üresben.</item>
+        <item>A végéig senki ne üljön be, ne nyisson ajtót és ne érjen az autóhoz.</item>
+        <item>A kalibrálás alatt ne kapcsolja ki a gyújtást.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>A reflektor rosszul van felállítva.</item>
+        <item>Az A, B vagy C pont rosszul van megjelölve.</item>
+        <item>A radar rosszul van felszerelve.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>A reflektor: {710mm} magasan, vízszintben, az autó felé fordítva.</item>
+        <item>A jelölések és a zsinór: B, C, A egy vonalban, A és C között {5m}.</item>
+        <item>A radar és a tartója: szorosan rögzítve, egyenesen, nem elgörbülve.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>A reflektor közelében valami más is visszaveri a hullámokat.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Vigyen el minden visszaverő tárgyat a reflektor környékéről: szerszámokat, kannákat, fémajtókat, parkoló autókat.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>A reflektor elmozdult a radar előtt a mérés közben.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Az állvány stabilan áll: nincs szél, nem leng a függőón, senki nincs a közelben.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>A radar tápfeszültsége kívül esik a 9,5 és 15,5 V közötti tartományon.</item>
+        <item>Túl hideg vagy túl meleg van.</item>
+        <item>A radar, az embléma vagy a reflektor piszkos.</item>
+        <item>A reflektor elgörbült.</item>
+        <item>Nincs reflektor a radar látóterében.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>A feszültség: kössön töltőt az akkumulátorra.</item>
+        <item>A hőmérséklet: {-30} és {60C} között.</item>
+        <item>Tisztítsa meg a radart, az emblémát és a reflektort.</item>
+        <item>Cserélje ki az elgörbült reflektort.</item>
+        <item>A reflektor helye, magassága és iránya.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Az autó megmozdult: egy ajtó, egy beszálló ember, egy elforduló kerék.</item>
+        <item>A kipróbált autón tapasztaltuk: nem volt cél a radar előtt.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automata: váltókar P állásban. Kézi: váltókar üresben.</item>
+        <item>Rögzítőfék behúzva, ajtók zárva, senki nem ül az autóban.</item>
+        <item>A reflektor a helyén van.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>A radar és a jármű vezérlőegysége nem kommunikál megfelelően egymással.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Újabb próba előtt olvassa ki újra a radart.</item>
+        <item>Olvassa ki a többi vezérlőegység hibakódjait teljes körű diagnosztikai műszerrel.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Radarreflektor: nélküle nincs kalibrálás.</item>
+        <item>OBD-adapter bedugva, gyújtás bekapcsolva, motor leállítva.</item>
+        <item>A többi OBD-alkalmazás bezárva.</item>
+    </string-array>
+    <string name="unit_metres">Méter</string>
+    <string name="unit_feet">Láb és hüvelyk</string>
+    <string name="code_stored">%1$s (tárolt)</string>
+    <string name="trouble_no_cable">A kábel nem válaszol. Kényszerítse leállásra a többi OBD-alkalmazást (az OBDriftet is), húzza ki a kábelt az autóból és a telefonból 5 másodpercre, majd dugja be újra: először az autóba.</string>
+    <string name="start_usb">Indítás USB-kábellel</string>
+    <string name="other_adapter">Másik adapter használata</string>
+    <string name="privacy">Adatvédelmi irányelvek</string>
+</resources>

@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Noregulē Mazda priekšējo radaru ar kodu C1A67-78. Bezmaksas, atvērtais kods.
+
+FULL DESCRIPTION
+Vai jūsu Mazda kruīza kontroles radars rāda C1A67-78, un visi rīki atsakās sākt kalibrēšanu?
+
+Kods atgriežas uzreiz pēc izdzēšanas un neļauj sākt. Rīki, kas gaida 15 sekundes, nokavē. MRCC Calibration izdzēš radara kodus un uzreiz palaiž paša radara kalibrēšanu.
+
+KO DARA LIETOTNE
+• Nolasa radara detaļu numurus un kļūdu kodus
+• Palaiž radara inicializēšanu un kalibrēšanu (aiming)
+• Tiešais režīms radaram, kas iestrēdzis pie C1A67-78, standarta režīms pārējiem
+• Soli pa solim parāda, kā novietot atstarotāju, metros vai pēdās
+• Izskaidro neveiksmes kodus un to, kas jāpārbauda
+• Demonstrācija bez automašīnas
+
+KAS JUMS VAJADZĪGS
+• Mazda ar pirmās paaudzes priekšējo radaru
+• OBD adapteris: automašīnā izmēģināti OBDLink MX, CX un EX (USB kabelis)
+• Radara stūra atstarotājs, novietots tā, kā norādīts jūsu remonta rokasgrāmatā. Bez tā kalibrēšana nav iespējama.
+
+EKSPERIMENTĀLI
+Līdz šim pilna kalibrēšana ir izdevusies tikai vienā automašīnā: 2014. gada Mazda 6 2.2D, radars GHP9-67Y1X. Citi radari var atbildēt citādi.
+Šis radars nodrošina arī ārkārtas bremzēšanu: ja tas ir slikti noregulēts, tas var bremzēt par vēlu vai bez iemesla. Lietojat uz savu risku.
+
+PRIVĀTUMS
+Nav konta, nav atļaujas piekļūt internetam. Žurnāli paliek jūsu tālrunī, ja vien paši tos nekopīgojat.
+
+Atvērtais kods (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Neatkarīgs rīks, nav saistīts ar Mazda un nav tās apstiprināts. Mazda ir tās īpašnieka preču zīme. No OBDrift veidotājiem.

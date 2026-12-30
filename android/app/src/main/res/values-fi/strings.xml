@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration -loki</string>
+    <string name="intro">Suuntaa uudelleen Mazdan etututkan, joka on jumissa koodissa C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Taustalla OBDrift</string>
+    <string name="demo_banner">DEMO: autoa ei ole yhdistetty</string>
+    <string name="demo_name">Demoauto</string>
+    <string name="demo">Tutustu ilman autoa</string>
+    <string name="connecting">Yhdistetään autoon…</string>
+    <string name="searching">Haetaan…</string>
+    <string name="share_log">Jaa viimeisin loki</string>
+    <string name="safety">Ennen kuin aloitat</string>
+    <string name="safety_note">Kokeellinen työkalu. Tämä tutka myös jarruttaa hätätilanteessa: väärin suunnattuna se voi jarruttaa myöhään tai turhaan.</string>
+    <string name="not_mazda">Riippumaton työkalu, ei yhteyttä Mazdaan. Ei takuuta: käytät omalla vastuullasi. Emme vastaa mistään vahingoista.</string>
+    <string name="trouble_no_link">Sovitin ei vastannut. Tarkista, että se on kytketty eikä mikään muu sovellus käytä sitä.</string>
+    <string name="trouble_lost">Yhteys sovittimeen katkesi. Yhdistä uudelleen.</string>
+    <string name="trouble_unfit">Tämä sovitin hylkää komennon, jota tutka tarvitsee. Halvat ELM327-kopiot tekevät näin usein: kokeile toista sovitinta.</string>
+    <string name="trouble_no_radar">Auto vastaa, mutta yksikään tutka ei. Tarkista, että virta on päällä. Autossa ei ehkä ole etututkaa, tai se on eri sukupolvea.</string>
+    <string name="radar">Tutka</string>
+    <string name="radar_fault">Tutkan akseli on poikennut</string>
+    <string name="radar_fault_note">Tutka pyytää uutta suuntausta.</string>
+    <string name="radar_ok">Ei akselivikaa</string>
+    <string name="radar_ok_note">Tutka ei pyydä kalibrointia. Tee se vain, jos tutka on irrotettu, vaihdettu tai saanut iskun.</string>
+    <string name="radar_other">Sovellus ei tunne tutkaa</string>
+    <string name="radar_other_note">Sen osanumero ei ole Mazdan tutkan, joten sille ei lähetetä mitään.</string>
+    <string name="part">Osanumero</string>
+    <string name="part_proven">Kalibroitu tällä menetelmällä</string>
+    <string name="part_unproven">Ei vielä kokeiltu tällä menetelmällä</string>
+    <string name="codes">Vikakoodit</string>
+    <string name="none">ei mitään</string>
+    <string name="car">Auto</string>
+    <string name="engine">Moottorin kierrosluku</string>
+    <string name="engine_note">r/min, oltava 0</string>
+    <string name="speed">Nopeus</string>
+    <string name="battery">Tutkan syöttöjännite</string>
+    <string name="battery_weak">matala: kytke laturi</string>
+    <string name="block_moving">Auto liikkuu.</string>
+    <string name="block_engine">Sammuta moottori ja kytke virta uudelleen.</string>
+    <string name="block_unknown">Auto ei ilmoittanut kierroslukua, nopeutta tai jännitettä. Ilman niitä mitään ei käynnistetä.</string>
+    <string name="block_battery">Akun varaus on liian matala. Kytke laturi.</string>
+    <string name="mode">Käynnistystapa</string>
+    <string name="mode_standard">Vakiotila</string>
+    <string name="mode_standard_note">Odottaa 15 sekuntia ja käynnistää sitten, kuten valmistajan testeri. Ei poista mitään.</string>
+    <string name="mode_direct">Suora tila</string>
+    <string name="mode_direct_note">Poistaa tutkan koodit ja käynnistää heti. Tutkalle, jonka kalibrointi epäonnistuu viestillä ”ehdot eivät täyty”, koska C1A67-78 palaa jatkuvasti.</string>
+    <string name="what">Mitä tehdään</string>
+    <string name="aim">Kalibroi tutka (aiming)</string>
+    <string name="aim_note">Mittaa auton edessä olevan heijastimen ja tallentaa uuden akselin.</string>
+    <string name="init">Alusta tutka</string>
+    <string name="init_note">Tutkan ”System Initialize” -toiminto, kuten valmistajan testerissä. Se ei korvaa kalibrointia.</string>
+    <string name="recheck">Lue uudelleen</string>
+    <string name="reading">Luetaan…</string>
+    <string name="prepare_aim">Aseta tutkaheijastin</string>
+    <string name="prepare_init">Alusta tutka</string>
+    <string name="prepare_aim_note">Älä kiirehdi: tutka tallentaa suunnan, jossa se näkee heijastimen.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Kohde havaittu</string>
+    <string name="target_none">Ei kohdetta</string>
+    <string name="target_angle">kulma %1$s°</string>
+    <string name="target_none_note">Tutka ei näe edessään mitään. Ilman kohdetta kalibrointi epäonnistuu (koodi 7 testiautossa).</string>
+    <string name="checklist">Tarkista itse</string>
+    <string name="check_engine">Virta päällä, moottori sammutettu</string>
+    <string name="check_brake">Vaihteisto P-asennossa tai vapaalla, seisontajarru kytkettynä</string>
+    <string name="check_doors">Ovet ja konepelti kiinni, kukaan ei ole autossa eikä koske siihen</string>
+    <string name="check_target">Heijastin on paikallaan, mitattu ja vaakasuorassa</string>
+    <string name="check_clear">Vapaalla alueella ei ole muuta, varsinkaan metallia</string>
+    <string name="check_erase">Hyväksyn tutkan vikakoodien poistamisen</string>
+    <string name="check_unproven">Tiedän, ettei menetelmää ole kokeiltu tutkallani</string>
+    <string name="start_aim">Aloita kalibrointi</string>
+    <string name="start_init">Aloita alustus</string>
+    <string name="back">Takaisin</string>
+    <string name="resting">Odotetaan %1$d s</string>
+    <string name="starting">Käynnistetään…</string>
+    <string name="running_aim">Tutka mittaa…</string>
+    <string name="running_init">Tutka alustuu…</string>
+    <string name="running_note">Älä koske autoon, kohteeseen tai virtalukkoon. Tämä voi kestää minuutin.</string>
+    <string name="passed_aim">Kalibrointi onnistui</string>
+    <string name="passed_aim_note">Tutka hyväksyi uuden akselinsa.</string>
+    <string name="passed_init">Alustus onnistui</string>
+    <string name="passed_init_note">Tutka saattaa vielä tarvita kalibroinnin: lue se uudelleen.</string>
+    <string name="next">Varmista, että tulos pitää</string>
+    <string name="next_steps">1. Katkaise virta vähintään 15 sekunniksi.\n2. Kytke virta uudelleen, moottori sammutettuna.\n3. Yhdistä uudelleen: C1A67-78 pitää olla poissa.</string>
+    <string name="drive_carefully">Pidä ensimmäisellä ajolla turvaväli ja ole valmis jarruttamaan itse.</string>
+    <string name="failed">Ei tehty: tutkan koodi %1$d</string>
+    <string name="failed_init_note">Tutka ajoi alustuksen, mutta ei suorittanut sitä loppuun. Lue tutka uudelleen ennen uutta yritystä.</string>
+    <string name="refused">Tutka kieltäytyi käynnistämästä</string>
+    <string name="refused_standard_note">Vastaus %1$s. Näin käy, kun C1A67-78 palaa jatkuvasti. Kokeile suoraa tilaa.</string>
+    <string name="refused_direct_note">Vastaus %1$s. Tarkista virta, vaihteisto ja akku ja yritä uudelleen.</string>
+    <string name="try_direct">Kokeile suoraa tilaa</string>
+    <string name="blocked">Ei käynnistetty</string>
+    <string name="no_result">Tulos ei ole tiedossa</string>
+    <string name="no_result_note">Tutka käynnisti toiminnon, mutta tulosta ei koskaan tullut. Katkaise ja kytke virta, yhdistä uudelleen ja lue koodit. Älä luota hätäjarrutukseen ennen sitä.</string>
+    <string name="no_answer">Tutka lakkasi vastaamasta</string>
+    <string name="no_answer_note">Toimintoa ei käynnistetty. Tarkista virta ja sovitin ja yritä uudelleen.</string>
+    <string name="again">Yritä uudelleen</string>
+    <string name="back_to_radar">Takaisin tutkaan</string>
+    <string name="get_obdrift">Katso sovellus</string>
+    <string name="usb">USB-kaapeli</string>
+    <string name="usb_none">Kaapelia ei ole kytketty. OBDLink EX, ELS27 ja muut ELM327-kaapelit kytketään puhelimen USB-porttiin, tarvittaessa OTG-sovittimella.</string>
+    <string name="paired">Laiteparit (Bluetooth Classic)</string>
+    <string name="paired_none">Laiteparia ei ole vielä. Muodosta ensin laitepari sovittimen kanssa Bluetooth-asetuksissa (OBDLink MX: paina sen painiketta).</string>
+    <string name="pair_new">Lisää uusi sovitin Bluetooth-asetuksissa</string>
+    <string name="ble">Bluetooth LE -sovittimet (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Hae uudelleen</string>
+    <string name="bluetooth_why">Sovellus tarvitsee Lähellä olevat laitteet -luvan voidakseen viestiä Bluetooth-sovittimen kanssa. Se yhdistää vain valitsemaasi sovittimeen.</string>
+    <string name="bluetooth_allow">Salli Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth on pois päältä.</string>
+    <string name="bluetooth_settings">Avaa Bluetooth-asetukset</string>
+    <string name="which">Mitkä sovittimet toimivat?</string>
+    <string name="which_show">Näytä luettelo</string>
+    <string name="which_hide">Piilota luettelo</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic tai LE</string>
+    <string name="link_usb">USB-kaapeli</string>
+    <string name="status_tested">Testattu</string>
+    <string name="status_expected">Pitäisi toimia</string>
+    <string name="status_clone">Kopiot vaihtelevat</string>
+    <string name="status_unsupported">Toimii vain valmistajan sovelluksella</string>
+    <string name="choose">Valitse OBD-sovitin</string>
+    <string name="ble_note">Älä muodosta näistä laiteparia Androidin asetuksissa: valitse omasi tästä.</string>
+    <plurals name="others">
+        <item quantity="one">%d muu laite</item>
+        <item quantity="other">%d muuta laitetta</item>
+    </plurals>
+    <string name="software">Ohjelmisto ja kalibrointi</string>
+    <string name="not_read">ei luettu</string>
+    <string name="radar_unread">Vikakoodeja ei luettu</string>
+    <string name="radar_unread_note">Tutka vastasi, mutta ei luetellut koodejaan. Lue uudelleen.</string>
+    <string name="mode_direct_warning">Tämä ei ole valmistajan vakiomenettely.</string>
+    <string name="live">Mitä tutka näkee</string>
+    <string name="live_note">Siirrä heijastinta vain, jos mittasi olivat väärin: auton keskilinja ratkaisee, ei piste.</string>
+    <string name="guide_source">Mazda-autoille, joissa on ensimmäisen sukupolven etututka. Jos korjaamokäsikirjasi antaa toisen korkeuden, käytä sitä.</string>
+    <string name="trouble_shared">Toinen sovellus käyttää tätä sovitinta, ja vastaukset menevät sekaisin. Pakota muut OBD-sovellukset (myös OBDrift) pysähtymään, irrota sovitin 5 sekunniksi ja yhdistä uudelleen.</string>
+    <string name="see_guide">Näin asetat heijastimen</string>
+    <string name="obdrift_pitch">Oppii, mikä on autollesi normaalia, ja kertoo, kun se poikkeaa.</string>
+    <string name="guide_place">Valitse paikka</string>
+    <string name="guide_ground">Tarkista alusta</string>
+    <string name="guide_car">Valmistele auto</string>
+    <string name="guide_marks">Merkitse pisteet A ja B</string>
+    <string name="guide_line">Vedä linja, merkitse piste C</string>
+    <string name="guide_stand">Aseta heijastin pisteen C päälle</string>
+    <string name="guide_last">Ennen kuin aloitat kalibroinnin</string>
+    <string name="picture_place">Ylhäältä katsottuna raivattava tila alkaa merkistä ja levenee {4m} leveäksi etäisyydellä {5m}, aina {8m} eteen. Sivulta katsottuna se ulottuu {1.2m} korkeuteen etäisyydellä {8m}.</string>
+    <string name="ground_level">Sama taso</string>
+    <string name="ground_step">Porras</string>
+    <string name="ground_slope">Kaltevuus</string>
+    <string name="picture_marks">Auto sivulta: luotilanka riippuu etumerkistä lattian pisteeseen A, toinen takamerkistä pisteeseen B.</string>
+    <string name="guide_picture">Ylhäältä: linja kulkee auton takana olevasta pisteestä B etumerkin alla olevan pisteen A kautta pisteeseen C, {5m} eteenpäin.</string>
+    <string name="picture_stand">Tutkaheijastin vaakasuoralla jalustalla {710mm} lattian yläpuolella, avoin puoli autoa kohti, luotilanka alas pisteeseen C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Katso koko menettely</string>
+    <string name="codes_title">Jos kalibrointi epäonnistuu</string>
+    <string name="codes_note">Tutka antaa koodin. Näin korjaamokäsikirja kertoo kustakin:</string>
+    <string name="code_row">Koodi %1$d: %2$s</string>
+    <string name="causes">Mahdolliset syyt</string>
+    <string name="checks">Tarkistettavat asiat</string>
+    <string name="code_again">Jos se palaa, vaikka kaikki on kunnossa, vika voi olla tutkassa, sen kiinnikkeessä tai ajoneuvon ohjainyksikössä: lue niiden vikakoodit.</string>
+    <string name="code_1">heijastin väärässä paikassa</string>
+    <string name="code_2">heijastin väärässä kulmassa</string>
+    <string name="code_3">useita kohteita</string>
+    <string name="code_4">kohde liikkui</string>
+    <string name="code_5">ei kohdetta</string>
+    <string name="code_7">auto ei ollut valmis</string>
+    <string name="code_8">tulosta ei tallennettu</string>
+    <string name="failed_note">Tätä koodia ei ole korjaamokäsikirjan taulukossa. Tarkista heijastimen paikka, poista muut metalliesineet äläkä anna kenenkään koskea autoon.</string>
+    <string-array name="guide_place_steps">
+        <item>Pidä auton edessä {8m} vapaana, leveys {4m}.</item>
+        <item>Värillisessä tilassa ei mitään, ei metallia eikä muovia: etäisyydellä {8m} vapaata {1.2m} korkeuteen.</item>
+        <item>Työskentele lämpötilassa {-30} – {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Auto ja heijastin ovat samalla tasaisella lattialla.</item>
+        <item>Kaltevuus enintään 1° pituus- ja sivusuunnassa.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Tyhjennä matkustamo ja tavaratila.</item>
+        <item>Säädä renkaisiin ohjeen mukainen paine.</item>
+        <item>Puhdista etumerkki ja tutkan etupinta. Niihin ei saa olla kiinnitetty mitään, varsinkaan metallia.</item>
+        <item>Tutkan syöttöjännite 9,5–15,5 V: kytke heikkoon akkuun laturi.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Edessä: ripusta luotilanka merkin keskelle ja merkitse piste A lattiaan.</item>
+        <item>Takana: tee samoin merkin keskellä ja merkitse piste B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Kiinnitä naru pisteeseen B, vedä se kireälle eteen ja siirrä vapaata päätä, kunnes naru kulkee tarkalleen pisteen A yli. Linjalaser käy samaan.</item>
+        <item>Mittaa linjaa pitkin {5m} pisteen A eteen ja merkitse piste C.</item>
+        <item>Aina B, C ja sitten A: pisteestä A pidetty naru voi siirtyä sivuun.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Kiinnitä heijastin jalustaan, {710mm} lattian yläpuolelle.</item>
+        <item>Säädä se vaakaan jalustan vesivaa’alla.</item>
+        <item>Ripusta luotilanka heijastimen alle ja tuo se pisteen C päälle.</item>
+        <item>Katso: heijastava puoli on autoa kohti.</item>
+        <item>Tarkista korkeus ja vaakasuoruus uudelleen.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Virta päällä, moottori sammutettuna: sen tärinä pilaa mittauksen.</item>
+        <item>Vaihteisto P-asennossa, käsivaihteisessa vapaalla.</item>
+        <item>Kukaan ei nouse autoon, avaa ovea tai koske autoon ennen kuin on valmista.</item>
+        <item>Älä katkaise virtaa kalibroinnin aikana.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Heijastin on asetettu huonosti.</item>
+        <item>Pisteet A, B tai C on merkitty väärin.</item>
+        <item>Tutka on asennettu huonosti.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Heijastin: korkeus {710mm}, vaakasuorassa, autoa kohti.</item>
+        <item>Merkinnät ja naru: B, C, A samalla linjalla, A:sta C:hen {5m}.</item>
+        <item>Tutka ja sen kiinnike: tiukasti kiinni, suorassa, ei taipunut.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Jokin muu heijastimen lähellä heijastaa aaltoja takaisin.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Poista kaikki heijastavat esineet heijastimen ympäriltä: työkalut, tölkit, metalliovet, pysäköidyt autot.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Heijastin liikkui tutkan edessä mittauksen aikana.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Jalusta seisoo tukevasti: ei tuulta, ei heiluvaa luotilankaa, ei ketään lähellä.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Tutkan syöttöjännite ei ole välillä 9,5–15,5 V.</item>
+        <item>On liian kylmä tai liian kuuma.</item>
+        <item>Tutka, merkki tai heijastin on likainen.</item>
+        <item>Heijastin on taipunut.</item>
+        <item>Tutkan näkökentässä ei ole heijastinta.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Jännite: kytke akkuun laturi.</item>
+        <item>Lämpötila: {-30} – {60C}.</item>
+        <item>Puhdista tutka, merkki ja heijastin.</item>
+        <item>Vaihda taipunut heijastin.</item>
+        <item>Heijastimen paikka, korkeus ja suunta.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Auto liikkui: ovi, joku nousi kyytiin, pyörä kääntyi.</item>
+        <item>Havaittu testiautossa: tutkan edessä ei ollut kohdetta.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automaatti: valitsin P-asennossa. Käsivaihteinen: vaihdekeppi vapaalla.</item>
+        <item>Seisontajarru kytkettynä, ovet kiinni, autossa ei ketään.</item>
+        <item>Heijastin on paikallaan.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Tutka ja ajoneuvon ohjainyksikkö eivät keskustele keskenään kunnolla.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Lue tutka uudelleen ennen uutta yritystä.</item>
+        <item>Lue muiden ohjainyksiköiden vikakoodit täysiverisellä diagnoosilaitteella.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Tutkaheijastin: ilman sitä ei voi kalibroida.</item>
+        <item>OBD-sovitin kytkettynä, virta päällä, moottori sammutettu.</item>
+        <item>Muut OBD-sovellukset suljettu.</item>
+    </string-array>
+    <string name="unit_metres">Metrit</string>
+    <string name="unit_feet">Jalat ja tuumat</string>
+    <string name="code_stored">%1$s (tallennettu)</string>
+    <string name="trouble_no_cable">Kaapeli ei vastaa. Pakota muut OBD-sovellukset (myös OBDrift) pysähtymään, irrota kaapeli autosta ja puhelimesta 5 sekunniksi ja kytke se uudelleen: ensin autoon.</string>
+    <string name="start_usb">Aloita USB-kaapelilla</string>
+    <string name="other_adapter">Käytä toista sovitinta</string>
+    <string name="privacy">Tietosuojakäytäntö</string>
+</resources>

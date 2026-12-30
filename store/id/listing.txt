@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Setel ulang radar depan Mazda yang tertahan di C1A67-78. Gratis, open source.
+
+FULL DESCRIPTION
+Radar cruise control Mazda Anda memunculkan C1A67-78, dan semua alat menolak memulai kalibrasi?
+
+Kode itu muncul lagi segera setelah dihapus dan menghalangi proses. Alat yang menunggu 15 detik sudah terlambat. MRCC Calibration menghapus kode radar dan langsung memulai kalibrasi milik radar itu sendiri.
+
+FUNGSINYA
+• Membaca nomor suku cadang dan kode gangguan radar
+• Memulai inisialisasi radar dan kalibrasinya (pembidikan)
+• Mode langsung untuk radar yang tertahan di C1A67-78, mode standar untuk yang lain
+• Menunjukkan cara memasang reflektor, langkah demi langkah, dalam meter atau kaki
+• Menjelaskan kode kegagalan dan apa yang perlu diperiksa
+• Demo tanpa mobil
+
+YANG ANDA BUTUHKAN
+• Mazda dengan radar depan generasi pertama
+• Adaptor OBD: sudah dicoba di mobil dengan OBDLink MX, CX, dan EX (kabel USB)
+• Reflektor radar, dipasang sesuai buku manual bengkel Anda. Tanpa itu tidak ada kalibrasi.
+
+EKSPERIMENTAL
+Sejauh ini kalibrasi penuh baru berhasil pada satu mobil: Mazda 6 2.2D tahun 2014, radar GHP9-67Y1X. Radar lain bisa menjawab berbeda.
+Radar ini juga melayani pengereman darurat: jika salah disetel, pengereman bisa terlambat atau terjadi tanpa sebab. Gunakan dengan risiko sendiri.
+
+PRIVASI
+Tanpa akun, tanpa izin Internet. Log tetap di ponsel Anda, kecuali Anda membagikannya.
+
+Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Alat independen, tidak berafiliasi dengan atau disetujui oleh Mazda. Mazda adalah merek dagang pemiliknya. Dibuat oleh pembuat OBDrift.

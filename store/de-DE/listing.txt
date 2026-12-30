@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Mazda-Frontradar mit Code C1A67-78 neu ausrichten. Gratis und Open Source.
+
+FULL DESCRIPTION
+Meldet der Tempomatradar Ihres Mazda C1A67-78, und jedes Werkzeug weigert sich, die Kalibrierung zu starten?
+
+Der Code kommt direkt nach dem Löschen zurück und blockiert den Start. Werkzeuge, die 15 Sekunden warten, kommen zu spät. MRCC Calibration löscht die Codes des Radars und startet sofort die radareigene Kalibrierung.
+
+WAS DIE APP TUT
+• Liest Teilenummern und Fehlercodes des Radars
+• Startet die Initialisierung des Radars und seine Kalibrierung (Aiming)
+• Direktmodus für einen Radar, der bei C1A67-78 hängt, Standardmodus für die anderen
+• Zeigt Schritt für Schritt, wie der Reflektor aufgestellt wird, in Metern oder Fuß
+• Erklärt die Fehlschlagcodes und was zu prüfen ist
+• Demo ohne Auto
+
+WAS SIE BRAUCHEN
+• Einen Mazda mit Frontradar der ersten Generation
+• Einen OBD-Adapter: am Auto erprobt mit OBDLink MX, CX und EX (USB-Kabel)
+• Einen Radarreflektor, aufgestellt nach Ihrem Werkstatthandbuch. Ohne ihn keine Kalibrierung.
+
+EXPERIMENTELL
+Eine vollständige Kalibrierung ist bisher an einem Auto gelungen: ein Mazda 6 2.2D von 2014, Radar GHP9-67Y1X. Andere Radare können anders antworten.
+Dieser Radar dient auch der Notbremsung: Schlecht ausgerichtet, kann er zu spät oder grundlos bremsen. Nutzung auf eigene Gefahr.
+
+PRIVAT
+Kein Konto, keine Internetberechtigung. Die Protokolle bleiben auf Ihrem Handy, außer Sie teilen sie.
+
+Open Source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Unabhängiges Werkzeug, weder mit Mazda verbunden noch von Mazda genehmigt. Mazda ist eine Marke ihres Inhabers. Von den Machern von OBDrift.

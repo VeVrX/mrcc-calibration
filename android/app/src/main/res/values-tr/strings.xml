@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration kaydı</string>
+    <string name="intro">C1A67-78 kodunda takılan Mazda ön radarını yeniden hizalar.</string>
+    <string name="powered_by">OBDrift Garage · OBDrift altyapısıyla</string>
+    <string name="demo_banner">DEMO: bağlı araç yok</string>
+    <string name="demo_name">Demo araç</string>
+    <string name="demo">Araç olmadan göz atın</string>
+    <string name="connecting">Araca bağlanılıyor…</string>
+    <string name="searching">Aranıyor…</string>
+    <string name="share_log">Son kaydı paylaş</string>
+    <string name="safety">Başlamadan önce</string>
+    <string name="safety_note">Deneysel araç. Bu radar acil frenlemeyi de yapar: yanlış hizalanırsa geç veya boş yere fren yapabilir.</string>
+    <string name="not_mazda">Bağımsız bir araçtır, Mazda ile bağlantısı yoktur. Garanti verilmez: kullanım riski size aittir. Hiçbir hasardan sorumlu değiliz.</string>
+    <string name="trouble_no_link">Adaptör yanıt vermedi. Takılı olduğunu ve başka bir uygulamanın kullanmadığını kontrol edin.</string>
+    <string name="trouble_lost">Adaptörle bağlantı koptu. Yeniden bağlanın.</string>
+    <string name="trouble_unfit">Bu adaptör radarın ihtiyaç duyduğu bir komutu reddediyor. Ucuz ELM327 kopyalarında sık olur: başka bir adaptör deneyin.</string>
+    <string name="trouble_no_radar">Araç yanıt veriyor ama hiçbir radar yanıt vermiyor. Kontağın açık olduğunu kontrol edin. Bu araçta ön radar olmayabilir veya başka bir nesil olabilir.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Radar ekseni kaymış</string>
+    <string name="radar_fault_note">Radar yeniden hedeflenmek istiyor.</string>
+    <string name="radar_ok">Eksen arızası yok</string>
+    <string name="radar_ok_note">Radar kalibrasyon istemiyor. Yalnızca söküldüyse, değiştirildiyse veya darbe aldıysa yapın.</string>
+    <string name="radar_other">Uygulamanın tanımadığı bir radar</string>
+    <string name="radar_other_note">Parça numarası bir Mazda radarına ait değil, bu yüzden ona hiçbir şey gönderilmeyecek.</string>
+    <string name="part">Parça numarası</string>
+    <string name="part_proven">Bu uygulamanın yöntemiyle kalibre edildi</string>
+    <string name="part_unproven">Bu yöntemle henüz denenmedi</string>
+    <string name="codes">Arıza kodları</string>
+    <string name="none">yok</string>
+    <string name="car">Araç</string>
+    <string name="engine">Motor devri</string>
+    <string name="engine_note">dev/dk, 0 olmalı</string>
+    <string name="speed">Hız</string>
+    <string name="battery">Radar beslemesi</string>
+    <string name="battery_weak">düşük: şarj cihazı bağlayın</string>
+    <string name="block_moving">Araç hareket ediyor.</string>
+    <string name="block_engine">Motoru durdurun ve kontağı yeniden açın.</string>
+    <string name="block_unknown">Araç motor devrini, hızını veya voltajını bildirmedi. Bunlar olmadan hiçbir işlem başlatılmaz.</string>
+    <string name="block_battery">Akü çok zayıf. Şarj cihazı bağlayın.</string>
+    <string name="mode">Başlatma şekli</string>
+    <string name="mode_standard">Standart mod</string>
+    <string name="mode_standard_note">Üretici cihazı gibi 15 saniye bekler, sonra başlatır. Hiçbir şey silmez.</string>
+    <string name="mode_direct">Doğrudan mod</string>
+    <string name="mode_direct_note">Radarın kodlarını siler ve hemen başlatır. C1A67-78 sürekli geri geldiği için kalibrasyonu “conditions not met” hatasıyla başarısız olan radarlar içindir.</string>
+    <string name="what">Ne yapılacak</string>
+    <string name="aim">Radarı kalibre et (hedefleme)</string>
+    <string name="aim_note">Aracın önündeki reflektörü ölçer ve yeni ekseni kaydeder.</string>
+    <string name="init">Radarı ilklendir</string>
+    <string name="init_note">Üretici cihazındaki gibi, radarın “System Initialize” rutini. Kalibrasyonun yerini tutmaz.</string>
+    <string name="recheck">Yeniden oku</string>
+    <string name="reading">Okunuyor…</string>
+    <string name="prepare_aim">Reflektörü yerleştirin</string>
+    <string name="prepare_init">Radarı ilklendirin</string>
+    <string name="prepare_aim_note">Acele etmeyin: radar, reflektörü gördüğü yönü kaydeder.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Hedefin görüldüğü mesafe</string>
+    <string name="target_none">Hedef yok</string>
+    <string name="target_angle">açı %1$s°</string>
+    <string name="target_none_note">Radar önünde hiçbir şey görmüyor. Hedef olmadan kalibrasyon başarısız olur (denendiği araçta kod 7).</string>
+    <string name="checklist">Bunları kendiniz kontrol edin</string>
+    <string name="check_engine">Kontak açık, motor kapalı</string>
+    <string name="check_brake">Vites P veya boşta, park freni çekili</string>
+    <string name="check_doors">Kapılar ve kaput kapalı, araçta kimse yok ve kimse araca dokunmuyor</string>
+    <string name="check_target">Reflektör yerinde, ölçülmüş ve terazide</string>
+    <string name="check_clear">Boş alanda başka hiçbir şey yok, özellikle metal</string>
+    <string name="check_erase">Radarın arıza kodlarının silinmesini kabul ediyorum</string>
+    <string name="check_unproven">Bu yöntemin radarımda denenmediğini biliyorum</string>
+    <string name="start_aim">Kalibrasyonu başlat</string>
+    <string name="start_init">İlklendirmeyi başlat</string>
+    <string name="back">Geri</string>
+    <string name="resting">Bekleniyor %1$d s</string>
+    <string name="starting">Başlatılıyor…</string>
+    <string name="running_aim">Radar ölçüm yapıyor…</string>
+    <string name="running_init">Radar ilklendiriliyor…</string>
+    <string name="running_note">Araca, hedefe veya kontağa dokunmayın. Bu bir dakika sürebilir.</string>
+    <string name="passed_aim">Kalibrasyon başarılı</string>
+    <string name="passed_aim_note">Radar yeni eksenini kabul etti.</string>
+    <string name="passed_init">İlklendirme başarılı</string>
+    <string name="passed_init_note">Radar hâlâ kalibrasyon isteyebilir: yeniden okuyun.</string>
+    <string name="next">Kalıcı olduğunu kontrol edin</string>
+    <string name="next_steps">1. Kontağı en az 15 saniye kapatın.\n2. Motor kapalıyken yeniden açın.\n3. Yeniden bağlanın: C1A67-78 kaybolmuş olmalı.</string>
+    <string name="drive_carefully">İlk sürüşte mesafenizi koruyun ve freni kendiniz basmaya hazır olun.</string>
+    <string name="failed">Yapılamadı: radar kodu %1$d</string>
+    <string name="failed_init_note">Radar ilklendirmeyi çalıştırdı ama tamamlamadı. Yeni bir denemeden önce radarı yeniden okuyun.</string>
+    <string name="refused">Radar başlatmayı reddetti</string>
+    <string name="refused_standard_note">Yanıt %1$s. C1A67-78 sürekli geri geldiğinde bu olur. Doğrudan modu deneyin.</string>
+    <string name="refused_direct_note">Yanıt %1$s. Kontağı, vitesi ve aküyü kontrol edip yeniden deneyin.</string>
+    <string name="try_direct">Doğrudan modu dene</string>
+    <string name="blocked">Başlatılmadı</string>
+    <string name="no_result">Sonuç bilinmiyor</string>
+    <string name="no_result_note">Radar başladı ama sonucu hiç gelmedi. Kontağı kapatıp açın, yeniden bağlanın ve kodlarını okuyun. O zamana kadar acil frenlemeye güvenmeyin.</string>
+    <string name="no_answer">Radar yanıt vermeyi kesti</string>
+    <string name="no_answer_note">Rutin başlatılmadı. Kontağı ve adaptörü kontrol edip yeniden deneyin.</string>
+    <string name="again">Yeniden dene</string>
+    <string name="back_to_radar">Radara dön</string>
+    <string name="get_obdrift">Uygulamayı gör</string>
+    <string name="usb">USB kablo</string>
+    <string name="usb_none">Takılı kablo yok. OBDLink EX, ELS27 ve diğer ELM327 kabloları telefonun USB girişine, gerekirse OTG adaptörüyle bağlanır.</string>
+    <string name="paired">Eşlenmiş adaptörler (Bluetooth Classic)</string>
+    <string name="paired_none">Henüz eşlenen yok. Önce adaptörü Bluetooth ayarlarında eşleyin (OBDLink MX: düğmesine basın).</string>
+    <string name="pair_new">Bluetooth ayarlarında yeni adaptör eşle</string>
+    <string name="ble">Bluetooth LE adaptörler (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Yeniden ara</string>
+    <string name="bluetooth_why">Uygulamanın Bluetooth adaptörüyle iletişim için Yakındaki cihazlar iznine ihtiyacı var. Yalnızca sizin seçtiğinize bağlanır.</string>
+    <string name="bluetooth_allow">Bluetooth’a izin ver</string>
+    <string name="bluetooth_off">Bluetooth kapalı.</string>
+    <string name="bluetooth_settings">Bluetooth ayarlarını aç</string>
+    <string name="which">Hangi adaptörler çalışır?</string>
+    <string name="which_show">Listeyi göster</string>
+    <string name="which_hide">Listeyi gizle</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic veya LE</string>
+    <string name="link_usb">USB kablo</string>
+    <string name="status_tested">Test edildi</string>
+    <string name="status_expected">Çalışması beklenir</string>
+    <string name="status_clone">Kopyaya göre değişir</string>
+    <string name="status_unsupported">Yalnızca kendi üreticisinin uygulamasıyla çalışır</string>
+    <string name="choose">OBD adaptörünüzü seçin</string>
+    <string name="ble_note">Bunları Android ayarlarında eşlemeyin: kendinizinkini buradan seçin.</string>
+    <plurals name="others">
+        <item quantity="one">%d diğer cihaz</item>
+        <item quantity="other">%d diğer cihaz</item>
+    </plurals>
+    <string name="software">Yazılım ve kalibrasyon</string>
+    <string name="not_read">okunmadı</string>
+    <string name="radar_unread">Arıza kodları okunmadı</string>
+    <string name="radar_unread_note">Radar yanıt verdi ama kodlarını listelemedi. Yeniden okuyun.</string>
+    <string name="mode_direct_warning">Bu, üreticinin standart prosedürü değildir.</string>
+    <string name="live">Radarın gördüğü</string>
+    <string name="live_note">Reflektörü yalnızca ölçümleriniz yanlışsa taşıyın: belirleyici olan aracın orta eksenidir, nokta değil.</string>
+    <string name="guide_source">Birinci nesil ön radarlı Mazda araçlar içindir. Servis el kitabınız başka bir yükseklik veriyorsa onu kullanın.</string>
+    <string name="trouble_shared">Bu adaptörü başka bir uygulama kullanıyor ve yanıtlar karışıyor. Diğer OBD uygulamalarını (OBDrift dahil) zorla durdurun, adaptörü 5 saniye çıkarın, sonra yeniden bağlanın.</string>
+    <string name="see_guide">Reflektör nasıl yerleştirilir</string>
+    <string name="obdrift_pitch">Aracınız için neyin normal olduğunu öğrenir ve sapma olunca size haber verir.</string>
+    <string name="guide_place">Yeri seçin</string>
+    <string name="guide_ground">Zemini kontrol edin</string>
+    <string name="guide_car">Aracı hazırlayın</string>
+    <string name="guide_marks">A ve B noktalarını işaretleyin</string>
+    <string name="guide_line">Çizgiyi çekin, C noktasını işaretleyin</string>
+    <string name="guide_stand">Reflektörü C noktasının üstüne kurun</string>
+    <string name="guide_last">Kalibrasyonu başlatmadan önce</string>
+    <string name="picture_place">Üstten bakışta boşaltılacak alan amblemden başlar, {5m} mesafede {4m} genişliğe açılır ve {8m} ileriye kadar uzanır. Yandan bakışta {8m} mesafede {1.2m} yüksekliğe ulaşır.</string>
+    <string name="ground_level">Aynı seviye</string>
+    <string name="ground_step">Basamak</string>
+    <string name="ground_slope">Eğim</string>
+    <string name="picture_marks">Araç yandan: ön amblemden yerdeki A noktasına bir şakul, arka amblemden de B noktasına bir şakul sarkıyor.</string>
+    <string name="guide_picture">Üstten bakış: aracın arkasındaki B noktasından çıkan çizgi, ön amblemin altındaki A noktasından geçip {5m} ilerideki C noktasına gider.</string>
+    <string name="picture_stand">Reflektör terazide bir sehpada, yerden {710mm} yüksekte, açık tarafı araca dönük, C noktasına inen bir şakulle.</string>
+    <string name="to_the_car">araç</string>
+    <string name="see_all_steps">Tüm prosedürü gör</string>
+    <string name="codes_title">Kalibrasyon başarısız olursa</string>
+    <string name="codes_note">Radar bir kod verir. Servis el kitabının her biri için söylediği:</string>
+    <string name="code_row">Kod %1$d: %2$s</string>
+    <string name="causes">Olası nedenler</string>
+    <string name="checks">Kontrol edilecekler</string>
+    <string name="code_again">Her şey yolundayken kod geri geliyorsa radar, braketi veya araç kontrol modülü arızalı olabilir: arıza kodlarını okuyun.</string>
+    <string name="code_1">reflektör yanlış konumda</string>
+    <string name="code_2">reflektör yanlış açıda</string>
+    <string name="code_3">birden fazla hedef</string>
+    <string name="code_4">hedef hareket etti</string>
+    <string name="code_5">hedef yok</string>
+    <string name="code_7">araç hazır değildi</string>
+    <string name="code_8">sonuç kaydedilmedi</string>
+    <string name="failed_note">Bu kod servis el kitabının tablosunda yok. Reflektörün yerini kontrol edin, diğer metal nesneleri kaldırın ve kimsenin araca dokunmasına izin vermeyin.</string>
+    <string-array name="guide_place_steps">
+        <item>Aracın önünde {8m} uzunluğunda, {4m} genişliğinde boş alan bırakın.</item>
+        <item>Renkli alanda metal veya plastik hiçbir şey olmasın: {8m} mesafede {1.2m} yüksekliğe kadar boş olsun.</item>
+        <item>{-30} ile {60C} arasında çalışın.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Araç ve reflektör aynı düz zeminde durmalı.</item>
+        <item>Önden arkaya ve yandan yana eğim 1° değerini geçmemeli.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Kabini ve bagajı boşaltın.</item>
+        <item>Lastikleri belirtilen basınca ayarlayın.</item>
+        <item>Ön amblemi ve radarın yüzünü temizleyin. Üzerlerine hiçbir şey yapıştırılmış olmasın, özellikle metal.</item>
+        <item>Radar beslemesi 9,5 ile 15,5 V arasında olmalı: zayıf aküye şarj cihazı bağlayın.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Ön: şakulü amblemin merkezinden sarkıtın ve yerde A noktasını işaretleyin.</item>
+        <item>Arka: amblemin merkezinde aynısını yapın ve B noktasını işaretleyin.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>B noktasına bir ip sabitleyin, öne doğru gerin ve serbest ucunu ip tam A üzerinden geçene kadar kaydırın. Çizgi lazer de aynı işi görür.</item>
+        <item>Bu çizgi üzerinde A noktasından {5m} ileriyi ölçün ve C noktasını işaretleyin.</item>
+        <item>Her zaman B, C, sonra A: A’da tutulan ip yana kayabilir.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Reflektörü yerden {710mm} yükseklikte bir sehpaya sabitleyin.</item>
+        <item>Sehpanın su terazisiyle teraziye alın.</item>
+        <item>Şakulü reflektörün altından sarkıtın ve C noktasının üstüne getirin.</item>
+        <item>Bakın: yansıtıcı taraf araca dönük olmalı.</item>
+        <item>Yüksekliği ve teraziyi yeniden kontrol edin.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Kontak açık, motor durmuş: motorun titreşimi ölçümü bozar.</item>
+        <item>Vites P’de, manuelde boşta.</item>
+        <item>İşlem bitene kadar kimse araca binmez, kapı açmaz veya araca dokunmaz.</item>
+        <item>Kalibrasyon sırasında kontağı kapatmayın.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflektör yanlış kurulmuş.</item>
+        <item>A, B veya C noktaları yanlış işaretlenmiş.</item>
+        <item>Radar yanlış monte edilmiş.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflektör: {710mm} yükseklikte, terazide, araca dönük.</item>
+        <item>İşaretler ve ip: B, C, A tek çizgide, A’dan C’ye {5m}.</item>
+        <item>Radar ve braketi: sıkı, düz, eğilmemiş.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Reflektörün yakınındaki başka bir şey dalgaları geri yansıtıyor.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Reflektörün çevresindeki tüm yansıtıcı nesneleri kaldırın: aletler, teneke kutular, metal kapılar, park etmiş araçlar.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Ölçüm sırasında reflektör radarın önünde hareket etti.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Sehpa sağlam duruyor: rüzgâr yok, sallanan şakul yok, yakınında kimse yok.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Radar beslemesi 9,5 ile 15,5 V aralığının dışında.</item>
+        <item>Hava çok soğuk veya çok sıcak.</item>
+        <item>Radar, amblem veya reflektör kirli.</item>
+        <item>Reflektör eğilmiş.</item>
+        <item>Radarın görüş alanında reflektör yok.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Voltaj: aküye şarj cihazı bağlayın.</item>
+        <item>Sıcaklık: {-30} ile {60C} arasında.</item>
+        <item>Radarı, amblemi ve reflektörü temizleyin.</item>
+        <item>Eğilmiş reflektörü değiştirin.</item>
+        <item>Reflektörün yeri, yüksekliği ve yönü.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Araç hareket etti: bir kapı, araca binen biri, dönen bir tekerlek.</item>
+        <item>Denendiği araçta görülen: radarın önünde hedef yoktu.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Otomatik: vites kolu P’de. Manuel: vites boşta.</item>
+        <item>Park freni çekili, kapılar kapalı, araçta kimse yok.</item>
+        <item>Reflektör yerinde.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar ile araç kontrol modülü birbiriyle düzgün haberleşmiyor.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Yeni bir denemeden önce radarı yeniden okuyun.</item>
+        <item>Diğer modüllerin arıza kodlarını kapsamlı bir arıza tespit cihazıyla okuyun.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Bir radar reflektörü: o olmadan kalibrasyon olmaz.</item>
+        <item>OBD adaptörü takılı, kontak açık, motor kapalı.</item>
+        <item>Diğer OBD uygulamaları kapalı.</item>
+    </string-array>
+    <string name="unit_metres">Metre</string>
+    <string name="unit_feet">Fit ve inç</string>
+    <string name="code_stored">%1$s (kayıtlı)</string>
+    <string name="trouble_no_cable">Kablo yanıt vermiyor. Diğer OBD uygulamalarını (OBDrift dahil) zorla durdurun, kabloyu araçtan ve telefondan 5 saniye çıkarın, sonra yeniden takın: önce araca.</string>
+    <string name="start_usb">USB kabloyla başla</string>
+    <string name="other_adapter">Başka adaptör kullan</string>
+    <string name="privacy">Gizlilik politikası</string>
+</resources>

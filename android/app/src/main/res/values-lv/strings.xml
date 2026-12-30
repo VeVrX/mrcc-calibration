@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration žurnāls</string>
+    <string name="intro">No jauna noregulē Mazda priekšējo radaru, kas iestrēdzis pie koda C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Darbina OBDrift</string>
+    <string name="demo_banner">DEMO: automašīna nav pievienota</string>
+    <string name="demo_name">Demo automašīna</string>
+    <string name="demo">Apskatīt bez automašīnas</string>
+    <string name="connecting">Savienojas ar automašīnu…</string>
+    <string name="searching">Meklē…</string>
+    <string name="share_log">Kopīgot pēdējo žurnālu</string>
+    <string name="safety">Pirms sākat</string>
+    <string name="safety_note">Eksperimentāls rīks. Šis radars bremzē arī ārkārtas situācijā: ja tas ir slikti noregulēts, tas var bremzēt par vēlu vai bez iemesla.</string>
+    <string name="not_mazda">Neatkarīgs rīks, nav saistīts ar Mazda. Bez garantijas: lietojat uz savu risku. Mēs neatbildam par nekādiem zaudējumiem.</string>
+    <string name="trouble_no_link">Adapteris neatbildēja. Pārbaudiet, vai tas ir pievienots un vai to neizmanto cita lietotne.</string>
+    <string name="trouble_lost">Savienojums ar adapteri pārtrūka. Savienojieties vēlreiz.</string>
+    <string name="trouble_unfit">Šis adapteris noraida komandu, kas vajadzīga radaram. Lētas ELM327 kopijas bieži tā dara: izmēģiniet citu adapteri.</string>
+    <string name="trouble_no_radar">Automašīna atbild, bet neviens radars neatbild. Pārbaudiet, vai aizdedze ir ieslēgta. Šai automašīnai var nebūt priekšējā radara, vai tas ir citas paaudzes.</string>
+    <string name="radar">Radars</string>
+    <string name="radar_fault">Radara ass ir novirzīta</string>
+    <string name="radar_fault_note">Radars prasa noregulēšanu no jauna.</string>
+    <string name="radar_ok">Ass kļūdas nav</string>
+    <string name="radar_ok_note">Radars neprasa kalibrēšanu. Veiciet to tikai tad, ja radars ir noņemts, nomainīts vai saņēmis triecienu.</string>
+    <string name="radar_other">Lietotnei nezināms radars</string>
+    <string name="radar_other_note">Tā detaļas numurs nav Mazda radara numurs, tāpēc tam nekas netiks sūtīts.</string>
+    <string name="part">Detaļas numurs</string>
+    <string name="part_proven">Jau kalibrēts ar šo metodi</string>
+    <string name="part_unproven">Ar šo metodi vēl nav mēģināts</string>
+    <string name="codes">Kļūdu kodi</string>
+    <string name="none">nav</string>
+    <string name="car">Automašīna</string>
+    <string name="engine">Motora apgriezieni</string>
+    <string name="engine_note">apgr./min, jābūt 0</string>
+    <string name="speed">Ātrums</string>
+    <string name="battery">Radara barošana</string>
+    <string name="battery_weak">zems: pievienojiet lādētāju</string>
+    <string name="block_moving">Automašīna kustas.</string>
+    <string name="block_engine">Izslēdziet motoru un no jauna ieslēdziet aizdedzi.</string>
+    <string name="block_unknown">Automašīna nesniedza motora apgriezienus, ātrumu vai spriegumu. Bez tiem nekas netiek palaists.</string>
+    <string name="block_battery">Akumulators ir pārāk izlādējies. Pievienojiet lādētāju.</string>
+    <string name="mode">Palaišanas veids</string>
+    <string name="mode_standard">Standarta režīms</string>
+    <string name="mode_standard_note">Gaida 15 sekundes un tad sāk, kā ražotāja rīks. Neko nedzēš.</string>
+    <string name="mode_direct">Tiešais režīms</string>
+    <string name="mode_direct_note">Izdzēš radara kodus un sāk uzreiz. Radaram, kura kalibrēšana neizdodas ar „nosacījumi nav izpildīti“, jo C1A67-78 nemitīgi atgriežas.</string>
+    <string name="what">Ko darīt</string>
+    <string name="aim">Kalibrēt radaru (aiming)</string>
+    <string name="aim_note">Izmēra atstarotāju automašīnas priekšā un saglabā jauno asi.</string>
+    <string name="init">Inicializēt radaru</string>
+    <string name="init_note">Radara procedūra „System Initialize“, kā ražotāja rīkā. Tā neaizstāj kalibrēšanu.</string>
+    <string name="recheck">Nolasīt vēlreiz</string>
+    <string name="reading">Nolasa…</string>
+    <string name="prepare_aim">Novietojiet atstarotāju</string>
+    <string name="prepare_init">Radara inicializēšana</string>
+    <string name="prepare_aim_note">Nesteidzieties: radars saglabā virzienu, kurā tas redz atstarotāju.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Mērķis redzams pie</string>
+    <string name="target_none">Mērķa nav</string>
+    <string name="target_angle">leņķis %1$s°</string>
+    <string name="target_none_note">Radars sev priekšā neko neredz. Bez mērķa kalibrēšana neizdodas (kods 7 izmēģinātajā automašīnā).</string>
+    <string name="checklist">Pārbaudiet paši</string>
+    <string name="check_engine">Aizdedze ieslēgta, motors izslēgts</string>
+    <string name="check_brake">Pārnesumkārba pozīcijā P vai neitrāli, stāvbremze ieslēgta</string>
+    <string name="check_doors">Durvis un motora pārsegs aizvērti, automašīnā neviena nav un neviens tai nepieskaras</string>
+    <string name="check_target">Atstarotājs ir vietā, izmērīts un nolīmeņots</string>
+    <string name="check_clear">Brīvajā zonā nekā cita nav, īpaši metāla</string>
+    <string name="check_erase">Piekrītu izdzēst radara kļūdu kodus</string>
+    <string name="check_unproven">Zinu, ka šī metode ar manu radaru nav mēģināta</string>
+    <string name="start_aim">Sākt kalibrēšanu</string>
+    <string name="start_init">Sākt inicializēšanu</string>
+    <string name="back">Atpakaļ</string>
+    <string name="resting">Gaida %1$d s</string>
+    <string name="starting">Sāk…</string>
+    <string name="running_aim">Radars mēra…</string>
+    <string name="running_init">Radars inicializējas…</string>
+    <string name="running_note">Neaiztieciet automašīnu, mērķi un aizdedzi. Tas var aizņemt minūti.</string>
+    <string name="passed_aim">Kalibrēšana izdevās</string>
+    <string name="passed_aim_note">Radars pieņēma jauno asi.</string>
+    <string name="passed_init">Inicializēšana izdevās</string>
+    <string name="passed_init_note">Radaram vēl var būt vajadzīga kalibrēšana: nolasiet to vēlreiz.</string>
+    <string name="next">Pārbaudiet, vai saglabājas</string>
+    <string name="next_steps">1. Izslēdziet aizdedzi vismaz uz 15 sekundēm.\n2. Ieslēdziet to atkal, neiedarbinot motoru.\n3. Savienojieties vēlreiz: C1A67-78 jābūt pazudušam.</string>
+    <string name="drive_carefully">Pirmajā braucienā ievērojiet distanci un esiet gatavi bremzēt paši.</string>
+    <string name="failed">Nav izpildīts: radara kods %1$d</string>
+    <string name="failed_init_note">Radars sāka inicializēšanu, bet to nepabeidza. Pirms jauna mēģinājuma nolasiet radaru vēlreiz.</string>
+    <string name="refused">Radars atteicās sākt</string>
+    <string name="refused_standard_note">Atbilde %1$s. Tā notiek, kad C1A67-78 nemitīgi atgriežas. Izmēģiniet tiešo režīmu.</string>
+    <string name="refused_direct_note">Atbilde %1$s. Pārbaudiet aizdedzi, pārnesumkārbu un akumulatoru, tad mēģiniet vēlreiz.</string>
+    <string name="try_direct">Izmēģināt tiešo režīmu</string>
+    <string name="blocked">Nav palaists</string>
+    <string name="no_result">Rezultāts nav zināms</string>
+    <string name="no_result_note">Radars sāka, bet rezultāts tā arī nepienāca. Izslēdziet un ieslēdziet aizdedzi, savienojieties vēlreiz un nolasiet tā kodus. Līdz tam nepaļaujieties uz ārkārtas bremzēšanu.</string>
+    <string name="no_answer">Radars vairs neatbild</string>
+    <string name="no_answer_note">Procedūra netika sākta. Pārbaudiet aizdedzi un adapteri, tad mēģiniet vēlreiz.</string>
+    <string name="again">Mēģināt vēlreiz</string>
+    <string name="back_to_radar">Atpakaļ pie radara</string>
+    <string name="get_obdrift">Skatīt lietotni</string>
+    <string name="usb">USB kabelis</string>
+    <string name="usb_none">Kabelis nav pievienots. OBDLink EX, ELS27 un citi ELM327 kabeļi jāpievieno tālruņa USB portam, ja vajag, ar OTG adapteri.</string>
+    <string name="paired">Savienotie pārī adapteri (Bluetooth Classic)</string>
+    <string name="paired_none">Vēl nekas nav savienots pārī. Vispirms savienojiet adapteri pārī Bluetooth iestatījumos (OBDLink MX: nospiediet tā pogu).</string>
+    <string name="pair_new">Savienot pārī jaunu adapteri Bluetooth iestatījumos</string>
+    <string name="ble">Bluetooth LE adapteri (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Meklēt vēlreiz</string>
+    <string name="bluetooth_why">Lietotnei vajadzīga atļauja „Tuvumā esošas ierīces“, lai sazinātos ar Bluetooth adapteri. Tā savienojas tikai ar jūsu izvēlēto.</string>
+    <string name="bluetooth_allow">Atļaut Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth ir izslēgts.</string>
+    <string name="bluetooth_settings">Atvērt Bluetooth iestatījumus</string>
+    <string name="which">Kuri adapteri der?</string>
+    <string name="which_show">Rādīt sarakstu</string>
+    <string name="which_hide">Paslēpt sarakstu</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic vai LE</string>
+    <string name="link_usb">USB kabelis</string>
+    <string name="status_tested">Pārbaudīts</string>
+    <string name="status_expected">Vajadzētu darboties</string>
+    <string name="status_clone">Kopijas atšķiras</string>
+    <string name="status_unsupported">Darbojas tikai ar ražotāja lietotni</string>
+    <string name="choose">Izvēlieties OBD adapteri</string>
+    <string name="ble_note">Nesavienojiet tos pārī Android iestatījumos: izvēlieties savējo šeit.</string>
+    <plurals name="others">
+        <item quantity="zero">%d citu ierīču</item>
+        <item quantity="one">%d cita ierīce</item>
+        <item quantity="other">%d citas ierīces</item>
+    </plurals>
+    <string name="software">Programmatūra un kalibrācija</string>
+    <string name="not_read">nav nolasīts</string>
+    <string name="radar_unread">Kļūdu kodi nav nolasīti</string>
+    <string name="radar_unread_note">Radars atbildēja, bet neuzskaitīja kodus. Nolasiet vēlreiz.</string>
+    <string name="mode_direct_warning">Šī nav ražotāja standarta procedūra.</string>
+    <string name="live">Ko redz radars</string>
+    <string name="live_note">Pārvietojiet atstarotāju tikai tad, ja mērījumi bija kļūdaini: izšķir automašīnas viduslīnija, nevis punkts.</string>
+    <string name="guide_source">Mazda automašīnām ar pirmās paaudzes priekšējo radaru. Ja jūsu remonta rokasgrāmatā norādīts cits augstums, izmantojiet to.</string>
+    <string name="trouble_shared">Šo adapteri izmanto cita lietotne, un atbildes sajaucas. Piespiedu kārtā apturiet citas OBD lietotnes (arī OBDrift), atvienojiet adapteri uz 5 sekundēm, tad savienojieties vēlreiz.</string>
+    <string name="see_guide">Kā novietot atstarotāju</string>
+    <string name="obdrift_pitch">Iemācās, kas jūsu auto ir normāli, un ziņo, kad rodas novirze.</string>
+    <string name="guide_place">Izvēlieties vietu</string>
+    <string name="guide_ground">Pārbaudiet grīdu</string>
+    <string name="guide_car">Sagatavojiet automašīnu</string>
+    <string name="guide_marks">Atzīmējiet punktus A un B</string>
+    <string name="guide_line">Novelciet līniju, atzīmējiet punktu C</string>
+    <string name="guide_stand">Novietojiet atstarotāju virs punkta C</string>
+    <string name="guide_last">Pirms kalibrēšanas sākšanas</string>
+    <string name="picture_place">No augšas: brīvā zona sākas pie emblēmas un paplašinās līdz {4m} platumā pie {5m}, līdz pat {8m} uz priekšu. No sāniem: pie {8m} tā sasniedz {1.2m} augstumu.</string>
+    <string name="ground_level">Vienā līmenī</string>
+    <string name="ground_step">Pakāpiens</string>
+    <string name="ground_slope">Slīpums</string>
+    <string name="picture_marks">Automašīna no sāniem: svērtenis karājas no priekšējās emblēmas līdz punktam A uz grīdas, otrs – no aizmugurējās emblēmas līdz punktam B.</string>
+    <string name="guide_picture">Skats no augšas: līnija iet no punkta B aiz automašīnas caur punktu A zem priekšējās emblēmas līdz punktam C, {5m} priekšā.</string>
+    <string name="picture_stand">Atstarotājs uz nolīmeņota statīva, {710mm} virs grīdas, ar atvērto pusi pret automašīnu, svērtenis nolaists līdz punktam C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Visa procedūra</string>
+    <string name="codes_title">Ja kalibrēšana neizdodas</string>
+    <string name="codes_note">Radars parāda kodu. Ko par katru saka remonta rokasgrāmata:</string>
+    <string name="code_row">Kods %1$d: %2$s</string>
+    <string name="causes">Iespējamie cēloņi</string>
+    <string name="checks">Ko pārbaudīt</string>
+    <string name="code_again">Ja kods atgriežas, lai gan viss ir kārtībā, bojāts var būt radars, tā kronšteins vai automašīnas vadības bloks: nolasiet to kļūdu kodus.</string>
+    <string name="code_1">atstarotājs nepareizā vietā</string>
+    <string name="code_2">atstarotājs nepareizā leņķī</string>
+    <string name="code_3">vairāki mērķi</string>
+    <string name="code_4">mērķis izkustējās</string>
+    <string name="code_5">nav mērķa</string>
+    <string name="code_7">automašīna nebija gatava</string>
+    <string name="code_8">rezultāts nav saglabāts</string>
+    <string name="failed_note">Šī koda nav remonta rokasgrāmatas tabulā. Pārbaudiet atstarotāja vietu, noņemiet citus metāla priekšmetus un neļaujiet nevienam pieskarties automašīnai.</string>
+    <string-array name="guide_place_steps">
+        <item>Automašīnas priekšā atstājiet brīvus {8m}, {4m} platumā.</item>
+        <item>Krāsotajā zonā nekā, ne metāla, ne plastmasas: pie {8m} brīvs līdz {1.2m} augstumam.</item>
+        <item>Strādājiet temperatūrā no {-30} līdz {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Automašīna un atstarotājs stāv uz vienas un tās pašas līdzenas grīdas.</item>
+        <item>Slīpums ne vairāk kā 1° – no priekšas uz aizmuguri un no sāniem uz sāniem.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Iztukšojiet salonu un bagāžnieku.</item>
+        <item>Piesūknējiet riepas līdz noteiktajam spiedienam.</item>
+        <item>Notīriet priekšējo emblēmu un radara priekšpusi. Uz tām nedrīkst būt nekas pielīmēts, īpaši metāls.</item>
+        <item>Radara barošana no 9,5 līdz 15,5 V: ja akumulators ir vājš, pievienojiet lādētāju.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Priekšā: nolaidiet svērteni no emblēmas centra un atzīmējiet uz grīdas punktu A.</item>
+        <item>Aizmugurē: tāpat no emblēmas centra atzīmējiet punktu B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Nostipriniet auklu punktā B, stingri nostiepiet uz priekšu un virziet brīvo galu, līdz aukla iet tieši pāri A. Līniju lāzers dara to pašu.</item>
+        <item>Pa šo līniju nomēriet {5m} uz priekšu no A un atzīmējiet punktu C.</item>
+        <item>Vienmēr B, C, tad A: aukla, ko tur pie A, var novirzīties sānis.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Nostipriniet atstarotāju uz statīva {710mm} virs grīdas.</item>
+        <item>Nolīmeņojiet to pēc statīva līmeņrāža burbuļa.</item>
+        <item>Iekariet svērteni zem atstarotāja un novietojiet virs punkta C.</item>
+        <item>Pārliecinieties: atstarojošā puse ir pret automašīnu.</item>
+        <item>Vēlreiz pārbaudiet augstumu un līmeni.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Aizdedze ieslēgta, motors izslēgts: tā vibrācijas izkropļo mērījumu.</item>
+        <item>Pārnesumkārba pozīcijā P, mehāniskajai – neitrāli.</item>
+        <item>Līdz beigām neviens neiekāpj, neatver durvis un nepieskaras automašīnai.</item>
+        <item>Kalibrēšanas laikā neizslēdziet aizdedzi.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Atstarotājs ir novietots nepareizi.</item>
+        <item>Punkti A, B vai C ir atzīmēti nepareizi.</item>
+        <item>Radars ir uzstādīts nepareizi.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Atstarotājs: {710mm} augstumā, nolīmeņots, pret automašīnu.</item>
+        <item>Atzīmes un aukla: B, C, A uz vienas līnijas, {5m} no A līdz C.</item>
+        <item>Radars un tā kronšteins: pievilkti, taisni, nesaliekti.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Vēl kaut kas pie atstarotāja atstaro viļņus.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Aizvāciet visus atstarojošos priekšmetus ap atstarotāju: instrumentus, kannas, metāla durvis, stāvošas automašīnas.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Mērījuma laikā atstarotājs radara priekšā izkustējās.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Statīvs stāv stingri: nav vēja, svērtenis nešūpojas, tuvumā neviena nav.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Radara barošanas spriegums ir ārpus robežām no 9,5 līdz 15,5 V.</item>
+        <item>Ir pārāk auksts vai pārāk karsts.</item>
+        <item>Radars, emblēma vai atstarotājs ir netīrs.</item>
+        <item>Atstarotājs ir saliekts.</item>
+        <item>Radara redzes laukā nav atstarotāja.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Spriegums: pievienojiet akumulatoram lādētāju.</item>
+        <item>Temperatūra: no {-30} līdz {60C}.</item>
+        <item>Notīriet radaru, emblēmu un atstarotāju.</item>
+        <item>Nomainiet saliektu atstarotāju.</item>
+        <item>Atstarotāja vieta, augstums un virziens.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Automašīna izkustējās: durvis, kāds kāpj iekšā, pagriezās ritenis.</item>
+        <item>Novērots izmēģinātajā automašīnā: radara priekšā nav mērķa.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automātiskā: selektors pozīcijā P. Mehāniskā: svira neitrālā stāvoklī.</item>
+        <item>Stāvbremze ieslēgta, durvis aizvērtas, automašīnā neviena nav.</item>
+        <item>Atstarotājs ir vietā.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radars un automašīnas vadības bloks savā starpā pareizi nesazinās.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Pirms jauna mēģinājuma nolasiet radaru vēlreiz.</item>
+        <item>Ar pilnvērtīgu diagnostikas iekārtu nolasiet pārējo bloku kļūdu kodus.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Radara stūra atstarotājs: bez tā kalibrēšana nav iespējama.</item>
+        <item>OBD adapteris pievienots, aizdedze ieslēgta, motors izslēgts.</item>
+        <item>Citas OBD lietotnes aizvērtas.</item>
+    </string-array>
+    <string name="unit_metres">Metri</string>
+    <string name="unit_feet">Pēdas un collas</string>
+    <string name="code_stored">%1$s (atmiņā)</string>
+    <string name="trouble_no_cable">Kabelis neatbild. Piespiedu kārtā apturiet citas OBD lietotnes (arī OBDrift), uz 5 sekundēm atvienojiet kabeli no automašīnas un tālruņa, tad pievienojiet atkal: vispirms automašīnai.</string>
+    <string name="start_usb">Sākt ar USB kabeli</string>
+    <string name="other_adapter">Lietot citu adapteri</string>
+    <string name="privacy">Privātuma politika</string>
+</resources>

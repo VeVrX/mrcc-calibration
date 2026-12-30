@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Nastaví predný radar Mazda zaseknutý na kóde C1A67-78. Zadarmo, open source.
+
+FULL DESCRIPTION
+Hlási radar tempomatu vo vašom vozidle Mazda kód C1A67-78 a žiadny nástroj nechce spustiť kalibráciu?
+
+Kód sa hneď po vymazaní vráti a spustenie zablokuje. Nástroje, ktoré čakajú 15 sekúnd, prídu neskoro. MRCC Calibration vymaže kódy radaru a ihneď spustí vlastnú kalibráciu radaru.
+
+ČO APLIKÁCIA ROBÍ
+• Načíta čísla dielov a chybové kódy radaru
+• Spustí inicializáciu radaru a jeho kalibráciu (nastavenie)
+• Priamy režim pre radar zaseknutý na C1A67-78, štandardný režim pre ostatné
+• Krok za krokom ukáže, ako umiestniť odrážač, v metroch alebo v stopách
+• Vysvetlí kódy zlyhania a čo skontrolovať
+• Ukážka bez auta
+
+ČO POTREBUJETE
+• Vozidlo Mazda s predným radarom prvej generácie
+• Adaptér OBD: vyskúšané na aute s OBDLink MX, CX a EX (kábel USB)
+• Radarový odrážač umiestnený podľa vašej dielenskej príručky. Bez neho kalibrácia nie je možná.
+
+EXPERIMENTÁLNE
+Úplná kalibrácia zatiaľ prebehla úspešne na jedinom aute: Mazda 6 2.2D z roku 2014, radar GHP9-67Y1X. Iné radary môžu reagovať inak.
+Tento radar slúži aj na núdzové brzdenie: zle nastavený môže brzdiť neskoro alebo bezdôvodne. Používate na vlastné riziko.
+
+SÚKROMIE
+Bez účtu, bez povolenia na internet. Protokoly zostávajú v telefóne, kým ich sami nezdieľate.
+
+Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Nezávislý nástroj, nespojený so spoločnosťou Mazda ani ňou neschválený. Mazda je ochranná známka svojho vlastníka. Od tvorcov OBDrift.

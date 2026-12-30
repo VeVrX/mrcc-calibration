@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Nhật ký MRCC Calibration</string>
+    <string name="intro">Căn chỉnh lại radar trước Mazda bị kẹt ở mã C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Vận hành bởi OBDrift</string>
+    <string name="demo_banner">DEMO: chưa kết nối xe nào</string>
+    <string name="demo_name">Xe demo</string>
+    <string name="demo">Xem thử không cần xe</string>
+    <string name="connecting">Đang kết nối với xe…</string>
+    <string name="searching">Đang tìm…</string>
+    <string name="share_log">Chia sẻ nhật ký gần nhất</string>
+    <string name="safety">Trước khi bắt đầu</string>
+    <string name="safety_note">Công cụ thử nghiệm. Radar này cũng phanh khẩn cấp: nếu căn chỉnh sai, nó có thể phanh trễ hoặc phanh vô cớ.</string>
+    <string name="not_mazda">Công cụ độc lập, không liên kết với Mazda. Không bảo hành: tự chịu rủi ro khi sử dụng. Chúng tôi không chịu trách nhiệm về bất kỳ thiệt hại nào.</string>
+    <string name="trouble_no_link">Bộ chuyển đổi không phản hồi. Hãy kiểm tra nó đã được cắm và không có ứng dụng nào khác đang dùng.</string>
+    <string name="trouble_lost">Đã mất kết nối với bộ chuyển đổi. Hãy kết nối lại.</string>
+    <string name="trouble_unfit">Bộ chuyển đổi này từ chối một lệnh mà radar cần. Các bản sao ELM327 rẻ tiền thường như vậy: hãy thử bộ khác.</string>
+    <string name="trouble_no_radar">Xe có phản hồi nhưng không radar nào phản hồi. Hãy kiểm tra khóa điện đã bật. Xe này có thể không có radar trước, hoặc dùng radar thế hệ khác.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Trục radar bị lệch</string>
+    <string name="radar_fault_note">Radar yêu cầu được căn chỉnh lại.</string>
+    <string name="radar_ok">Không có lỗi trục</string>
+    <string name="radar_ok_note">Radar không yêu cầu hiệu chuẩn. Chỉ hiệu chuẩn khi radar đã được tháo, thay mới hoặc bị va đập.</string>
+    <string name="radar_other">Radar ứng dụng không nhận biết</string>
+    <string name="radar_other_note">Mã phụ tùng không phải của radar Mazda, nên sẽ không có gì được gửi đến nó.</string>
+    <string name="part">Mã phụ tùng</string>
+    <string name="part_proven">Đã hiệu chuẩn được bằng cách của ứng dụng này</string>
+    <string name="part_unproven">Chưa thử bằng cách này</string>
+    <string name="codes">Mã lỗi</string>
+    <string name="none">không có</string>
+    <string name="car">Xe</string>
+    <string name="engine">Tốc độ động cơ</string>
+    <string name="engine_note">vòng/phút, phải bằng 0</string>
+    <string name="speed">Tốc độ xe</string>
+    <string name="battery">Điện áp cấp cho radar</string>
+    <string name="battery_weak">thấp: hãy nối bộ sạc</string>
+    <string name="block_moving">Xe đang di chuyển.</string>
+    <string name="block_engine">Tắt máy rồi bật lại khóa điện.</string>
+    <string name="block_unknown">Xe không cung cấp tốc độ động cơ, tốc độ xe hoặc điện áp. Thiếu các thông số này thì không khởi chạy gì cả.</string>
+    <string name="block_battery">Ắc quy quá yếu. Hãy nối bộ sạc.</string>
+    <string name="mode">Cách khởi chạy</string>
+    <string name="mode_standard">Chế độ tiêu chuẩn</string>
+    <string name="mode_standard_note">Đợi 15 giây rồi khởi chạy, giống công cụ của hãng. Không xóa gì.</string>
+    <string name="mode_direct">Chế độ trực tiếp</string>
+    <string name="mode_direct_note">Xóa mã lỗi của radar và khởi chạy ngay. Dành cho radar hiệu chuẩn thất bại với thông báo “chưa đủ điều kiện” vì C1A67-78 cứ xuất hiện lại.</string>
+    <string name="what">Chọn thao tác</string>
+    <string name="aim">Hiệu chuẩn radar (căn hướng)</string>
+    <string name="aim_note">Đo tấm phản xạ đặt trước xe và lưu trục mới.</string>
+    <string name="init">Khởi tạo radar</string>
+    <string name="init_note">Quy trình “System Initialize” của radar, như trong công cụ của hãng. Nó không thay thế việc hiệu chuẩn.</string>
+    <string name="recheck">Đọc lại</string>
+    <string name="reading">Đang đọc…</string>
+    <string name="prepare_aim">Đặt tấm phản xạ</string>
+    <string name="prepare_init">Khởi tạo radar</string>
+    <string name="prepare_aim_note">Hãy làm thong thả: radar lưu lại hướng mà nó nhìn thấy tấm phản xạ.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Thấy mục tiêu ở</string>
+    <string name="target_none">Không có mục tiêu</string>
+    <string name="target_angle">góc %1$s°</string>
+    <string name="target_none_note">Radar không thấy gì phía trước. Không có mục tiêu thì hiệu chuẩn sẽ thất bại (mã 7 trên xe đã thử).</string>
+    <string name="checklist">Bạn tự kiểm tra</string>
+    <string name="check_engine">Khóa điện bật, động cơ tắt</string>
+    <string name="check_brake">Cần số ở P hoặc số N, đã kéo phanh đỗ</string>
+    <string name="check_doors">Cửa và nắp ca-pô đã đóng, không ai ở trong xe hay chạm vào xe</string>
+    <string name="check_target">Tấm phản xạ đã đặt đúng chỗ, đã đo và cân bằng</string>
+    <string name="check_clear">Không có gì khác trong vùng trống, nhất là kim loại</string>
+    <string name="check_erase">Tôi đồng ý xóa mã lỗi của radar</string>
+    <string name="check_unproven">Tôi biết cách này chưa được thử trên radar của tôi</string>
+    <string name="start_aim">Bắt đầu hiệu chuẩn</string>
+    <string name="start_init">Bắt đầu khởi tạo</string>
+    <string name="back">Quay lại</string>
+    <string name="resting">Đang chờ %1$d giây</string>
+    <string name="starting">Đang khởi chạy…</string>
+    <string name="running_aim">Radar đang đo…</string>
+    <string name="running_init">Radar đang khởi tạo…</string>
+    <string name="running_note">Không chạm vào xe, mục tiêu hay khóa điện. Có thể mất một phút.</string>
+    <string name="passed_aim">Hiệu chuẩn thành công</string>
+    <string name="passed_aim_note">Radar đã chấp nhận trục mới.</string>
+    <string name="passed_init">Khởi tạo thành công</string>
+    <string name="passed_init_note">Radar có thể vẫn cần hiệu chuẩn: hãy đọc lại.</string>
+    <string name="next">Kiểm tra kết quả còn giữ</string>
+    <string name="next_steps">1. Tắt khóa điện ít nhất 15 giây.\n2. Bật lại, động cơ tắt.\n3. Kết nối lại: C1A67-78 phải biến mất.</string>
+    <string name="drive_carefully">Trong chuyến chạy đầu tiên, hãy giữ khoảng cách và sẵn sàng tự phanh.</string>
+    <string name="failed">Chưa xong: mã radar %1$d</string>
+    <string name="failed_init_note">Radar đã chạy khởi tạo nhưng không hoàn tất. Hãy đọc lại radar trước khi thử lần nữa.</string>
+    <string name="refused">Radar từ chối khởi chạy</string>
+    <string name="refused_standard_note">Phản hồi %1$s. Điều này xảy ra khi C1A67-78 cứ xuất hiện lại. Hãy thử chế độ trực tiếp.</string>
+    <string name="refused_direct_note">Phản hồi %1$s. Kiểm tra khóa điện, hộp số và ắc quy rồi thử lại.</string>
+    <string name="try_direct">Thử chế độ trực tiếp</string>
+    <string name="blocked">Chưa khởi chạy</string>
+    <string name="no_result">Không rõ kết quả</string>
+    <string name="no_result_note">Radar đã khởi chạy nhưng không bao giờ trả kết quả. Tắt rồi bật lại khóa điện, kết nối lại và đọc mã lỗi. Cho đến lúc đó, đừng trông cậy vào phanh khẩn cấp.</string>
+    <string name="no_answer">Radar ngừng phản hồi</string>
+    <string name="no_answer_note">Quy trình chưa được khởi chạy. Kiểm tra khóa điện và bộ chuyển đổi rồi thử lại.</string>
+    <string name="again">Thử lại</string>
+    <string name="back_to_radar">Về màn hình radar</string>
+    <string name="get_obdrift">Xem ứng dụng</string>
+    <string name="usb">Cáp USB</string>
+    <string name="usb_none">Chưa cắm cáp. Cáp OBDLink EX, ELS27 và các cáp ELM327 khác cắm vào cổng USB của điện thoại, dùng đầu chuyển OTG nếu cần.</string>
+    <string name="paired">Bộ chuyển đổi đã ghép nối (Bluetooth Classic)</string>
+    <string name="paired_none">Chưa ghép nối gì. Trước tiên hãy ghép nối trong cài đặt Bluetooth (OBDLink MX: nhấn nút trên thiết bị).</string>
+    <string name="pair_new">Ghép nối bộ mới trong cài đặt Bluetooth</string>
+    <string name="ble">Bộ chuyển đổi Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Tìm lại</string>
+    <string name="bluetooth_why">Ứng dụng cần quyền Thiết bị ở gần để giao tiếp với bộ chuyển đổi Bluetooth. Ứng dụng chỉ kết nối với bộ bạn chọn.</string>
+    <string name="bluetooth_allow">Cho phép Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth đang tắt.</string>
+    <string name="bluetooth_settings">Mở cài đặt Bluetooth</string>
+    <string name="which">Bộ chuyển đổi nào dùng được?</string>
+    <string name="which_show">Xem danh sách</string>
+    <string name="which_hide">Ẩn danh sách</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic hoặc LE</string>
+    <string name="link_usb">Cáp USB</string>
+    <string name="status_tested">Đã thử</string>
+    <string name="status_expected">Có thể dùng được</string>
+    <string name="status_clone">Tùy bản sao</string>
+    <string name="status_unsupported">Chỉ chạy với ứng dụng của hãng đó</string>
+    <string name="choose">Chọn bộ chuyển đổi OBD</string>
+    <string name="ble_note">Đừng ghép nối các bộ này trong cài đặt Android: hãy chọn tại đây.</string>
+    <plurals name="others">
+        <item quantity="other">%d thiết bị khác</item>
+    </plurals>
+    <string name="software">Phần mềm và dữ liệu hiệu chỉnh</string>
+    <string name="not_read">chưa đọc</string>
+    <string name="radar_unread">Chưa đọc được mã lỗi</string>
+    <string name="radar_unread_note">Radar có phản hồi nhưng không liệt kê mã lỗi. Hãy đọc lại.</string>
+    <string name="mode_direct_warning">Đây không phải quy trình tiêu chuẩn của hãng.</string>
+    <string name="live">Những gì radar thấy</string>
+    <string name="live_note">Chỉ dời tấm phản xạ nếu bạn đã đo sai: đường tâm xe mới là chuẩn, không phải chấm trên màn hình.</string>
+    <string name="guide_source">Dành cho xe Mazda có radar trước thế hệ đầu tiên. Nếu sổ tay sửa chữa ghi chiều cao khác, hãy theo sổ tay.</string>
+    <string name="trouble_shared">Một ứng dụng khác đang dùng bộ chuyển đổi này nên các phản hồi bị lẫn. Buộc dừng các ứng dụng OBD khác (cả OBDrift), rút bộ chuyển đổi 5 giây rồi kết nối lại.</string>
+    <string name="see_guide">Cách đặt tấm phản xạ</string>
+    <string name="obdrift_pitch">Học thế nào là bình thường với xe của bạn, và báo cho bạn khi xe lệch đi.</string>
+    <string name="guide_place">Chọn địa điểm</string>
+    <string name="guide_ground">Kiểm tra mặt sàn</string>
+    <string name="guide_car">Chuẩn bị xe</string>
+    <string name="guide_marks">Đánh dấu điểm A và B</string>
+    <string name="guide_line">Kẻ đường thẳng, đánh dấu điểm C</string>
+    <string name="guide_stand">Đặt tấm phản xạ trên điểm C</string>
+    <string name="guide_last">Trước khi bắt đầu hiệu chuẩn</string>
+    <string name="picture_place">Nhìn từ trên, vùng cần dọn trống bắt đầu từ logo và mở rộng đến {4m} ở khoảng cách {5m}, kéo dài tới {8m} phía trước. Nhìn từ bên, vùng này cao đến {1.2m} tại {8m}.</string>
+    <string name="ground_level">Cùng mặt phẳng</string>
+    <string name="ground_step">Bậc thềm</string>
+    <string name="ground_slope">Mặt dốc</string>
+    <string name="picture_marks">Xe nhìn từ bên: dây dọi thả từ logo trước xuống điểm A trên sàn, một dây khác từ logo sau xuống điểm B.</string>
+    <string name="guide_picture">Nhìn từ trên: một đường đi từ điểm B sau xe, qua điểm A dưới logo trước, đến điểm C, cách {5m} phía trước.</string>
+    <string name="picture_stand">Tấm phản xạ trên giá ba chân đã cân bằng, cao {710mm} so với sàn, mặt hở hướng về xe, dây dọi thả xuống điểm C.</string>
+    <string name="to_the_car">xe</string>
+    <string name="see_all_steps">Xem toàn bộ quy trình</string>
+    <string name="codes_title">Nếu hiệu chuẩn thất bại</string>
+    <string name="codes_note">Radar đưa ra một mã. Sổ tay sửa chữa giải thích từng mã như sau:</string>
+    <string name="code_row">Mã %1$d: %2$s</string>
+    <string name="causes">Nguyên nhân có thể</string>
+    <string name="checks">Cần kiểm tra</string>
+    <string name="code_again">Nếu mọi thứ đều đúng mà mã vẫn xuất hiện, radar, giá đỡ radar hoặc mô-đun điều khiển xe có thể bị lỗi: hãy đọc mã lỗi của chúng.</string>
+    <string name="code_1">tấm phản xạ sai vị trí</string>
+    <string name="code_2">tấm phản xạ sai góc</string>
+    <string name="code_3">nhiều mục tiêu</string>
+    <string name="code_4">mục tiêu bị xê dịch</string>
+    <string name="code_5">không có mục tiêu</string>
+    <string name="code_7">xe chưa sẵn sàng</string>
+    <string name="code_8">kết quả không được lưu</string>
+    <string name="failed_note">Mã này không có trong bảng của sổ tay sửa chữa. Kiểm tra vị trí tấm phản xạ, dời các vật kim loại khác đi, và không để ai chạm vào xe.</string>
+    <string-array name="guide_place_steps">
+        <item>Chừa trống {8m} phía trước xe, rộng {4m}.</item>
+        <item>Không để gì trong vùng tô màu, dù kim loại hay nhựa: tại {8m}, dọn trống đến độ cao {1.2m}.</item>
+        <item>Làm việc ở nhiệt độ từ {-30} đến {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Xe và tấm phản xạ đứng trên cùng một mặt sàn phẳng.</item>
+        <item>Độ dốc không quá 1°, cả trước sau lẫn hai bên.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Dọn trống khoang xe và cốp.</item>
+        <item>Bơm lốp đúng áp suất quy định.</item>
+        <item>Lau sạch logo trước và mặt radar. Không dán gì lên đó, nhất là kim loại.</item>
+        <item>Điện áp cấp cho radar từ 9,5 đến 15,5 V: nối bộ sạc nếu ắc quy yếu.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Phía trước: thả dây dọi tại tâm logo và đánh dấu điểm A trên sàn.</item>
+        <item>Phía sau: làm tương tự tại tâm logo và đánh dấu điểm B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Cố định sợi dây tại điểm B, kéo căng về phía trước và dịch đầu tự do cho đến khi dây đi đúng qua trên điểm A. Máy laser tia thẳng cũng làm được.</item>
+        <item>Trên đường đó, đo {5m} phía trước điểm A và đánh dấu điểm C.</item>
+        <item>Luôn theo thứ tự B, C, rồi A: dây giữ tại A có thể bị lệch sang bên.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Gắn tấm phản xạ lên giá ba chân, cao {710mm} so với sàn.</item>
+        <item>Cân bằng bằng bọt thủy của giá ba chân.</item>
+        <item>Treo dây dọi dưới tấm phản xạ và đưa nó đến đúng điểm C.</item>
+        <item>Nhìn lại: mặt phản xạ hướng về phía xe.</item>
+        <item>Kiểm tra lại chiều cao và độ cân bằng.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Khóa điện bật, động cơ tắt: rung động của máy làm sai phép đo.</item>
+        <item>Cần số ở P, hoặc số N với xe số sàn.</item>
+        <item>Không ai được lên xe, mở cửa hay chạm vào xe cho đến khi xong.</item>
+        <item>Không tắt khóa điện trong khi hiệu chuẩn.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Tấm phản xạ đặt chưa đúng.</item>
+        <item>Điểm A, B hoặc C đánh dấu sai.</item>
+        <item>Radar lắp chưa đúng.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Tấm phản xạ: cao {710mm}, cân bằng, hướng về xe.</item>
+        <item>Các dấu và sợi dây: B, C, A thẳng hàng, từ A đến C là {5m}.</item>
+        <item>Radar và giá đỡ: siết chặt, thẳng, không cong.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Vật khác gần tấm phản xạ dội sóng trở lại.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Dời mọi vật phản xạ quanh tấm phản xạ: dụng cụ, can, cửa kim loại, xe đang đỗ.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Tấm phản xạ bị xê dịch trước radar trong khi đo.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Giá ba chân đứng vững: không có gió, dây dọi không đung đưa, không ai ở gần.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Điện áp cấp cho radar nằm ngoài 9,5 đến 15,5 V.</item>
+        <item>Trời quá lạnh hoặc quá nóng.</item>
+        <item>Radar, logo hoặc tấm phản xạ bị bẩn.</item>
+        <item>Tấm phản xạ bị cong.</item>
+        <item>Không có tấm phản xạ trong tầm nhìn của radar.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Điện áp: nối bộ sạc cho ắc quy.</item>
+        <item>Nhiệt độ: từ {-30} đến {60C}.</item>
+        <item>Lau sạch radar, logo và tấm phản xạ.</item>
+        <item>Thay tấm phản xạ bị cong.</item>
+        <item>Vị trí, chiều cao và hướng của tấm phản xạ.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Xe đã xê dịch: mở đóng cửa, có người lên xe, bánh xe quay.</item>
+        <item>Từng gặp trên xe đã thử: không có mục tiêu trước radar.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Số tự động: cần số ở P. Số sàn: cần số ở N.</item>
+        <item>Đã kéo phanh đỗ, cửa đóng, không ai trong xe.</item>
+        <item>Tấm phản xạ đã đặt đúng chỗ.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar và mô-đun điều khiển xe không giao tiếp đúng với nhau.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Đọc lại radar trước khi thử lần nữa.</item>
+        <item>Đọc mã lỗi của các mô-đun khác bằng máy chẩn đoán đầy đủ chức năng.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Tấm phản xạ radar: không có thì không hiệu chuẩn được.</item>
+        <item>Đã cắm bộ chuyển đổi OBD, khóa điện bật, động cơ tắt.</item>
+        <item>Đã đóng các ứng dụng OBD khác.</item>
+    </string-array>
+    <string name="unit_metres">Mét</string>
+    <string name="unit_feet">Feet và inch</string>
+    <string name="code_stored">%1$s (đã lưu)</string>
+    <string name="trouble_no_cable">Cáp không phản hồi. Buộc dừng các ứng dụng OBD khác (cả OBDrift), rút cáp khỏi xe và điện thoại 5 giây, rồi cắm lại: phía xe trước.</string>
+    <string name="start_usb">Bắt đầu với cáp USB</string>
+    <string name="other_adapter">Dùng bộ chuyển đổi khác</string>
+    <string name="privacy">Chính sách quyền riêng tư</string>
+</resources>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Protokol MRCC Calibration</string>
+    <string name="intro">Znovu seřídí přední radar Mazda zaseknutý na kódu C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Běží na OBDrift</string>
+    <string name="demo_banner">DEMO: není připojené žádné auto</string>
+    <string name="demo_name">Ukázkové auto</string>
+    <string name="demo">Prohlédnout bez auta</string>
+    <string name="connecting">Připojování k autu…</string>
+    <string name="searching">Vyhledávání…</string>
+    <string name="share_log">Sdílet poslední protokol</string>
+    <string name="safety">Než začnete</string>
+    <string name="safety_note">Experimentální nástroj. Tento radar také nouzově brzdí: špatně seřízený může brzdit pozdě nebo bezdůvodně.</string>
+    <string name="not_mazda">Nezávislý nástroj, nespojený se společností Mazda. Bez záruky: používáte na vlastní riziko. Neneseme odpovědnost za žádné škody.</string>
+    <string name="trouble_no_link">Adaptér neodpověděl. Zkontrolujte, že je zapojený a že ho nepoužívá jiná aplikace.</string>
+    <string name="trouble_lost">Spojení s adaptérem se přerušilo. Připojte se znovu.</string>
+    <string name="trouble_unfit">Tento adaptér odmítá příkaz, který radar potřebuje. Levné kopie ELM327 to dělají často: zkuste jiný adaptér.</string>
+    <string name="trouble_no_radar">Auto odpovídá, ale žádný radar ne. Zkontrolujte, že je zapnuté zapalování. Toto auto možná nemá přední radar, nebo má radar jiné generace.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Vychýlená osa radaru</string>
+    <string name="radar_fault_note">Radar žádá o nové seřízení.</string>
+    <string name="radar_ok">Žádná chyba osy</string>
+    <string name="radar_ok_note">Radar kalibraci nežádá. Proveďte ji jen tehdy, byl-li demontován, vyměněn nebo dostal ránu.</string>
+    <string name="radar_other">Radar, který aplikace nezná</string>
+    <string name="radar_other_note">Jeho číslo dílu nepatří radaru Mazda, takže se do něj nic neodešle.</string>
+    <string name="part">Číslo dílu</string>
+    <string name="part_proven">Zkalibrován metodou této aplikace</string>
+    <string name="part_unproven">Tato metoda na něm ještě nebyla zkoušena</string>
+    <string name="codes">Chybové kódy</string>
+    <string name="none">žádné</string>
+    <string name="car">Auto</string>
+    <string name="engine">Otáčky motoru</string>
+    <string name="engine_note">ot./min, musí být 0</string>
+    <string name="speed">Rychlost</string>
+    <string name="battery">Napájení radaru</string>
+    <string name="battery_weak">nízké: připojte nabíječku</string>
+    <string name="block_moving">Auto se pohybuje.</string>
+    <string name="block_engine">Vypněte motor a znovu zapněte zapalování.</string>
+    <string name="block_unknown">Auto nesdělilo otáčky motoru, rychlost nebo napětí. Bez nich se nic nespustí.</string>
+    <string name="block_battery">Napětí baterie je příliš nízké. Připojte nabíječku.</string>
+    <string name="mode">Způsob spuštění</string>
+    <string name="mode_standard">Standardní režim</string>
+    <string name="mode_standard_note">Počká 15 sekund a pak spustí, jako nástroj výrobce. Nic nemaže.</string>
+    <string name="mode_direct">Přímý režim</string>
+    <string name="mode_direct_note">Vymaže kódy radaru a spustí ihned. Pro radar, jehož kalibrace selhává s hlášením „podmínky nesplněny“, protože se C1A67-78 stále vrací.</string>
+    <string name="what">Co udělat</string>
+    <string name="aim">Kalibrovat radar (seřízení)</string>
+    <string name="aim_note">Změří odražeč před autem a uloží novou osu.</string>
+    <string name="init">Inicializovat radar</string>
+    <string name="init_note">Rutina radaru „System Initialize“, jako v nástroji výrobce. Nenahrazuje kalibraci.</string>
+    <string name="recheck">Načíst znovu</string>
+    <string name="reading">Čtení…</string>
+    <string name="prepare_aim">Umístěte odražeč</string>
+    <string name="prepare_init">Inicializace radaru</string>
+    <string name="prepare_aim_note">Nespěchejte: radar si uloží směr, ve kterém vidí odražeč.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Cíl viděn ve vzdálenosti</string>
+    <string name="target_none">Žádný cíl</string>
+    <string name="target_angle">úhel %1$s°</string>
+    <string name="target_none_note">Radar před sebou nic nevidí. Bez cíle kalibrace selže (kód 7 na autě, na kterém se to zkoušelo).</string>
+    <string name="checklist">Sami zkontrolujte</string>
+    <string name="check_engine">Zapalování zapnuté, motor vypnutý</string>
+    <string name="check_brake">Převodovka v P nebo na neutrálu, parkovací brzda zatažená</string>
+    <string name="check_doors">Dveře a kapota zavřené, nikdo v autě a nikdo se ho nedotýká</string>
+    <string name="check_target">Odražeč je na místě, vyměřený a ve vodováze</string>
+    <string name="check_clear">Ve volném prostoru nic jiného, hlavně žádný kov</string>
+    <string name="check_erase">Souhlasím s vymazáním chybových kódů radaru</string>
+    <string name="check_unproven">Vím, že tato metoda na mém radaru nebyla zkoušena</string>
+    <string name="start_aim">Spustit kalibraci</string>
+    <string name="start_init">Spustit inicializaci</string>
+    <string name="back">Zpět</string>
+    <string name="resting">Čekání %1$d s</string>
+    <string name="starting">Spouštění…</string>
+    <string name="running_aim">Radar měří…</string>
+    <string name="running_init">Radar se inicializuje…</string>
+    <string name="running_note">Nedotýkejte se auta, cíle ani zapalování. Může to trvat minutu.</string>
+    <string name="passed_aim">Kalibrace úspěšná</string>
+    <string name="passed_aim_note">Radar přijal novou osu.</string>
+    <string name="passed_init">Inicializace úspěšná</string>
+    <string name="passed_init_note">Radar může stále potřebovat kalibraci: načtěte ho znovu.</string>
+    <string name="next">Ověřte, že to drží</string>
+    <string name="next_steps">1. Vypněte zapalování alespoň na 15 sekund.\n2. Znovu ho zapněte, motor vypnutý.\n3. Znovu se připojte: C1A67-78 musí být pryč.</string>
+    <string name="drive_carefully">Při první jízdě si držte odstup a buďte připraveni sami zabrzdit.</string>
+    <string name="failed">Neprovedeno: kód radaru %1$d</string>
+    <string name="failed_init_note">Radar inicializaci spustil, ale nedokončil. Před dalším pokusem ho znovu načtěte.</string>
+    <string name="refused">Radar odmítl spuštění</string>
+    <string name="refused_standard_note">Odpověď %1$s. To se stává, když se C1A67-78 stále vrací. Zkuste přímý režim.</string>
+    <string name="refused_direct_note">Odpověď %1$s. Zkontrolujte zapalování, převodovku a baterii a zkuste to znovu.</string>
+    <string name="try_direct">Zkusit přímý režim</string>
+    <string name="blocked">Nespuštěno</string>
+    <string name="no_result">Výsledek není znám</string>
+    <string name="no_result_note">Radar se spustil, ale výsledek nepřišel. Vypněte a zapněte zapalování, znovu se připojte a načtěte jeho kódy. Do té doby nespoléhejte na nouzové brzdění.</string>
+    <string name="no_answer">Radar přestal odpovídat</string>
+    <string name="no_answer_note">Rutina nebyla spuštěna. Zkontrolujte zapalování a adaptér a zkuste to znovu.</string>
+    <string name="again">Zkusit znovu</string>
+    <string name="back_to_radar">Zpět k radaru</string>
+    <string name="get_obdrift">Zobrazit aplikaci</string>
+    <string name="usb">Kabel USB</string>
+    <string name="usb_none">Není zapojený žádný kabel. OBDLink EX, ELS27 a další kabely ELM327 se zapojují do portu USB telefonu, v případě potřeby přes adaptér OTG.</string>
+    <string name="paired">Spárované adaptéry (Bluetooth Classic)</string>
+    <string name="paired_none">Zatím nic spárovaného. Nejprve adaptér spárujte v nastavení Bluetooth (OBDLink MX: stiskněte jeho tlačítko).</string>
+    <string name="pair_new">Spárovat nový adaptér v nastavení Bluetooth</string>
+    <string name="ble">Adaptéry Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Hledat znovu</string>
+    <string name="bluetooth_why">Pro komunikaci s adaptérem Bluetooth aplikace potřebuje oprávnění Zařízení v okolí. Připojí se jen k tomu, který vyberete.</string>
+    <string name="bluetooth_allow">Povolit Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth je vypnutý.</string>
+    <string name="bluetooth_settings">Otevřít nastavení Bluetooth</string>
+    <string name="which">Které adaptéry fungují?</string>
+    <string name="which_show">Zobrazit seznam</string>
+    <string name="which_hide">Skrýt seznam</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic nebo LE</string>
+    <string name="link_usb">Kabel USB</string>
+    <string name="status_tested">Vyzkoušeno</string>
+    <string name="status_expected">Mělo by fungovat</string>
+    <string name="status_clone">Kopie se liší</string>
+    <string name="status_unsupported">Funguje jen s aplikací výrobce</string>
+    <string name="choose">Vyberte svůj adaptér OBD</string>
+    <string name="ble_note">Nepárujte je v nastavení Androidu: svůj vyberte zde.</string>
+    <plurals name="others">
+        <item quantity="one">%d další zařízení</item>
+        <item quantity="few">%d další zařízení</item>
+        <item quantity="many">%d dalšího zařízení</item>
+        <item quantity="other">%d dalších zařízení</item>
+    </plurals>
+    <string name="software">Software a kalibrace</string>
+    <string name="not_read">nenačteno</string>
+    <string name="radar_unread">Chybové kódy nenačteny</string>
+    <string name="radar_unread_note">Radar odpověděl, ale neposlal své kódy. Načtěte znovu.</string>
+    <string name="mode_direct_warning">Toto není standardní postup výrobce.</string>
+    <string name="live">Co vidí radar</string>
+    <string name="live_note">Odražečem pohněte jen tehdy, bylo-li vaše měření chybné: rozhoduje podélná osa auta, ne tečka.</string>
+    <string name="guide_source">Pro vozy Mazda s předním radarem první generace. Uvádí-li vaše dílenská příručka jinou výšku, použijte ji.</string>
+    <string name="trouble_shared">Tento adaptér používá jiná aplikace a odpovědi se mísí. Vynuťte ukončení ostatních aplikací OBD (i OBDrift), odpojte adaptér na 5 sekund a pak se znovu připojte.</string>
+    <string name="see_guide">Jak umístit odražeč</string>
+    <string name="obdrift_pitch">Naučí se, co je pro vaše auto normální, a upozorní vás, když se to mění.</string>
+    <string name="guide_place">Vyberte místo</string>
+    <string name="guide_ground">Zkontrolujte podlahu</string>
+    <string name="guide_car">Připravte auto</string>
+    <string name="guide_marks">Vyznačte body A a B</string>
+    <string name="guide_line">Vytyčte přímku, vyznačte bod C</string>
+    <string name="guide_stand">Postavte odražeč nad bod C</string>
+    <string name="guide_last">Před spuštěním kalibrace</string>
+    <string name="picture_place">Pohled shora: volný prostor začíná u znaku a rozšiřuje se na {4m} ve vzdálenosti {5m}, až do {8m} před autem. Pohled z boku: sahá do výšky {1.2m} ve vzdálenosti {8m}.</string>
+    <string name="ground_level">Stejná rovina</string>
+    <string name="ground_step">Schod</string>
+    <string name="ground_slope">Sklon</string>
+    <string name="picture_marks">Auto z boku: olovnice visí z předního znaku k bodu A na podlaze, druhá ze zadního znaku k bodu B.</string>
+    <string name="guide_picture">Pohled shora: přímka vede z bodu B za autem přes bod A pod předním znakem do bodu C, {5m} vpředu.</string>
+    <string name="picture_stand">Odražeč na vyrovnaném stativu, {710mm} nad podlahou, otevřenou stranou k autu, s olovnicí spuštěnou na bod C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Zobrazit celý postup</string>
+    <string name="codes_title">Když kalibrace selže</string>
+    <string name="codes_note">Radar vrátí kód. Co o každém říká dílenská příručka:</string>
+    <string name="code_row">Kód %1$d: %2$s</string>
+    <string name="causes">Možné příčiny</string>
+    <string name="checks">Co zkontrolovat</string>
+    <string name="code_again">Vrací-li se kód, i když je vše v pořádku, může být vadný radar, jeho držák nebo řídicí jednotka vozidla: načtěte jejich chybové kódy.</string>
+    <string name="code_1">odražeč na špatném místě</string>
+    <string name="code_2">odražeč pod špatným úhlem</string>
+    <string name="code_3">více cílů</string>
+    <string name="code_4">cíl se pohnul</string>
+    <string name="code_5">žádný cíl</string>
+    <string name="code_7">auto nebylo připravené</string>
+    <string name="code_8">výsledek nebyl uložen</string>
+    <string name="failed_note">Tento kód v tabulce dílenské příručky není. Zkontrolujte umístění odražeče, odstraňte ostatní kovové předměty a nedovolte nikomu dotýkat se auta.</string>
+    <string-array name="guide_place_steps">
+        <item>Ponechte před autem volných {8m} do délky a {4m} do šířky.</item>
+        <item>V barevně vyznačeném prostoru nesmí být nic, kovového ani plastového: ve vzdálenosti {8m} volno do výšky {1.2m}.</item>
+        <item>Pracujte při teplotě od {-30} do {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Auto i odražeč stojí na stejné rovné podlaze.</item>
+        <item>Sklon nejvýše 1°, podélně i příčně.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Vyprázdněte kabinu a kufr.</item>
+        <item>Nahustěte pneumatiky na předepsaný tlak.</item>
+        <item>Očistěte přední znak a čelo radaru. Nic na nich nesmí být nalepené, hlavně žádný kov.</item>
+        <item>Napájení radaru od 9,5 do 15,5 V: k slabé baterii připojte nabíječku.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Vpředu: zavěste olovnici do středu znaku a vyznačte na podlaze bod A.</item>
+        <item>Vzadu: totéž udělejte ve středu znaku a vyznačte bod B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Upevněte provázek v bodě B, napněte ho dopředu a posouvejte volný konec, dokud nepovede přesně přes A. Totéž zvládne čárový laser.</item>
+        <item>Na této přímce odměřte {5m} před bodem A a vyznačte bod C.</item>
+        <item>Vždy B, C a teprve pak A: provázek držený v A se může odchýlit stranou.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Upevněte odražeč na stativ, {710mm} nad podlahou.</item>
+        <item>Vyrovnejte ho podle libely stativu.</item>
+        <item>Zavěste pod odražeč olovnici a nastavte ji nad bod C.</item>
+        <item>Zkontrolujte: odrazná strana směřuje k autu.</item>
+        <item>Znovu zkontrolujte výšku a vodorovnost.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Zapalování zapnuté, motor vypnutý: jeho vibrace kazí měření.</item>
+        <item>Převodovka v P, u manuální na neutrálu.</item>
+        <item>Až do konce nikdo nenastupuje, neotevírá dveře ani se nedotýká auta.</item>
+        <item>Během kalibrace nevypínejte zapalování.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Odražeč je špatně nastavený.</item>
+        <item>Body A, B nebo C jsou špatně vyznačené.</item>
+        <item>Radar je špatně namontovaný.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Odražeč: ve výšce {710mm}, ve vodováze, čelem k autu.</item>
+        <item>Značky a provázek: B, C, A v jedné přímce, {5m} od A k C.</item>
+        <item>Radar a jeho držák: dotažené, rovně, neohnuté.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Něco dalšího poblíž odražeče odráží vlny zpět.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Odstraňte z okolí odražeče všechny odrazivé předměty: nářadí, plechovky, kovové dveře, zaparkovaná auta.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Odražeč se během měření před radarem pohnul.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Stativ stojí pevně: žádný vítr, žádná volná olovnice, nikdo poblíž.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Napájení radaru je mimo rozsah 9,5 až 15,5 V.</item>
+        <item>Je příliš zima nebo příliš horko.</item>
+        <item>Radar, znak nebo odražeč je špinavý.</item>
+        <item>Odražeč je ohnutý.</item>
+        <item>V zorném poli radaru není žádný odražeč.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Napětí: připojte k baterii nabíječku.</item>
+        <item>Teplota: od {-30} do {60C}.</item>
+        <item>Očistěte radar, znak i odražeč.</item>
+        <item>Ohnutý odražeč vyměňte.</item>
+        <item>Místo, výška a směr odražeče.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Auto se pohnulo: dveře, někdo nastupoval, otočilo se kolo.</item>
+        <item>Pozorováno na autě, na kterém se to zkoušelo: před radarem žádný cíl.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automat: volič v P. Manuál: řadicí páka na neutrálu.</item>
+        <item>Parkovací brzda zatažená, dveře zavřené, v autě nikdo.</item>
+        <item>Odražeč je na místě.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar a řídicí jednotka vozidla spolu správně nekomunikují.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Před dalším pokusem radar znovu načtěte.</item>
+        <item>Plnohodnotnou diagnostikou načtěte chybové kódy ostatních jednotek.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Radarový odražeč: bez něj kalibrace není možná.</item>
+        <item>Adaptér OBD zapojený, zapalování zapnuté, motor vypnutý.</item>
+        <item>Ostatní aplikace OBD zavřené.</item>
+    </string-array>
+    <string name="unit_metres">Metry</string>
+    <string name="unit_feet">Stopy a palce</string>
+    <string name="code_stored">%1$s (uložený)</string>
+    <string name="trouble_no_cable">Kabel neodpovídá. Vynuťte ukončení ostatních aplikací OBD (i OBDrift), odpojte kabel od auta i od telefonu na 5 sekund a znovu ho zapojte: nejdřív do auta.</string>
+    <string name="start_usb">Začít s kabelem USB</string>
+    <string name="other_adapter">Použít jiný adaptér</string>
+    <string name="privacy">Zásady ochrany soukromí</string>
+</resources>

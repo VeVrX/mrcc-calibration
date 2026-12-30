@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibrationi logi</string>
+    <string name="intro">Joondab uuesti Mazda esiradari, mis on kinni jäänud koodile C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Põhineb OBDriftil</string>
+    <string name="demo_banner">DEMO: ühtegi autot pole ühendatud</string>
+    <string name="demo_name">Demoauto</string>
+    <string name="demo">Tutvu ilma autota</string>
+    <string name="connecting">Autoga ühendamine…</string>
+    <string name="searching">Otsimine…</string>
+    <string name="share_log">Jaga viimast logi</string>
+    <string name="safety">Enne alustamist</string>
+    <string name="safety_note">Katseline tööriist. See radar pidurdab ka hädaolukorras: halvasti joondatuna võib see pidurdada hilja või põhjuseta.</string>
+    <string name="not_mazda">Sõltumatu tööriist, ei ole Mazdaga seotud. Garantii puudub: kasutad omal vastutusel. Me ei vastuta ühegi kahju eest.</string>
+    <string name="trouble_no_link">Adapter ei vastanud. Kontrolli, et see oleks ühendatud ja et ükski teine rakendus seda ei kasutaks.</string>
+    <string name="trouble_lost">Ühendus adapteriga katkes. Ühenda uuesti.</string>
+    <string name="trouble_unfit">See adapter keeldub käsust, mida radar vajab. Odavad ELM327 koopiad teevad seda tihti: proovi teist adapterit.</string>
+    <string name="trouble_no_radar">Auto vastab, kuid ükski radar mitte. Kontrolli, et süüde oleks sees. Sellel autol ei pruugi olla esiradarit või on see teisest põlvkonnast.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Radari telg on nihkes</string>
+    <string name="radar_fault_note">Radar nõuab uuesti joondamist.</string>
+    <string name="radar_ok">Telje viga pole</string>
+    <string name="radar_ok_note">Radar ei nõua kalibreerimist. Tee seda ainult siis, kui radar on eemaldatud, vahetatud või saanud löögi.</string>
+    <string name="radar_other">Rakendusele tundmatu radar</string>
+    <string name="radar_other_note">Selle osanumber ei ole Mazda radari oma, seega ei saadeta sellele midagi.</string>
+    <string name="part">Osanumber</string>
+    <string name="part_proven">Selle meetodiga juba kalibreeritud</string>
+    <string name="part_unproven">Selle meetodiga veel proovimata</string>
+    <string name="codes">Veakoodid</string>
+    <string name="none">puuduvad</string>
+    <string name="car">Auto</string>
+    <string name="engine">Mootori pöörded</string>
+    <string name="engine_note">p/min, peab olema 0</string>
+    <string name="speed">Kiirus</string>
+    <string name="battery">Radari toide</string>
+    <string name="battery_weak">madal: ühenda laadija</string>
+    <string name="block_moving">Auto liigub.</string>
+    <string name="block_engine">Seiska mootor ja lülita süüde uuesti sisse.</string>
+    <string name="block_unknown">Auto ei edastanud mootori pöördeid, kiirust ega pinget. Ilma nendeta ei käivitata midagi.</string>
+    <string name="block_battery">Aku on liiga tühi. Ühenda laadija.</string>
+    <string name="mode">Käivitamise viis</string>
+    <string name="mode_standard">Tavarežiim</string>
+    <string name="mode_standard_note">Ootab 15 sekundit ja käivitab, nagu tootja seade. Ei kustuta midagi.</string>
+    <string name="mode_direct">Otserežiim</string>
+    <string name="mode_direct_note">Kustutab radari koodid ja käivitab kohe. Radarile, mille kalibreerimine nurjub teatega „tingimused pole täidetud“, sest C1A67-78 tuleb aina tagasi.</string>
+    <string name="what">Mida teha</string>
+    <string name="aim">Kalibreeri radar (aiming)</string>
+    <string name="aim_note">Mõõdab auto ees olevat peegeldit ja salvestab uue telje.</string>
+    <string name="init">Lähtesta radar</string>
+    <string name="init_note">Radari protseduur „System Initialize“, nagu tootja seadmes. See ei asenda kalibreerimist.</string>
+    <string name="recheck">Loe uuesti</string>
+    <string name="reading">Lugemine…</string>
+    <string name="prepare_aim">Paigalda peegeldi</string>
+    <string name="prepare_init">Radari lähtestamine</string>
+    <string name="prepare_aim_note">Ära kiirusta: radar salvestab suuna, kus ta peegeldit näeb.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Sihtmärk nähtud</string>
+    <string name="target_none">Sihtmärki pole</string>
+    <string name="target_angle">nurk %1$s°</string>
+    <string name="target_none_note">Radar ei näe enda ees midagi. Ilma sihtmärgita kalibreerimine nurjub (kood 7 proovitud autol).</string>
+    <string name="checklist">Kontrolli ise</string>
+    <string name="check_engine">Süüde sees, mootor seisab</string>
+    <string name="check_brake">Käigukast asendis P või neutraalis, seisupidur peal</string>
+    <string name="check_doors">Uksed ja kapott suletud, autos pole kedagi ja keegi ei puuduta seda</string>
+    <string name="check_target">Peegeldi on paigas, mõõdetud ja loodis</string>
+    <string name="check_clear">Vabas alas pole midagi muud, eriti metalli</string>
+    <string name="check_erase">Nõustun radari veakoodide kustutamisega</string>
+    <string name="check_unproven">Tean, et seda meetodit pole minu radaril proovitud</string>
+    <string name="start_aim">Alusta kalibreerimist</string>
+    <string name="start_init">Alusta lähtestamist</string>
+    <string name="back">Tagasi</string>
+    <string name="resting">Ootamine %1$d s</string>
+    <string name="starting">Käivitamine…</string>
+    <string name="running_aim">Radar mõõdab…</string>
+    <string name="running_init">Radar lähtestub…</string>
+    <string name="running_note">Ära puuduta autot, sihtmärki ega süüdet. See võib võtta minuti.</string>
+    <string name="passed_aim">Kalibreerimine õnnestus</string>
+    <string name="passed_aim_note">Radar võttis uue telje vastu.</string>
+    <string name="passed_init">Lähtestamine õnnestus</string>
+    <string name="passed_init_note">Radar võib siiski vajada kalibreerimist: loe seda uuesti.</string>
+    <string name="next">Kontrolli, et tulemus püsib</string>
+    <string name="next_steps">1. Lülita süüde vähemalt 15 sekundiks välja.\n2. Lülita see uuesti sisse, mootorit käivitamata.\n3. Ühenda uuesti: C1A67-78 peab olema kadunud.</string>
+    <string name="drive_carefully">Esimesel sõidul hoia pikivahet ja ole valmis ise pidurdama.</string>
+    <string name="failed">Tegemata: radari kood %1$d</string>
+    <string name="failed_init_note">Radar alustas lähtestamist, kuid ei lõpetanud. Enne uut katset loe radarit uuesti.</string>
+    <string name="refused">Radar keeldus alustamast</string>
+    <string name="refused_standard_note">Vastus %1$s. Nii juhtub, kui C1A67-78 tuleb aina tagasi. Proovi otserežiimi.</string>
+    <string name="refused_direct_note">Vastus %1$s. Kontrolli süüdet, käigukasti ja akut, seejärel proovi uuesti.</string>
+    <string name="try_direct">Proovi otserežiimi</string>
+    <string name="blocked">Ei käivitatud</string>
+    <string name="no_result">Tulemus pole teada</string>
+    <string name="no_result_note">Radar alustas, kuid tulemust ei tulnudki. Lülita süüde välja ja sisse, ühenda uuesti ja loe radari koode. Seni ära looda hädapidurdusele.</string>
+    <string name="no_answer">Radar lakkas vastamast</string>
+    <string name="no_answer_note">Protseduuri ei käivitatud. Kontrolli süüdet ja adapterit, seejärel proovi uuesti.</string>
+    <string name="again">Proovi uuesti</string>
+    <string name="back_to_radar">Tagasi radari juurde</string>
+    <string name="get_obdrift">Vaata rakendust</string>
+    <string name="usb">USB-kaabel</string>
+    <string name="usb_none">Kaablit pole ühendatud. OBDLink EX, ELS27 ja teised ELM327 kaablid ühendatakse telefoni USB-pessa, vajadusel OTG-adapteriga.</string>
+    <string name="paired">Seotud adapterid (Bluetooth Classic)</string>
+    <string name="paired_none">Midagi pole veel seotud. Seo adapter esmalt Bluetoothi seadetes (OBDLink MX: vajuta selle nuppu).</string>
+    <string name="pair_new">Seo uus adapter Bluetoothi seadetes</string>
+    <string name="ble">Bluetooth LE adapterid (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Otsi uuesti</string>
+    <string name="bluetooth_why">Rakendus vajab Bluetooth-adapteriga suhtlemiseks luba „Läheduses olevad seadmed“. See ühendub ainult sinu valitud adapteriga.</string>
+    <string name="bluetooth_allow">Luba Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth on välja lülitatud.</string>
+    <string name="bluetooth_settings">Ava Bluetoothi seaded</string>
+    <string name="which">Millised adapterid sobivad?</string>
+    <string name="which_show">Näita loendit</string>
+    <string name="which_hide">Peida loend</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic või LE</string>
+    <string name="link_usb">USB-kaabel</string>
+    <string name="status_tested">Testitud</string>
+    <string name="status_expected">Peaks töötama</string>
+    <string name="status_clone">Koopiad erinevad</string>
+    <string name="status_unsupported">Töötab ainult tootja rakendusega</string>
+    <string name="choose">Vali OBD-adapter</string>
+    <string name="ble_note">Ära seo neid Androidi seadetes: vali enda oma siin.</string>
+    <plurals name="others">
+        <item quantity="one">%d muu seade</item>
+        <item quantity="other">%d muud seadet</item>
+    </plurals>
+    <string name="software">Tarkvara ja kalibratsioon</string>
+    <string name="not_read">lugemata</string>
+    <string name="radar_unread">Veakoodid lugemata</string>
+    <string name="radar_unread_note">Radar vastas, kuid ei loetlenud oma koode. Loe uuesti.</string>
+    <string name="mode_direct_warning">See ei ole tootja standardprotseduur.</string>
+    <string name="live">Mida radar näeb</string>
+    <string name="live_note">Nihuta peegeldit ainult siis, kui mõõtmised olid valed: määrav on auto keskjoon, mitte täpp.</string>
+    <string name="guide_source">Esimese põlvkonna esiradariga Mazdadele. Kui sinu remondijuhend annab teise kõrguse, kasuta seda.</string>
+    <string name="trouble_shared">Seda adapterit kasutab teine rakendus ja vastused lähevad segi. Sundpeata teised OBD-rakendused (ka OBDrift), eemalda adapter 5 sekundiks ja ühenda siis uuesti.</string>
+    <string name="see_guide">Kuidas peegeldit paigutada</string>
+    <string name="obdrift_pitch">Õpib, mis on sinu autole normaalne, ja annab teada, kui see kõrvale kaldub.</string>
+    <string name="guide_place">Vali koht</string>
+    <string name="guide_ground">Kontrolli põrandat</string>
+    <string name="guide_car">Valmista auto ette</string>
+    <string name="guide_marks">Märgi punktid A ja B</string>
+    <string name="guide_line">Tõmba joon, märgi punkt C</string>
+    <string name="guide_stand">Sea peegeldi punkti C kohale</string>
+    <string name="guide_last">Enne kalibreerimise alustamist</string>
+    <string name="picture_place">Ülalt vaadates algab vaba ala embleemi juurest ja laieneb kuni {4m} laiuseks kaugusel {5m}, ulatudes {8m} ettepoole. Küljelt vaadates on see kaugusel {8m} kuni {1.2m} kõrge.</string>
+    <string name="ground_level">Sama tasapind</string>
+    <string name="ground_step">Aste</string>
+    <string name="ground_slope">Kalle</string>
+    <string name="picture_marks">Auto küljelt: nöörlood ripub esiembleemilt punktini A põrandal, teine tagaembleemilt punktini B.</string>
+    <string name="guide_picture">Ülaltvaade: joon kulgeb auto taga olevast punktist B läbi esiembleemi all oleva punkti A punktini C, {5m} eespool.</string>
+    <string name="picture_stand">Peegeldi loodis statiivil, {710mm} põrandast, avatud küljega auto poole, nöörlood all punktil C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Vaata kogu protseduuri</string>
+    <string name="codes_title">Kui kalibreerimine nurjub</string>
+    <string name="codes_note">Radar annab koodi. Mida remondijuhend igaühe kohta ütleb:</string>
+    <string name="code_row">Kood %1$d: %2$s</string>
+    <string name="causes">Võimalikud põhjused</string>
+    <string name="checks">Mida kontrollida</string>
+    <string name="code_again">Kui kood tuleb tagasi, kuigi kõik on korras, võib rikkes olla radar, selle kinnitus või sõiduki juhtplokk: loe nende veakoode.</string>
+    <string name="code_1">peegeldi vales kohas</string>
+    <string name="code_2">peegeldi vale nurga all</string>
+    <string name="code_3">mitu sihtmärki</string>
+    <string name="code_4">sihtmärk liikus</string>
+    <string name="code_5">sihtmärki pole</string>
+    <string name="code_7">auto ei olnud valmis</string>
+    <string name="code_8">tulemust ei salvestatud</string>
+    <string name="failed_note">Seda koodi remondijuhendi tabelis pole. Kontrolli peegeldi asukohta, eemalda muud metallesemed ja ära lase kellelgi autot puudutada.</string>
+    <string-array name="guide_place_steps">
+        <item>Jäta auto ette {8m} vaba ruumi, laiusega {4m}.</item>
+        <item>Värvitud alas ei tohi olla midagi, ei metalli ega plasti: kaugusel {8m} vaba kuni {1.2m} kõrguseni.</item>
+        <item>Tööta temperatuuril {-30} kuni {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Auto ja peegeldi seisavad samal tasasel põrandal.</item>
+        <item>Kalle kuni 1°, nii eest taha kui ka küljelt küljele.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Tee salong ja pagasiruum tühjaks.</item>
+        <item>Pumpa rehvid ettenähtud rõhuni.</item>
+        <item>Puhasta esiembleem ja radari esipind. Nende peale ei tohi olla midagi kleebitud, eriti metalli.</item>
+        <item>Radari toide 9,5 kuni 15,5 V: nõrgale akule ühenda laadija.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Ees: riputa nöörlood embleemi keskelt ja märgi põrandale punkt A.</item>
+        <item>Taga: tee sama embleemi keskelt ja märgi punkt B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Kinnita nöör punkti B, tõmba see pingule ettepoole ja nihuta vaba otsa, kuni nöör kulgeb täpselt üle punkti A. Joonlaser teeb sama.</item>
+        <item>Mõõda sellel joonel punktist A {5m} ettepoole ja märgi punkt C.</item>
+        <item>Alati B, C, siis A: punktis A hoitav nöör võib kõrvale kalduda.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Kinnita peegeldi statiivile, {710mm} põrandast.</item>
+        <item>Sea see statiivi vesiloodi mulli järgi loodi.</item>
+        <item>Riputa nöörlood peegeldi alla ja vii see punkti C kohale.</item>
+        <item>Veendu: peegeldav külg on auto poole.</item>
+        <item>Kontrolli kõrgust ja loodi veel kord.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Süüde sees, mootor seisatud: mootori vibratsioon rikub mõõtmise.</item>
+        <item>Käigukast asendis P, manuaalkastil neutraalis.</item>
+        <item>Kuni lõpuni ei istu keegi autosse, ei ava ust ega puuduta autot.</item>
+        <item>Ära lülita kalibreerimise ajal süüdet välja.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Peegeldi on valesti paigaldatud.</item>
+        <item>Punktid A, B või C on valesti märgitud.</item>
+        <item>Radar on valesti paigaldatud.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Peegeldi: {710mm} kõrgusel, loodis, auto poole.</item>
+        <item>Märgid ja nöör: B, C, A ühel joonel, {5m} punktist A punktini C.</item>
+        <item>Radar ja selle kinnitus: pingul, otse, pole kõverdunud.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Miski muu peegeldi lähedal peegeldab laineid tagasi.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Eemalda peegeldi ümbert kõik peegeldavad esemed: tööriistad, kanistrid, metalluksed, pargitud autod.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Peegeldi liikus mõõtmise ajal radari ees.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Statiiv seisab kindlalt: tuult pole, nöörlood ei kõigu, keegi pole läheduses.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Radari toitepinge on väljaspool vahemikku 9,5 kuni 15,5 V.</item>
+        <item>On liiga külm või liiga kuum.</item>
+        <item>Radar, embleem või peegeldi on must.</item>
+        <item>Peegeldi on kõverdunud.</item>
+        <item>Radari vaateväljas pole peegeldit.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Pinge: ühenda akule laadija.</item>
+        <item>Temperatuur: {-30} kuni {60C}.</item>
+        <item>Puhasta radar, embleem ja peegeldi.</item>
+        <item>Vaheta kõverdunud peegeldi välja.</item>
+        <item>Peegeldi asukoht, kõrgus ja suund.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Auto liikus: uks, keegi istus sisse, ratas pöördus.</item>
+        <item>Täheldatud proovitud autol: radari ees pole sihtmärki.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automaatkast: käigukang asendis P. Manuaalkast: kang neutraalis.</item>
+        <item>Seisupidur peal, uksed suletud, autos pole kedagi.</item>
+        <item>Peegeldi on paigas.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar ja sõiduki juhtplokk ei suhtle omavahel korralikult.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Enne uut katset loe radarit uuesti.</item>
+        <item>Loe teiste juhtplokkide veakoode täisväärtusliku diagnostikaseadmega.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Radari nurkpeegeldi: ilma selleta kalibreerida ei saa.</item>
+        <item>OBD-adapter ühendatud, süüde sees, mootor seisab.</item>
+        <item>Teised OBD-rakendused suletud.</item>
+    </string-array>
+    <string name="unit_metres">Meetrid</string>
+    <string name="unit_feet">Jalad ja tollid</string>
+    <string name="code_stored">%1$s (mälus)</string>
+    <string name="trouble_no_cable">Kaabel ei vasta. Sundpeata teised OBD-rakendused (ka OBDrift), eemalda kaabel 5 sekundiks autost ja telefonist ning ühenda siis uuesti: kõigepealt autoga.</string>
+    <string name="start_usb">Alusta USB-kaabliga</string>
+    <string name="other_adapter">Kasuta teist adapterit</string>
+    <string name="privacy">Privaatsuspoliitika</string>
+</resources>

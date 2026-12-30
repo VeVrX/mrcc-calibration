@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Jajar semula radar depan Mazda tersekat pada C1A67-78. Percuma, sumber terbuka.
+
+FULL DESCRIPTION
+Radar kawalan luncur Mazda anda memaparkan C1A67-78, dan semua alat enggan memulakan penentukuran?
+
+Kod itu muncul semula sebaik sahaja dipadam dan menghalang proses bermula. Alat yang menunggu 15 saat sudah terlambat. MRCC Calibration memadam kod radar dan terus memulakan penentukuran radar itu sendiri.
+
+APA FUNGSINYA
+• Membaca nombor alat ganti dan kod kerosakan radar
+• Memulakan inisialisasi radar dan penentukurannya (penghalaan)
+• Mod terus untuk radar yang tersekat pada C1A67-78, mod standard untuk yang lain
+• Menunjukkan cara meletakkan reflektor, langkah demi langkah, dalam meter atau kaki
+• Menerangkan kod kegagalan dan apa yang perlu diperiksa
+• Demo tanpa kereta
+
+APA YANG ANDA PERLUKAN
+• Mazda dengan radar hadapan generasi pertama
+• Penyesuai OBD: telah dicuba pada kereta dengan OBDLink MX, CX dan EX (kabel USB)
+• Reflektor radar, diletakkan mengikut manual bengkel anda. Tanpanya tiada penentukuran.
+
+PERCUBAAN
+Setakat ini penentukuran penuh berjaya pada sebuah kereta sahaja: Mazda 6 2.2D 2014, radar GHP9-67Y1X. Radar lain mungkin menjawab secara berbeza.
+Radar ini juga digunakan untuk brek kecemasan: jika tersalah jajar, ia mungkin membrek lewat atau tanpa sebab. Guna atas risiko anda sendiri.
+
+PRIVASI
+Tiada akaun, tiada kebenaran Internet. Log kekal dalam telefon anda melainkan anda berkongsinya.
+
+Sumber terbuka (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Alat bebas, tidak bergabung dengan atau diluluskan oleh Mazda. Mazda ialah tanda dagangan pemiliknya. Daripada pembuat OBDrift.

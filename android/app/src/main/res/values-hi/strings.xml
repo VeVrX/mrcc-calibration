@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration लॉग</string>
+    <string name="intro">कोड C1A67-78 पर अटके Mazda के आगे वाले रडार को दोबारा अलाइन करता है।</string>
+    <string name="powered_by">OBDrift Garage · OBDrift द्वारा संचालित</string>
+    <string name="demo_banner">डेमो: कोई कार कनेक्ट नहीं है</string>
+    <string name="demo_name">डेमो कार</string>
+    <string name="demo">बिना कार के देखें</string>
+    <string name="connecting">कार से कनेक्ट हो रहा है…</string>
+    <string name="searching">खोज जारी है…</string>
+    <string name="share_log">पिछला लॉग शेयर करें</string>
+    <string name="safety">शुरू करने से पहले</string>
+    <string name="safety_note">प्रायोगिक टूल। यह रडार आपात स्थिति में ब्रेक भी लगाता है: गलत अलाइनमेंट होने पर यह देर से या बिना वजह ब्रेक लगा सकता है।</string>
+    <string name="not_mazda">स्वतंत्र टूल, Mazda से संबद्ध नहीं। कोई वारंटी नहीं: अपने जोखिम पर इस्तेमाल करें। किसी भी नुकसान के लिए हम ज़िम्मेदार नहीं हैं।</string>
+    <string name="trouble_no_link">अडैप्टर ने जवाब नहीं दिया। जाँचें कि वह लगा हुआ है और कोई दूसरा ऐप उसे इस्तेमाल नहीं कर रहा।</string>
+    <string name="trouble_lost">अडैप्टर से लिंक टूट गया। दोबारा कनेक्ट करें।</string>
+    <string name="trouble_unfit">यह अडैप्टर रडार के लिए ज़रूरी एक कमांड को अस्वीकार करता है। सस्ते ELM327 क्लोन अक्सर ऐसा करते हैं: दूसरा अडैप्टर आज़माएँ।</string>
+    <string name="trouble_no_radar">कार जवाब देती है, पर कोई रडार नहीं। जाँचें कि इग्निशन चालू है। हो सकता है इस कार में आगे का रडार न हो, या किसी दूसरी पीढ़ी का हो।</string>
+    <string name="radar">रडार</string>
+    <string name="radar_fault">रडार का अक्ष हट गया है</string>
+    <string name="radar_fault_note">रडार को दोबारा निशाना साधने (एमिंग) की ज़रूरत है।</string>
+    <string name="radar_ok">अक्ष में कोई फ़ॉल्ट नहीं</string>
+    <string name="radar_ok_note">रडार कैलिब्रेशन नहीं माँग रहा। कैलिब्रेशन तभी करें जब रडार निकाला गया हो, बदला गया हो या उसे चोट लगी हो।</string>
+    <string name="radar_other">ऐप इस रडार को नहीं पहचानता</string>
+    <string name="radar_other_note">इसका पार्ट नंबर Mazda रडार का नहीं है, इसलिए इसे कुछ नहीं भेजा जाएगा।</string>
+    <string name="part">पार्ट नंबर</string>
+    <string name="part_proven">इस ऐप के तरीके से कैलिब्रेट हो चुका है</string>
+    <string name="part_unproven">इस तरीके से अभी आज़माया नहीं गया</string>
+    <string name="codes">फ़ॉल्ट कोड</string>
+    <string name="none">कोई नहीं</string>
+    <string name="car">कार</string>
+    <string name="engine">इंजन की गति</string>
+    <string name="engine_note">rpm, 0 होना चाहिए</string>
+    <string name="speed">रफ़्तार</string>
+    <string name="battery">रडार की सप्लाई</string>
+    <string name="battery_weak">कम: चार्जर लगाएँ</string>
+    <string name="block_moving">कार चल रही है।</string>
+    <string name="block_engine">इंजन बंद करें और इग्निशन दोबारा चालू करें।</string>
+    <string name="block_unknown">कार ने इंजन की गति, रफ़्तार या वोल्टेज नहीं बताया। इनके बिना कुछ शुरू नहीं किया जाता।</string>
+    <string name="block_battery">बैटरी बहुत कमज़ोर है। चार्जर लगाएँ।</string>
+    <string name="mode">शुरू करने का तरीका</string>
+    <string name="mode_standard">स्टैंडर्ड मोड</string>
+    <string name="mode_standard_note">निर्माता के टूल की तरह 15 सेकंड रुककर शुरू करता है। कुछ नहीं मिटाता।</string>
+    <string name="mode_direct">डायरेक्ट मोड</string>
+    <string name="mode_direct_note">रडार के कोड मिटाकर तुरंत शुरू करता है। ऐसे रडार के लिए जिसका कैलिब्रेशन “conditions not met” के साथ विफल होता है क्योंकि C1A67-78 बार-बार लौट आता है।</string>
+    <string name="what">क्या करना है</string>
+    <string name="aim">रडार कैलिब्रेट करें (एमिंग)</string>
+    <string name="aim_note">कार के सामने रखे रिफ़्लेक्टर को मापकर नया अक्ष सेव करता है।</string>
+    <string name="init">रडार इनिशियलाइज़ करें</string>
+    <string name="init_note">निर्माता के टूल जैसा, रडार का “System Initialize” रूटीन। यह कैलिब्रेशन का विकल्प नहीं है।</string>
+    <string name="recheck">दोबारा पढ़ें</string>
+    <string name="reading">पढ़ा जा रहा है…</string>
+    <string name="prepare_aim">रिफ़्लेक्टर रखें</string>
+    <string name="prepare_init">रडार इनिशियलाइज़ करें</string>
+    <string name="prepare_aim_note">आराम से करें: रडार उस दिशा को सेव करता है जिसमें उसे रिफ़्लेक्टर दिखता है।</string>
+    <string name="metres">मी</string>
+    <string name="target_seen">टारगेट यहाँ दिखा</string>
+    <string name="target_none">कोई टारगेट नहीं</string>
+    <string name="target_angle">कोण %1$s°</string>
+    <string name="target_none_note">रडार को सामने कुछ नहीं दिख रहा। टारगेट के बिना कैलिब्रेशन विफल होता है (आज़माई गई कार पर कोड 7)।</string>
+    <string name="checklist">ये खुद जाँचें</string>
+    <string name="check_engine">इग्निशन चालू, इंजन बंद</string>
+    <string name="check_brake">गियरबॉक्स P या न्यूट्रल में, पार्किंग ब्रेक लगा हुआ</string>
+    <string name="check_doors">दरवाज़े और बोनट बंद, कार में कोई नहीं और कोई उसे छू नहीं रहा</string>
+    <string name="check_target">रिफ़्लेक्टर अपनी जगह पर है, मापा हुआ और समतल</string>
+    <string name="check_clear">खाली क्षेत्र में और कुछ नहीं, खासकर धातु</string>
+    <string name="check_erase">मैं रडार के फ़ॉल्ट कोड मिटाने पर सहमत हूँ</string>
+    <string name="check_unproven">मुझे पता है कि यह तरीका मेरे रडार पर आज़माया नहीं गया है</string>
+    <string name="start_aim">कैलिब्रेशन शुरू करें</string>
+    <string name="start_init">इनिशियलाइज़ेशन शुरू करें</string>
+    <string name="back">पीछे</string>
+    <string name="resting">प्रतीक्षा %1$d s</string>
+    <string name="starting">शुरू हो रहा है…</string>
+    <string name="running_aim">रडार माप रहा है…</string>
+    <string name="running_init">रडार इनिशियलाइज़ हो रहा है…</string>
+    <string name="running_note">कार, टारगेट या इग्निशन को न छुएँ। इसमें एक मिनट लग सकता है।</string>
+    <string name="passed_aim">कैलिब्रेशन सफल</string>
+    <string name="passed_aim_note">रडार ने नया अक्ष स्वीकार कर लिया।</string>
+    <string name="passed_init">इनिशियलाइज़ेशन सफल</string>
+    <string name="passed_init_note">रडार को अब भी कैलिब्रेशन की ज़रूरत हो सकती है: उसे दोबारा पढ़ें।</string>
+    <string name="next">जाँचें कि यह टिकता है</string>
+    <string name="next_steps">1. इग्निशन कम से कम 15 सेकंड के लिए बंद करें।\n2. इंजन बंद रखकर इसे दोबारा चालू करें।\n3. दोबारा कनेक्ट करें: C1A67-78 हट जाना चाहिए।</string>
+    <string name="drive_carefully">पहली ड्राइव में दूरी बनाए रखें और खुद ब्रेक लगाने के लिए तैयार रहें।</string>
+    <string name="failed">नहीं हुआ: रडार कोड %1$d</string>
+    <string name="failed_init_note">रडार ने इनिशियलाइज़ेशन चलाया पर पूरा नहीं किया। अगली कोशिश से पहले रडार को दोबारा पढ़ें।</string>
+    <string name="refused">रडार ने शुरू करने से मना कर दिया</string>
+    <string name="refused_standard_note">जवाब %1$s। C1A67-78 के बार-बार लौटने पर ऐसा होता है। डायरेक्ट मोड आज़माएँ।</string>
+    <string name="refused_direct_note">जवाब %1$s। इग्निशन, गियरबॉक्स और बैटरी जाँचें, फिर दोबारा कोशिश करें।</string>
+    <string name="try_direct">डायरेक्ट मोड आज़माएँ</string>
+    <string name="blocked">शुरू नहीं हुआ</string>
+    <string name="no_result">नतीजा पता नहीं है</string>
+    <string name="no_result_note">रडार शुरू हुआ पर उसका नतीजा कभी नहीं आया। इग्निशन बंद करके चालू करें, दोबारा कनेक्ट करें और उसके कोड पढ़ें। तब तक आपातकालीन ब्रेकिंग पर भरोसा न करें।</string>
+    <string name="no_answer">रडार ने जवाब देना बंद कर दिया</string>
+    <string name="no_answer_note">रूटीन शुरू नहीं हुआ। इग्निशन और अडैप्टर जाँचें, फिर दोबारा कोशिश करें।</string>
+    <string name="again">दोबारा कोशिश करें</string>
+    <string name="back_to_radar">रडार पर वापस</string>
+    <string name="get_obdrift">ऐप देखें</string>
+    <string name="usb">USB केबल</string>
+    <string name="usb_none">कोई केबल नहीं लगी। OBDLink EX, ELS27 और दूसरी ELM327 केबल फ़ोन के USB पोर्ट में लगती हैं, ज़रूरत हो तो OTG अडैप्टर के साथ।</string>
+    <string name="paired">पेयर किए गए अडैप्टर (Bluetooth Classic)</string>
+    <string name="paired_none">अभी कुछ पेयर नहीं है। पहले Bluetooth सेटिंग में अडैप्टर पेयर करें (OBDLink MX: उसका बटन दबाएँ)।</string>
+    <string name="pair_new">Bluetooth सेटिंग में नया अडैप्टर पेयर करें</string>
+    <string name="ble">Bluetooth LE अडैप्टर (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">दोबारा खोजें</string>
+    <string name="bluetooth_why">Bluetooth अडैप्टर से बात करने के लिए ऐप को आस-पास के डिवाइस की अनुमति चाहिए। यह सिर्फ़ आपके चुने हुए अडैप्टर से कनेक्ट होता है।</string>
+    <string name="bluetooth_allow">Bluetooth की अनुमति दें</string>
+    <string name="bluetooth_off">Bluetooth बंद है।</string>
+    <string name="bluetooth_settings">Bluetooth सेटिंग खोलें</string>
+    <string name="which">कौन-से अडैप्टर चलते हैं?</string>
+    <string name="which_show">सूची दिखाएँ</string>
+    <string name="which_hide">सूची छिपाएँ</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic या LE</string>
+    <string name="link_usb">USB केबल</string>
+    <string name="status_tested">आज़माया गया</string>
+    <string name="status_expected">चलना चाहिए</string>
+    <string name="status_clone">क्लोन अलग-अलग होते हैं</string>
+    <string name="status_unsupported">सिर्फ़ अपने निर्माता के ऐप के साथ चलता है</string>
+    <string name="choose">अपना OBD अडैप्टर चुनें</string>
+    <string name="ble_note">इन्हें Android की सेटिंग में पेयर न करें: अपना अडैप्टर यहीं चुनें।</string>
+    <plurals name="others">
+        <item quantity="one">%d अन्य डिवाइस</item>
+        <item quantity="other">%d अन्य डिवाइस</item>
+    </plurals>
+    <string name="software">सॉफ़्टवेयर और कैलिब्रेशन</string>
+    <string name="not_read">नहीं पढ़ा गया</string>
+    <string name="radar_unread">फ़ॉल्ट कोड नहीं पढ़े गए</string>
+    <string name="radar_unread_note">रडार ने जवाब दिया, पर अपने कोड नहीं बताए। दोबारा पढ़ें।</string>
+    <string name="mode_direct_warning">यह निर्माता की मानक प्रक्रिया नहीं है।</string>
+    <string name="live">रडार क्या देख रहा है</string>
+    <string name="live_note">रिफ़्लेक्टर तभी खिसकाएँ जब आपकी माप गलत रही हो: फ़ैसला कार की मध्य रेखा करती है, बिंदु नहीं।</string>
+    <string name="guide_source">पहली पीढ़ी के आगे वाले रडार वाली Mazda कारों के लिए। अगर आपके वर्कशॉप मैनुअल में अलग ऊँचाई दी है, तो वही अपनाएँ।</string>
+    <string name="trouble_shared">कोई दूसरा ऐप यह अडैप्टर इस्तेमाल कर रहा है और जवाब आपस में मिल रहे हैं। दूसरे OBD ऐप (OBDrift भी) को फ़ोर्स स्टॉप करें, अडैप्टर 5 सेकंड के लिए निकालें, फिर दोबारा कनेक्ट करें।</string>
+    <string name="see_guide">रिफ़्लेक्टर कैसे रखें</string>
+    <string name="obdrift_pitch">आपकी कार के लिए क्या सामान्य है, यह सीखता है और उससे हटने पर आपको बताता है।</string>
+    <string name="guide_place">जगह चुनें</string>
+    <string name="guide_ground">फ़र्श जाँचें</string>
+    <string name="guide_car">कार तैयार करें</string>
+    <string name="guide_marks">बिंदु A और B पर निशान लगाएँ</string>
+    <string name="guide_line">रेखा खींचें, बिंदु C पर निशान लगाएँ</string>
+    <string name="guide_stand">रिफ़्लेक्टर को बिंदु C के ऊपर लगाएँ</string>
+    <string name="guide_last">कैलिब्रेशन शुरू करने से पहले</string>
+    <string name="picture_place">ऊपर से देखने पर, खाली रखी जाने वाली जगह एम्ब्लेम से शुरू होकर {5m} पर {4m} चौड़ी होती है और आगे {8m} तक जाती है। बगल से देखने पर, यह {8m} पर {1.2m} ऊँचाई तक पहुँचती है।</string>
+    <string name="ground_level">एक ही स्तर</string>
+    <string name="ground_step">एक सीढ़ी</string>
+    <string name="ground_slope">एक ढलान</string>
+    <string name="picture_marks">बगल से कार: आगे के एम्ब्लेम से एक साहुल फ़र्श पर बिंदु A तक लटकता है, और पीछे के एम्ब्लेम से दूसरा बिंदु B तक।</string>
+    <string name="guide_picture">ऊपर से: एक रेखा कार के पीछे बिंदु B से चलकर आगे के एम्ब्लेम के नीचे बिंदु A से होती हुई {5m} आगे बिंदु C तक जाती है।</string>
+    <string name="picture_stand">समतल ट्राइपॉड पर रिफ़्लेक्टर, फ़र्श से {710mm} ऊपर, खुला भाग कार की ओर, और बिंदु C तक लटकता साहुल।</string>
+    <string name="to_the_car">कार</string>
+    <string name="see_all_steps">पूरी प्रक्रिया देखें</string>
+    <string name="codes_title">अगर कैलिब्रेशन विफल हो</string>
+    <string name="codes_note">रडार एक कोड देता है। वर्कशॉप मैनुअल हर कोड के बारे में यह कहता है:</string>
+    <string name="code_row">कोड %1$d: %2$s</string>
+    <string name="causes">संभावित कारण</string>
+    <string name="checks">क्या जाँचें</string>
+    <string name="code_again">सब कुछ ठीक होने पर भी यह लौटे, तो रडार, उसके ब्रैकेट या वाहन के कंट्रोल मॉड्यूल में खराबी हो सकती है: उनके फ़ॉल्ट कोड पढ़ें।</string>
+    <string name="code_1">रिफ़्लेक्टर गलत जगह पर</string>
+    <string name="code_2">रिफ़्लेक्टर गलत कोण पर</string>
+    <string name="code_3">कई टारगेट</string>
+    <string name="code_4">टारगेट हिल गया</string>
+    <string name="code_5">कोई टारगेट नहीं</string>
+    <string name="code_7">कार तैयार नहीं थी</string>
+    <string name="code_8">नतीजा सेव नहीं हुआ</string>
+    <string name="failed_note">यह कोड वर्कशॉप मैनुअल की तालिका में नहीं है। रिफ़्लेक्टर की जगह जाँचें, धातु की दूसरी चीज़ें हटाएँ और किसी को कार न छूने दें।</string>
+    <string-array name="guide_place_steps">
+        <item>कार के आगे {8m} लंबी और {4m} चौड़ी जगह खाली रखें।</item>
+        <item>रंगीन क्षेत्र में कुछ न हो, न धातु न प्लास्टिक: {8m} पर {1.2m} ऊँचाई तक खाली रखें।</item>
+        <item>{-30} और {60C} के बीच काम करें।</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>कार और रिफ़्लेक्टर एक ही समतल फ़र्श पर हों।</item>
+        <item>ढलान 1° से ज़्यादा न हो, आगे से पीछे और एक बगल से दूसरी बगल तक।</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>केबिन और डिक्की खाली करें।</item>
+        <item>टायरों में निर्धारित हवा का दबाव रखें।</item>
+        <item>आगे का एम्ब्लेम और रडार का सामने वाला भाग साफ़ करें। उन पर कुछ चिपका न हो, खासकर धातु।</item>
+        <item>रडार की सप्लाई 9.5 और 15.5 V के बीच हो: कमज़ोर बैटरी पर चार्जर लगाएँ।</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>आगे: एम्ब्लेम के केंद्र से साहुल लटकाएँ और फ़र्श पर बिंदु A का निशान लगाएँ।</item>
+        <item>पीछे: एम्ब्लेम के केंद्र पर यही करें और बिंदु B का निशान लगाएँ।</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>बिंदु B पर एक डोरी बाँधें, उसे आगे की ओर कसकर तानें, और खुला सिरा तब तक खिसकाएँ जब तक डोरी ठीक A के ऊपर से न गुज़रे। लाइन लेज़र से भी यह हो सकता है।</item>
+        <item>उस रेखा पर A से {5m} आगे मापें और बिंदु C का निशान लगाएँ।</item>
+        <item>हमेशा B, C, फिर A: A पर पकड़ी गई डोरी बगल में खिसक सकती है।</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>रिफ़्लेक्टर को ट्राइपॉड पर, फ़र्श से {710mm} ऊपर लगाएँ।</item>
+        <item>ट्राइपॉड के बबल से उसे समतल करें।</item>
+        <item>रिफ़्लेक्टर के नीचे साहुल लटकाएँ और उसे बिंदु C के ऊपर लाएँ।</item>
+        <item>देख लें: परावर्तक भाग कार की ओर हो।</item>
+        <item>ऊँचाई और समतलता दोबारा जाँचें।</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>इग्निशन चालू, इंजन बंद: इंजन का कंपन माप बिगाड़ देता है।</item>
+        <item>गियरबॉक्स P में, या मैनुअल में न्यूट्रल में।</item>
+        <item>पूरा होने तक कोई अंदर न बैठे, दरवाज़ा न खोले और कार को न छुए।</item>
+        <item>कैलिब्रेशन के दौरान इग्निशन बंद न करें।</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>रिफ़्लेक्टर ठीक से नहीं लगा है।</item>
+        <item>बिंदु A, B या C के निशान गलत हैं।</item>
+        <item>रडार ठीक से माउंट नहीं है।</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>रिफ़्लेक्टर: {710mm} ऊँचा, समतल, कार की ओर।</item>
+        <item>निशान और डोरी: B, C, A एक रेखा में, A से C तक {5m}।</item>
+        <item>रडार और उसका ब्रैकेट: कसा हुआ, सीधा, मुड़ा हुआ नहीं।</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>रिफ़्लेक्टर के पास कोई और चीज़ तरंगें लौटा रही है।</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>रिफ़्लेक्टर के आस-पास से हर परावर्तक चीज़ हटाएँ: औज़ार, डिब्बे, धातु के दरवाज़े, खड़ी कारें।</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>माप के दौरान रिफ़्लेक्टर रडार के सामने हिल गया।</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>ट्राइपॉड मज़बूती से खड़ा हो: हवा न हो, साहुल न झूले, पास में कोई न हो।</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>रडार की सप्लाई 9.5 से 15.5 V की सीमा से बाहर है।</item>
+        <item>तापमान बहुत कम या बहुत ज़्यादा है।</item>
+        <item>रडार, एम्ब्लेम या रिफ़्लेक्टर गंदा है।</item>
+        <item>रिफ़्लेक्टर मुड़ा हुआ है।</item>
+        <item>रडार के दृश्य क्षेत्र में कोई रिफ़्लेक्टर नहीं है।</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>वोल्टेज: बैटरी पर चार्जर लगाएँ।</item>
+        <item>तापमान: {-30} और {60C} के बीच।</item>
+        <item>रडार, एम्ब्लेम और रिफ़्लेक्टर साफ़ करें।</item>
+        <item>मुड़ा हुआ रिफ़्लेक्टर बदलें।</item>
+        <item>रिफ़्लेक्टर की जगह, ऊँचाई और दिशा।</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>कार हिल गई: कोई दरवाज़ा, किसी का अंदर बैठना, किसी पहिए का घूमना।</item>
+        <item>आज़माई गई कार पर देखा गया: रडार के सामने कोई टारगेट नहीं।</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>ऑटोमैटिक: लीवर P में। मैनुअल: लीवर न्यूट्रल में।</item>
+        <item>पार्किंग ब्रेक लगा हुआ, दरवाज़े बंद, कार में कोई नहीं।</item>
+        <item>रिफ़्लेक्टर अपनी जगह पर है।</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>रडार और वाहन का कंट्रोल मॉड्यूल आपस में ठीक से संचार नहीं कर रहे।</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>अगली कोशिश से पहले रडार को दोबारा पढ़ें।</item>
+        <item>पूरे डायग्नोस्टिक टूल से दूसरे मॉड्यूल के फ़ॉल्ट कोड पढ़ें।</item>
+    </string-array>
+    <string-array name="before">
+        <item>एक रडार रिफ़्लेक्टर: इसके बिना कैलिब्रेशन नहीं होता।</item>
+        <item>OBD अडैप्टर लगा हुआ, इग्निशन चालू, इंजन बंद।</item>
+        <item>दूसरे OBD ऐप बंद।</item>
+    </string-array>
+    <string name="unit_metres">मीटर</string>
+    <string name="unit_feet">फ़ीट और इंच</string>
+    <string name="code_stored">%1$s (सेव किया हुआ)</string>
+    <string name="trouble_no_cable">केबल जवाब नहीं दे रही। दूसरे OBD ऐप (OBDrift भी) को फ़ोर्स स्टॉप करें, केबल को कार और फ़ोन से 5 सेकंड के लिए निकालें, फिर दोबारा लगाएँ: पहले कार में।</string>
+    <string name="start_usb">USB केबल से शुरू करें</string>
+    <string name="other_adapter">दूसरा अडैप्टर इस्तेमाल करें</string>
+    <string name="privacy">प्राइवेसी पॉलिसी</string>
+</resources>

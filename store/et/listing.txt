@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Joondab Mazda esiradari, millel on kood C1A67-78. Tasuta, avatud lähtekoodiga.
+
+FULL DESCRIPTION
+Kas sinu Mazda püsikiirusehoidiku radar näitab C1A67-78 ja kõik tööriistad keelduvad kalibreerimist alustamast?
+
+Kood tuleb kohe pärast kustutamist tagasi ja takistab alustamist. Tööriistad, mis ootavad 15 sekundit, jäävad hiljaks. MRCC Calibration kustutab radari koodid ja käivitab kohe radari enda kalibreerimise.
+
+MIDA RAKENDUS TEEB
+• Loeb radari osanumbreid ja veakoode
+• Käivitab radari lähtestamise ja kalibreerimise (aiming)
+• Otserežiim koodile C1A67-78 kinni jäänud radarile, tavarežiim teistele
+• Näitab samm-sammult, kuidas peegeldi paigutada, meetrites või jalgades
+• Selgitab nurjumise koode ja mida kontrollida
+• Demo ilma autota
+
+MIDA VAJAD
+• Esimese põlvkonna esiradariga Mazda
+• OBD-adapter: autol on proovitud OBDLink MX, CX ja EX (USB-kaabel)
+• Radari nurkpeegeldi, paigutatud nii, nagu sinu remondijuhend ütleb. Ilma selleta kalibreerida ei saa.
+
+KATSELINE
+Seni on täielik kalibreerimine õnnestunud ainult ühel autol: 2014. aasta Mazda 6 2.2D, radar GHP9-67Y1X. Teised radarid võivad vastata teisiti.
+See radar teenindab ka hädapidurdust: halvasti joondatuna võib see pidurdada hilja või põhjuseta. Kasutad omal vastutusel.
+
+PRIVAATSUS
+Ei kontot, ei mingit internetiluba. Logid jäävad sinu telefoni, kui sa neid ise ei jaga.
+
+Avatud lähtekood (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Sõltumatu tööriist, ei ole Mazdaga seotud ega Mazda heaks kiidetud. Mazda on selle omaniku kaubamärk. OBDrifti loojatelt.

@@ -10,7 +10,7 @@ the banner (`feature-1024x500.png`) and four phone screenshots, taken in the dem
 | Category | Auto & Vehicles |
 | Contact | support@hdt-software.com |
 | Privacy policy | https://github.com/VeVrX/mrcc-calibration/blob/main/PRIVACY.md |
-| Ads | No |
+| Ads | Yes: the OBDrift card on the first page is a house ad (Google counts it) |
 | App access | No login. Without a car: "Look around without a car" on the first page |
 | Data safety | Collects no data, shares no data (the app has no Internet permission) |
 | Target audience | 18 and over |
@@ -20,5 +20,8 @@ Package: `org.obdrift.garage.radar`, permanent after the first upload.
 
 Build: `cd android && ./gradlew bundleRelease`, signed only when `android/keystore.properties` exists
 (never committed). Raise `versionCode` before each upload.
+
+Send to Play: `python tools/play_files.py`, then `./gradlew publishReleaseBundle` (internal test) or
+`./gradlew publishReleaseListing` (texts and pictures in every language).
 
 Start with the internal test: the USB cable, then a calibration, on the version installed from Play.

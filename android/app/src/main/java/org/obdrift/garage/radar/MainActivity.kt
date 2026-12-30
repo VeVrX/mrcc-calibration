@@ -80,6 +80,11 @@ class MainActivity : ComponentActivity(), Host {
             .putExtra(Intent.EXTRA_SUBJECT, getString(R.string.log_subject)).putExtra(Intent.EXTRA_TEXT, text), null))
     }
 
+    /** In the browser: the app itself has no Internet access. */
+    override fun openPrivacy() {
+        runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/VeVrX/mrcc-calibration/blob/main/PRIVACY.md"))) }
+    }
+
     /** OBDrift's page on the Play Store, in the Play app when there is one. */
     override fun openObdrift() {
         for (url in listOf("market://details?id=org.obdrift.app", "https://play.google.com/store/apps/details?id=org.obdrift.app"))

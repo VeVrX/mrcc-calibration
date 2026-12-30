@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration 日志</string>
+    <string name="intro">重新校准卡在故障码 C1A67-78 上的 Mazda 前方雷达。</string>
+    <string name="powered_by">OBDrift Garage · 由 OBDrift 提供支持</string>
+    <string name="demo_banner">演示模式：未连接任何车辆</string>
+    <string name="demo_name">演示车辆</string>
+    <string name="demo">无车浏览体验</string>
+    <string name="connecting">正在连接车辆…</string>
+    <string name="searching">正在搜索…</string>
+    <string name="share_log">分享上次日志</string>
+    <string name="safety">开始之前</string>
+    <string name="safety_note">实验性工具。本雷达还负责紧急制动：如果对准不良，可能制动过晚或无故制动。</string>
+    <string name="not_mazda">独立工具，与 Mazda 无关联。不提供任何保证，使用风险自负。对任何损坏，我们概不负责。</string>
+    <string name="trouble_no_link">适配器没有响应。请检查适配器是否已插好，并且没有其他应用正在使用它。</string>
+    <string name="trouble_lost">与适配器的连接已断开。请重新连接。</string>
+    <string name="trouble_unfit">此适配器拒绝执行雷达所需的一条指令。廉价的 ELM327 仿制品常有此问题：请换一个适配器。</string>
+    <string name="trouble_no_radar">车辆有响应，但没有任何雷达响应。请检查点火开关是否已打开。本车可能没有前方雷达，或装的是另一代雷达。</string>
+    <string name="radar">雷达</string>
+    <string name="radar_fault">雷达轴线偏移</string>
+    <string name="radar_fault_note">雷达要求重新对准。</string>
+    <string name="radar_ok">无轴线故障</string>
+    <string name="radar_ok_note">雷达没有要求校准。只有在雷达拆卸、更换或受到撞击后才需要校准。</string>
+    <string name="radar_other">本应用不认识的雷达</string>
+    <string name="radar_other_note">其零件号不是 Mazda 雷达的零件号，因此不会向它发送任何内容。</string>
+    <string name="part">零件号</string>
+    <string name="part_proven">已用本应用的方法校准成功</string>
+    <string name="part_unproven">尚未用此方法尝试过</string>
+    <string name="codes">故障码</string>
+    <string name="none">无</string>
+    <string name="car">车辆</string>
+    <string name="engine">发动机转速</string>
+    <string name="engine_note">rpm，必须为 0</string>
+    <string name="speed">车速</string>
+    <string name="battery">雷达供电电压</string>
+    <string name="battery_weak">偏低：请连接充电器</string>
+    <string name="block_moving">车辆正在移动。</string>
+    <string name="block_engine">请关闭发动机，然后重新打开点火开关。</string>
+    <string name="block_unknown">车辆未提供发动机转速、车速或电压。缺少这些数据时，不会启动任何操作。</string>
+    <string name="block_battery">蓄电池电量过低。请连接充电器。</string>
+    <string name="mode">启动方式</string>
+    <string name="mode_standard">标准模式</string>
+    <string name="mode_standard_note">与原厂工具一样，等待 15 秒后启动。不清除任何内容。</string>
+    <string name="mode_direct">直接模式</string>
+    <string name="mode_direct_note">清除雷达故障码并立即启动。适用于因 C1A67-78 反复出现而提示“条件未满足”、校准失败的雷达。</string>
+    <string name="what">选择操作</string>
+    <string name="aim">校准雷达（对准）</string>
+    <string name="aim_note">测量车前的反射器，并存储新的轴线。</string>
+    <string name="init">初始化雷达</string>
+    <string name="init_note">雷达的“System Initialize”程序，与原厂工具相同。它不能代替校准。</string>
+    <string name="recheck">重新读取</string>
+    <string name="reading">正在读取…</string>
+    <string name="prepare_aim">放置反射器</string>
+    <string name="prepare_init">初始化雷达</string>
+    <string name="prepare_aim_note">请勿着急：雷达会存储它看到反射器的方向。</string>
+    <string name="metres">米</string>
+    <string name="target_seen">目标距离</string>
+    <string name="target_none">无目标</string>
+    <string name="target_angle">角度 %1$s°</string>
+    <string name="target_none_note">雷达在前方什么也没探测到。没有目标，校准会失败（在试验车上为代码 7）。</string>
+    <string name="checklist">请自行检查</string>
+    <string name="check_engine">点火开关打开，发动机关闭</string>
+    <string name="check_brake">变速箱挂 P 挡或空挡，拉起驻车制动</string>
+    <string name="check_doors">车门和发动机盖已关闭，车内无人，无人接触车辆</string>
+    <string name="check_target">反射器已就位、已测量且已调平</string>
+    <string name="check_clear">净空区域内没有其他物体，尤其是金属物</string>
+    <string name="check_erase">我同意清除雷达的故障码</string>
+    <string name="check_unproven">我知道此方法尚未在我的雷达上试过</string>
+    <string name="start_aim">开始校准</string>
+    <string name="start_init">开始初始化</string>
+    <string name="back">返回</string>
+    <string name="resting">等待 %1$d 秒</string>
+    <string name="starting">正在启动…</string>
+    <string name="running_aim">雷达正在测量…</string>
+    <string name="running_init">雷达正在初始化…</string>
+    <string name="running_note">请勿触碰车辆、目标或点火开关。这可能需要一些时间。</string>
+    <string name="passed_aim">校准成功</string>
+    <string name="passed_aim_note">雷达已接受新的轴线。</string>
+    <string name="passed_init">初始化成功</string>
+    <string name="passed_init_note">雷达可能仍需要校准：请重新读取。</string>
+    <string name="next">确认结果能保持</string>
+    <string name="next_steps">1. 关闭点火开关至少 15 秒。\n2. 再次打开点火开关，发动机保持关闭。\n3. 重新连接：C1A67-78 必须已经消失。</string>
+    <string name="drive_carefully">首次行驶时，请保持车距，并随时准备自行制动。</string>
+    <string name="failed">未完成：雷达代码 %1$d</string>
+    <string name="failed_init_note">雷达执行了初始化，但未能完成。再次尝试前请重新读取雷达。</string>
+    <string name="refused">雷达拒绝启动</string>
+    <string name="refused_standard_note">应答 %1$s。C1A67-78 反复出现时就会这样。请尝试直接模式。</string>
+    <string name="refused_direct_note">应答 %1$s。请检查点火开关、变速箱和蓄电池，然后重试。</string>
+    <string name="try_direct">尝试直接模式</string>
+    <string name="blocked">未启动</string>
+    <string name="no_result">结果未知</string>
+    <string name="no_result_note">雷达已启动，但结果一直没有返回。请关闭并重新打开点火开关，重新连接并读取故障码。在此之前，不要依赖紧急制动。</string>
+    <string name="no_answer">雷达停止响应</string>
+    <string name="no_answer_note">程序未启动。请检查点火开关和适配器，然后重试。</string>
+    <string name="again">重试</string>
+    <string name="back_to_radar">返回雷达页面</string>
+    <string name="get_obdrift">查看应用</string>
+    <string name="usb">USB 数据线</string>
+    <string name="usb_none">未插入数据线。OBDLink EX、ELS27 及其他 ELM327 数据线连接手机的 USB 接口，必要时使用 OTG 转接头。</string>
+    <string name="paired">已配对的适配器（经典蓝牙）</string>
+    <string name="paired_none">尚无已配对设备。请先在蓝牙设置中配对适配器（OBDLink MX：按下它的按钮）。</string>
+    <string name="pair_new">在蓝牙设置中配对新适配器</string>
+    <string name="ble">蓝牙 LE 适配器（OBDLink CX、vLinker…）</string>
+    <string name="scan_again">重新搜索</string>
+    <string name="bluetooth_why">本应用需要“附近设备”权限才能与蓝牙适配器通信。它只连接您选择的那一个。</string>
+    <string name="bluetooth_allow">允许使用蓝牙</string>
+    <string name="bluetooth_off">蓝牙已关闭。</string>
+    <string name="bluetooth_settings">打开蓝牙设置</string>
+    <string name="which">哪些适配器可用？</string>
+    <string name="which_show">显示列表</string>
+    <string name="which_hide">隐藏列表</string>
+    <string name="link_classic">经典蓝牙</string>
+    <string name="link_ble">蓝牙 LE</string>
+    <string name="link_either">经典蓝牙或 LE</string>
+    <string name="link_usb">USB 数据线</string>
+    <string name="status_tested">已测试</string>
+    <string name="status_expected">应可使用</string>
+    <string name="status_clone">仿制品表现不一</string>
+    <string name="status_unsupported">仅支持其厂商的应用</string>
+    <string name="choose">选择 OBD 适配器</string>
+    <string name="ble_note">请勿在 Android 设置中配对这些设备：请在此处选择。</string>
+    <plurals name="others">
+        <item quantity="other">另外 %d 个设备</item>
+    </plurals>
+    <string name="software">软件和标定</string>
+    <string name="not_read">未读取</string>
+    <string name="radar_unread">未读取故障码</string>
+    <string name="radar_unread_note">雷达有应答，但没有列出故障码。请重新读取。</string>
+    <string name="mode_direct_warning">这不是原厂的标准步骤。</string>
+    <string name="live">雷达探测到的内容</string>
+    <string name="live_note">只有在测量有误时才移动反射器：以车辆中心线为准，而不是屏幕上的点。</string>
+    <string name="guide_source">适用于装有第一代前方雷达的 Mazda。如果您的维修手册给出的高度不同，请以手册为准。</string>
+    <string name="trouble_shared">另一个应用正在使用此适配器，应答混在了一起。请强行停止其他 OBD 应用（包括 OBDrift），拔下适配器 5 秒，然后重新连接。</string>
+    <string name="see_guide">如何放置反射器</string>
+    <string name="obdrift_pitch">学习您爱车的正常状态，出现偏离时提醒您。</string>
+    <string name="guide_place">选择场地</string>
+    <string name="guide_ground">检查地面</string>
+    <string name="guide_car">准备车辆</string>
+    <string name="guide_marks">标记 A 点和 B 点</string>
+    <string name="guide_line">画线，标记 C 点</string>
+    <string name="guide_stand">在 C 点上方架设反射器</string>
+    <string name="guide_last">开始校准之前</string>
+    <string name="picture_place">俯视：需清空的区域从车标处开始，到 {5m} 处展宽为 {4m}，一直延伸到前方 {8m}。侧视：在 {8m} 处高度达到 {1.2m}。</string>
+    <string name="ground_level">同一水平面</string>
+    <string name="ground_step">台阶</string>
+    <string name="ground_slope">斜坡</string>
+    <string name="picture_marks">车辆侧视图：从前车标垂下铅垂线到地面的 A 点，从后车标垂下另一根到 B 点。</string>
+    <string name="guide_picture">俯视图：一条线从车后方的 B 点出发，经过前车标下方的 A 点，到达前方 {5m} 处的 C 点。</string>
+    <string name="picture_stand">反射器装在调平的三脚架上，离地 {710mm}，开口面朝向车辆，铅垂线垂到 C 点。</string>
+    <string name="to_the_car">车辆</string>
+    <string name="see_all_steps">查看完整步骤</string>
+    <string name="codes_title">如果校准失败</string>
+    <string name="codes_note">雷达会给出一个代码。维修手册对各代码的说明：</string>
+    <string name="code_row">代码 %1$d：%2$s</string>
+    <string name="causes">可能原因</string>
+    <string name="checks">检查项目</string>
+    <string name="code_again">如果一切正常但代码仍然出现，则雷达、雷达支架或车辆控制模块可能有故障：请读取它们的故障码。</string>
+    <string name="code_1">反射器位置错误</string>
+    <string name="code_2">反射器角度错误</string>
+    <string name="code_3">存在多个目标</string>
+    <string name="code_4">目标发生移动</string>
+    <string name="code_5">无目标</string>
+    <string name="code_7">车辆未准备好</string>
+    <string name="code_8">结果未存储</string>
+    <string name="failed_note">此代码不在维修手册的表中。请检查反射器位置，移走其他金属物体，并且不要让任何人触碰车辆。</string>
+    <string-array name="guide_place_steps">
+        <item>车前保持 {8m} 长、{4m} 宽的空地。</item>
+        <item>彩色区域内不得有任何物体，金属或塑料都不行：在 {8m} 处，净空高度需达 {1.2m}。</item>
+        <item>请在 {-30} 至 {60C} 之间作业。</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>车辆和反射器位于同一平整地面上。</item>
+        <item>前后及左右的坡度均不超过 1°。</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>清空车厢和后备厢。</item>
+        <item>将轮胎充至规定气压。</item>
+        <item>清洁前车标和雷达表面。上面不得粘贴任何东西，尤其是金属。</item>
+        <item>雷达供电电压须在 9.5 至 15.5 V 之间：蓄电池亏电时请接充电器。</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>车前：从车标中心挂铅垂线，在地面标记 A 点。</item>
+        <item>车后：在车标中心做同样操作，标记 B 点。</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>将细绳固定在 B 点，向车前方拉紧，移动自由端，直到细绳恰好经过 A 点正上方。也可用激光投线仪。</item>
+        <item>沿该线从 A 点向前量 {5m}，标记 C 点。</item>
+        <item>顺序永远是 B、C，然后 A：在 A 点固定的细绳可能向一侧偏移。</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>将反射器固定在三脚架上，离地 {710mm}。</item>
+        <item>用三脚架的水平气泡调平。</item>
+        <item>在反射器下方挂铅垂线，使其对准 C 点。</item>
+        <item>确认：反射面朝向车辆。</item>
+        <item>再次检查高度和水平。</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>点火开关打开，发动机熄火：发动机振动会影响测量。</item>
+        <item>变速箱挂 P 挡，手动挡车挂空挡。</item>
+        <item>结束前，任何人不得上车、开车门或触碰车辆。</item>
+        <item>校准过程中请勿关闭点火开关。</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>反射器设置不当。</item>
+        <item>A、B 或 C 点标记错误。</item>
+        <item>雷达安装不当。</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>反射器：高 {710mm}、水平、朝向车辆。</item>
+        <item>标记和细绳：B、C、A 在一条直线上，A 到 C 为 {5m}。</item>
+        <item>雷达及支架：紧固、端正、无弯曲。</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>反射器附近的其他物体反射了雷达波。</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>移走反射器周围所有会反射的物体：工具、罐子、金属门、停放的车辆。</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>测量期间，反射器在雷达前方发生了移动。</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>三脚架放置稳固：无风、铅垂线不晃动、附近无人。</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>雷达供电电压超出 9.5 至 15.5 V 范围。</item>
+        <item>温度过低或过高。</item>
+        <item>雷达、车标或反射器脏污。</item>
+        <item>反射器弯曲变形。</item>
+        <item>雷达视野内没有反射器。</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>电压：给蓄电池接上充电器。</item>
+        <item>温度：{-30} 至 {60C} 之间。</item>
+        <item>清洁雷达、车标和反射器。</item>
+        <item>更换弯曲的反射器。</item>
+        <item>反射器的位置、高度和朝向。</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>车辆发生移动：开关车门、有人上车、车轮转动。</item>
+        <item>在试验车上见过的情况：雷达前方没有目标。</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>自动挡：换挡杆在 P 挡。手动挡：换挡杆在空挡。</item>
+        <item>驻车制动已拉起，车门关闭，车内无人。</item>
+        <item>反射器已就位。</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>雷达与车辆控制模块之间通信不正常。</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>再次尝试前请重新读取雷达。</item>
+        <item>用全功能诊断仪读取其他模块的故障码。</item>
+    </string-array>
+    <string-array name="before">
+        <item>雷达反射器：没有它无法校准。</item>
+        <item>OBD 适配器已插好，点火开关打开，发动机关闭。</item>
+        <item>其他 OBD 应用已关闭。</item>
+    </string-array>
+    <string name="unit_metres">米</string>
+    <string name="unit_feet">英尺和英寸</string>
+    <string name="code_stored">%1$s（已存储）</string>
+    <string name="trouble_no_cable">数据线没有响应。请强行停止其他 OBD 应用（包括 OBDrift），将数据线从车辆和手机上拔下 5 秒，然后重新插好：先插车端。</string>
+    <string name="start_usb">使用 USB 数据线开始</string>
+    <string name="other_adapter">使用其他适配器</string>
+    <string name="privacy">隐私政策</string>
+</resources>

@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Justér en Mazda-frontradar fast på kode C1A67-78. Gratis og open source.
+
+FULL DESCRIPTION
+Melder radaren til din Mazdas fartpilot C1A67-78, og nægter alle værktøjer at starte kalibreringen?
+
+Koden kommer igen, lige efter den er slettet, og blokerer starten. Værktøjer, der venter 15 sekunder, kommer for sent. MRCC Calibration sletter radarens koder og starter straks radarens egen kalibrering.
+
+DET GØR APPEN
+• Aflæser radarens reservedelsnumre og fejlkoder
+• Starter radarens initialisering og dens kalibrering (aiming)
+• Direkte tilstand til en radar fast på C1A67-78, standardtilstand til de andre
+• Viser trin for trin, hvordan reflektoren placeres, i meter eller fod
+• Forklarer fejlkoderne og hvad der skal kontrolleres
+• Demo uden bil
+
+DET SKAL DU BRUGE
+• En Mazda med frontradar af første generation
+• En OBD-adapter: prøvet i en bil med OBDLink MX, CX og EX (USB-kabel)
+• En radarreflektor, placeret som din værkstedshåndbog angiver. Uden den, ingen kalibrering.
+
+EKSPERIMENTEL
+En fuld kalibrering er indtil nu lykkedes på én bil: en Mazda 6 2.2D fra 2014, radar GHP9-67Y1X. Andre radarer kan svare anderledes.
+Denne radar bruges også til nødbremsen: er den dårligt justeret, kan den bremse for sent eller uden grund. Brug på eget ansvar.
+
+PRIVAT
+Ingen konto, ingen internettilladelse. Loggene bliver på din telefon, medmindre du deler dem.
+
+Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Uafhængigt værktøj, hverken tilknyttet eller godkendt af Mazda. Mazda er et varemærke tilhørende dets ejer. Fra folkene bag OBDrift.

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Αρχείο καταγραφής MRCC Calibration</string>
+    <string name="intro">Ευθυγραμμίζει ξανά το εμπρός ραντάρ ενός Mazda που έχει κολλήσει στον κωδικό C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Με την τεχνολογία του OBDrift</string>
+    <string name="demo_banner">ΕΠΙΔΕΙΞΗ: δεν είναι συνδεδεμένο αυτοκίνητο</string>
+    <string name="demo_name">Αυτοκίνητο επίδειξης</string>
+    <string name="demo">Περιήγηση χωρίς αυτοκίνητο</string>
+    <string name="connecting">Σύνδεση με το αυτοκίνητο…</string>
+    <string name="searching">Αναζήτηση…</string>
+    <string name="share_log">Κοινοποίηση τελευταίου αρχείου</string>
+    <string name="safety">Πριν ξεκινήσετε</string>
+    <string name="safety_note">Πειραματικό εργαλείο. Αυτό το ραντάρ κάνει και φρενάρισμα έκτακτης ανάγκης: αν είναι κακώς ευθυγραμμισμένο, μπορεί να φρενάρει αργά ή χωρίς λόγο.</string>
+    <string name="not_mazda">Ανεξάρτητο εργαλείο, χωρίς σχέση με τη Mazda. Καμία εγγύηση: η χρήση γίνεται με δική σας ευθύνη. Δεν ευθυνόμαστε για καμία ζημιά.</string>
+    <string name="trouble_no_link">Ο αντάπτορας δεν απάντησε. Ελέγξτε ότι είναι συνδεδεμένος και ότι δεν τον χρησιμοποιεί άλλη εφαρμογή.</string>
+    <string name="trouble_lost">Η σύνδεση με τον αντάπτορα χάθηκε. Συνδεθείτε ξανά.</string>
+    <string name="trouble_unfit">Αυτός ο αντάπτορας απορρίπτει μια εντολή που χρειάζεται το ραντάρ. Συμβαίνει συχνά με φθηνά αντίγραφα ELM327: δοκιμάστε άλλον.</string>
+    <string name="trouble_no_radar">Το αυτοκίνητο απαντά, αλλά κανένα ραντάρ. Ελέγξτε ότι ο διακόπτης της ανάφλεξης είναι ανοιχτός. Ίσως το αυτοκίνητο δεν έχει εμπρός ραντάρ ή έχει άλλης γενιάς.</string>
+    <string name="radar">Ραντάρ</string>
+    <string name="radar_fault">Απόκλιση άξονα ραντάρ</string>
+    <string name="radar_fault_note">Το ραντάρ ζητά να στοχευθεί ξανά.</string>
+    <string name="radar_ok">Χωρίς βλάβη άξονα</string>
+    <string name="radar_ok_note">Το ραντάρ δεν ζητά βαθμονόμηση. Κάντε την μόνο αν αφαιρέθηκε, αντικαταστάθηκε ή χτυπήθηκε.</string>
+    <string name="radar_other">Άγνωστο ραντάρ για την εφαρμογή</string>
+    <string name="radar_other_note">Ο κωδικός εξαρτήματος δεν είναι ραντάρ Mazda, οπότε δεν θα του σταλεί τίποτα.</string>
+    <string name="part">Κωδικός εξαρτήματος</string>
+    <string name="part_proven">Έχει βαθμονομηθεί με τη μέθοδο της εφαρμογής</string>
+    <string name="part_unproven">Δεν έχει δοκιμαστεί ακόμα με αυτή τη μέθοδο</string>
+    <string name="codes">Κωδικοί βλάβης</string>
+    <string name="none">κανένας</string>
+    <string name="car">Αυτοκίνητο</string>
+    <string name="engine">Στροφές κινητήρα</string>
+    <string name="engine_note">σ.α.λ., πρέπει να είναι 0</string>
+    <string name="speed">Ταχύτητα</string>
+    <string name="battery">Τροφοδοσία ραντάρ</string>
+    <string name="battery_weak">χαμηλή: συνδέστε φορτιστή</string>
+    <string name="block_moving">Το αυτοκίνητο κινείται.</string>
+    <string name="block_engine">Σβήστε τον κινητήρα και ανοίξτε ξανά τον διακόπτη.</string>
+    <string name="block_unknown">Το αυτοκίνητο δεν έδωσε στροφές, ταχύτητα ή τάση. Χωρίς αυτά δεν ξεκινά τίποτα.</string>
+    <string name="block_battery">Η μπαταρία είναι πολύ χαμηλή. Συνδέστε φορτιστή.</string>
+    <string name="mode">Τρόπος εκκίνησης</string>
+    <string name="mode_standard">Κανονική λειτουργία</string>
+    <string name="mode_standard_note">Περιμένει 15 δευτερόλεπτα και ξεκινά, όπως το εργαλείο του κατασκευαστή. Δεν σβήνει τίποτα.</string>
+    <string name="mode_direct">Άμεση λειτουργία</string>
+    <string name="mode_direct_note">Σβήνει τους κωδικούς του ραντάρ και ξεκινά αμέσως. Για ραντάρ του οποίου η βαθμονόμηση αποτυγχάνει με «conditions not met» επειδή ο C1A67-78 επανέρχεται συνεχώς.</string>
+    <string name="what">Τι να κάνετε</string>
+    <string name="aim">Βαθμονόμηση ραντάρ (στόχευση)</string>
+    <string name="aim_note">Μετρά τον ανακλαστήρα μπροστά από το αυτοκίνητο και αποθηκεύει τον νέο άξονα.</string>
+    <string name="init">Αρχικοποίηση ραντάρ</string>
+    <string name="init_note">Η λειτουργία «System Initialize» του ραντάρ, όπως στο εργαλείο του κατασκευαστή. Δεν αντικαθιστά τη βαθμονόμηση.</string>
+    <string name="recheck">Νέα ανάγνωση</string>
+    <string name="reading">Ανάγνωση…</string>
+    <string name="prepare_aim">Τοποθετήστε τον ανακλαστήρα</string>
+    <string name="prepare_init">Αρχικοποίηση ραντάρ</string>
+    <string name="prepare_aim_note">Μη βιαστείτε: το ραντάρ αποθηκεύει την κατεύθυνση στην οποία βλέπει τον ανακλαστήρα.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Στόχος σε απόσταση</string>
+    <string name="target_none">Κανένας στόχος</string>
+    <string name="target_angle">γωνία %1$s°</string>
+    <string name="target_none_note">Το ραντάρ δεν βλέπει τίποτα μπροστά του. Χωρίς στόχο η βαθμονόμηση αποτυγχάνει (κωδικός 7 στο αυτοκίνητο της δοκιμής).</string>
+    <string name="checklist">Ελέγξτε τα εσείς</string>
+    <string name="check_engine">Διακόπτης ανάφλεξης ανοιχτός, κινητήρας σβηστός</string>
+    <string name="check_brake">Κιβώτιο στο P ή στη νεκρά, χειρόφρενο τραβηγμένο</string>
+    <string name="check_doors">Πόρτες και καπό κλειστά, κανείς μέσα στο αυτοκίνητο ούτε να το αγγίζει</string>
+    <string name="check_target">Ο ανακλαστήρας είναι στη θέση του, μετρημένος και αλφαδιασμένος</string>
+    <string name="check_clear">Τίποτε άλλο στον ελεύθερο χώρο, προπαντός μεταλλικό</string>
+    <string name="check_erase">Συμφωνώ να σβηστούν οι κωδικοί βλάβης του ραντάρ</string>
+    <string name="check_unproven">Γνωρίζω ότι η μέθοδος δεν έχει δοκιμαστεί στο ραντάρ μου</string>
+    <string name="start_aim">Έναρξη βαθμονόμησης</string>
+    <string name="start_init">Έναρξη αρχικοποίησης</string>
+    <string name="back">Πίσω</string>
+    <string name="resting">Αναμονή %1$d s</string>
+    <string name="starting">Εκκίνηση…</string>
+    <string name="running_aim">Το ραντάρ μετρά…</string>
+    <string name="running_init">Το ραντάρ αρχικοποιείται…</string>
+    <string name="running_note">Μην αγγίζετε το αυτοκίνητο, τον στόχο ή τον διακόπτη ανάφλεξης. Μπορεί να διαρκέσει ένα λεπτό.</string>
+    <string name="passed_aim">Η βαθμονόμηση πέτυχε</string>
+    <string name="passed_aim_note">Το ραντάρ δέχτηκε τον νέο του άξονα.</string>
+    <string name="passed_init">Η αρχικοποίηση πέτυχε</string>
+    <string name="passed_init_note">Το ραντάρ ίσως χρειάζεται ακόμα βαθμονόμηση: διαβάστε το ξανά.</string>
+    <string name="next">Ελέγξτε ότι κρατά</string>
+    <string name="next_steps">1. Κλείστε τον διακόπτη για τουλάχιστον 15 δευτερόλεπτα.\n2. Ανοίξτε τον ξανά, με σβηστό κινητήρα.\n3. Συνδεθείτε ξανά: ο C1A67-78 πρέπει να έχει εξαφανιστεί.</string>
+    <string name="drive_carefully">Στην πρώτη διαδρομή κρατήστε απόσταση και να είστε έτοιμοι να φρενάρετε εσείς.</string>
+    <string name="failed">Δεν έγινε: κωδικός ραντάρ %1$d</string>
+    <string name="failed_init_note">Το ραντάρ ξεκίνησε την αρχικοποίηση αλλά δεν την ολοκλήρωσε. Διαβάστε ξανά το ραντάρ πριν από νέα προσπάθεια.</string>
+    <string name="refused">Το ραντάρ αρνήθηκε την εκκίνηση</string>
+    <string name="refused_standard_note">Απάντηση %1$s. Αυτό συμβαίνει όταν ο C1A67-78 επανέρχεται συνεχώς. Δοκιμάστε την άμεση λειτουργία.</string>
+    <string name="refused_direct_note">Απάντηση %1$s. Ελέγξτε τον διακόπτη, το κιβώτιο και την μπαταρία και δοκιμάστε ξανά.</string>
+    <string name="try_direct">Δοκιμή άμεσης λειτουργίας</string>
+    <string name="blocked">Δεν ξεκίνησε</string>
+    <string name="no_result">Το αποτέλεσμα είναι άγνωστο</string>
+    <string name="no_result_note">Το ραντάρ ξεκίνησε αλλά το αποτέλεσμα δεν ήρθε ποτέ. Κλείστε και ανοίξτε τον διακόπτη, συνδεθείτε ξανά και διαβάστε τους κωδικούς του. Μέχρι τότε μην βασίζεστε στο φρενάρισμα έκτακτης ανάγκης.</string>
+    <string name="no_answer">Το ραντάρ σταμάτησε να απαντά</string>
+    <string name="no_answer_note">Η λειτουργία δεν ξεκίνησε. Ελέγξτε τον διακόπτη και τον αντάπτορα και δοκιμάστε ξανά.</string>
+    <string name="again">Δοκιμάστε ξανά</string>
+    <string name="back_to_radar">Πίσω στο ραντάρ</string>
+    <string name="get_obdrift">Δείτε την εφαρμογή</string>
+    <string name="usb">Καλώδιο USB</string>
+    <string name="usb_none">Δεν είναι συνδεδεμένο καλώδιο. Τα OBDLink EX, ELS27 και άλλα καλώδια ELM327 συνδέονται στη θύρα USB του τηλεφώνου, με αντάπτορα OTG αν χρειαστεί.</string>
+    <string name="paired">Συζευγμένοι αντάπτορες (Bluetooth Classic)</string>
+    <string name="paired_none">Δεν υπάρχει σύζευξη ακόμα. Κάντε πρώτα σύζευξη του αντάπτορα στις ρυθμίσεις Bluetooth (OBDLink MX: πατήστε το κουμπί του).</string>
+    <string name="pair_new">Σύζευξη νέου αντάπτορα στις ρυθμίσεις Bluetooth</string>
+    <string name="ble">Αντάπτορες Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Νέα αναζήτηση</string>
+    <string name="bluetooth_why">Η εφαρμογή χρειάζεται την άδεια «Κοντινές συσκευές» για να επικοινωνεί με αντάπτορα Bluetooth. Συνδέεται μόνο σε αυτόν που επιλέγετε.</string>
+    <string name="bluetooth_allow">Να επιτραπεί το Bluetooth</string>
+    <string name="bluetooth_off">Το Bluetooth είναι ανενεργό.</string>
+    <string name="bluetooth_settings">Άνοιγμα ρυθμίσεων Bluetooth</string>
+    <string name="which">Ποιοι αντάπτορες λειτουργούν;</string>
+    <string name="which_show">Εμφάνιση λίστας</string>
+    <string name="which_hide">Απόκρυψη λίστας</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic ή LE</string>
+    <string name="link_usb">Καλώδιο USB</string>
+    <string name="status_tested">Δοκιμασμένο</string>
+    <string name="status_expected">Αναμένεται να λειτουργεί</string>
+    <string name="status_clone">Διαφέρει ανά αντίγραφο</string>
+    <string name="status_unsupported">Μόνο με την εφαρμογή του κατασκευαστή του</string>
+    <string name="choose">Επιλέξτε αντάπτορα OBD</string>
+    <string name="ble_note">Μην κάνετε σύζευξη στις ρυθμίσεις του Android: επιλέξτε τον δικό σας εδώ.</string>
+    <plurals name="others">
+        <item quantity="one">%d άλλη συσκευή</item>
+        <item quantity="other">%d άλλες συσκευές</item>
+    </plurals>
+    <string name="software">Λογισμικό και βαθμονόμηση</string>
+    <string name="not_read">δεν διαβάστηκε</string>
+    <string name="radar_unread">Οι κωδικοί βλάβης δεν διαβάστηκαν</string>
+    <string name="radar_unread_note">Το ραντάρ απάντησε, αλλά δεν έδωσε τους κωδικούς του. Διαβάστε ξανά.</string>
+    <string name="mode_direct_warning">Αυτή δεν είναι η τυπική διαδικασία του κατασκευαστή.</string>
+    <string name="live">Τι βλέπει το ραντάρ</string>
+    <string name="live_note">Μετακινήστε τον ανακλαστήρα μόνο αν οι μετρήσεις σας ήταν λάθος: κριτήριο είναι ο διαμήκης άξονας του αυτοκινήτου, όχι η κουκκίδα.</string>
+    <string name="guide_source">Για Mazda με εμπρός ραντάρ πρώτης γενιάς. Αν το εγχειρίδιο συνεργείου σας δίνει άλλο ύψος, ακολουθήστε εκείνο.</string>
+    <string name="trouble_shared">Άλλη εφαρμογή χρησιμοποιεί τον αντάπτορα και οι απαντήσεις μπερδεύονται. Κάντε αναγκαστική διακοπή στις άλλες εφαρμογές OBD (και στο OBDrift), αποσυνδέστε τον αντάπτορα για 5 δευτερόλεπτα και συνδεθείτε ξανά.</string>
+    <string name="see_guide">Πώς τοποθετείται ο ανακλαστήρας</string>
+    <string name="obdrift_pitch">Μαθαίνει τι είναι φυσιολογικό για το αυτοκίνητό σας και σας ειδοποιεί όταν αποκλίνει.</string>
+    <string name="guide_place">Επιλέξτε χώρο</string>
+    <string name="guide_ground">Ελέγξτε το έδαφος</string>
+    <string name="guide_car">Προετοιμάστε το αυτοκίνητο</string>
+    <string name="guide_marks">Σημαδέψτε τα σημεία A και B</string>
+    <string name="guide_line">Τραβήξτε τη γραμμή, σημαδέψτε το σημείο C</string>
+    <string name="guide_stand">Στήστε τον ανακλαστήρα πάνω από το σημείο C</string>
+    <string name="guide_last">Πριν ξεκινήσετε τη βαθμονόμηση</string>
+    <string name="picture_place">Από πάνω, ο χώρος που πρέπει να αδειάσει ξεκινά από το έμβλημα και ανοίγει σε πλάτος {4m} στα {5m}, έως {8m} μπροστά. Από το πλάι, φτάνει σε ύψος {1.2m} στα {8m}.</string>
+    <string name="ground_level">Ίδιο επίπεδο</string>
+    <string name="ground_step">Σκαλοπάτι</string>
+    <string name="ground_slope">Κλίση</string>
+    <string name="picture_marks">Το αυτοκίνητο από το πλάι: ένα νήμα της στάθμης κρέμεται από το εμπρός έμβλημα ως το σημείο A στο δάπεδο, και ένα άλλο από το πίσω έμβλημα ως το σημείο B.</string>
+    <string name="guide_picture">Από πάνω: μια γραμμή ξεκινά από το σημείο B πίσω από το αυτοκίνητο, περνά από το σημείο A κάτω από το εμπρός έμβλημα και φτάνει στο σημείο C, {5m} μπροστά.</string>
+    <string name="picture_stand">Ο ανακλαστήρας σε αλφαδιασμένο τρίποδο, {710mm} πάνω από το δάπεδο, με την ανοιχτή πλευρά προς το αυτοκίνητο και ένα νήμα της στάθμης ως το σημείο C.</string>
+    <string name="to_the_car">αυτοκίνητο</string>
+    <string name="see_all_steps">Δείτε όλη τη διαδικασία</string>
+    <string name="codes_title">Αν η βαθμονόμηση αποτύχει</string>
+    <string name="codes_note">Το ραντάρ δίνει έναν κωδικό. Τι λέει το εγχειρίδιο συνεργείου για τον καθένα:</string>
+    <string name="code_row">Κωδικός %1$d: %2$s</string>
+    <string name="causes">Πιθανές αιτίες</string>
+    <string name="checks">Τι να ελέγξετε</string>
+    <string name="code_again">Αν επανέρχεται ενώ όλα είναι εντάξει, μπορεί να φταίει το ραντάρ, η βάση του ή η μονάδα ελέγχου του οχήματος: διαβάστε τους κωδικούς βλάβης τους.</string>
+    <string name="code_1">ανακλαστήρας σε λάθος θέση</string>
+    <string name="code_2">ανακλαστήρας σε λάθος γωνία</string>
+    <string name="code_3">πολλοί στόχοι</string>
+    <string name="code_4">ο στόχος μετακινήθηκε</string>
+    <string name="code_5">κανένας στόχος</string>
+    <string name="code_7">το αυτοκίνητο δεν ήταν έτοιμο</string>
+    <string name="code_8">το αποτέλεσμα δεν αποθηκεύτηκε</string>
+    <string name="failed_note">Αυτός ο κωδικός δεν υπάρχει στον πίνακα του εγχειριδίου συνεργείου. Ελέγξτε τη θέση του ανακλαστήρα, απομακρύνετε άλλα μεταλλικά αντικείμενα και μην αφήσετε κανέναν να αγγίξει το αυτοκίνητο.</string>
+    <string-array name="guide_place_steps">
+        <item>Κρατήστε ελεύθερα {8m} μπροστά από το αυτοκίνητο, σε πλάτος {4m}.</item>
+        <item>Τίποτα στον χρωματισμένο χώρο, ούτε μέταλλο ούτε πλαστικό: στα {8m}, ελεύθερος έως ύψος {1.2m}.</item>
+        <item>Εργαστείτε μεταξύ {-30} και {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Το αυτοκίνητο και ο ανακλαστήρας στέκονται στο ίδιο επίπεδο δάπεδο.</item>
+        <item>Κλίση όχι πάνω από 1°, από εμπρός προς τα πίσω και από τη μία πλευρά στην άλλη.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Αδειάστε την καμπίνα και το πορτμπαγκάζ.</item>
+        <item>Ρυθμίστε τα ελαστικά στην προβλεπόμενη πίεση.</item>
+        <item>Καθαρίστε το εμπρός έμβλημα και την πρόσοψη του ραντάρ. Τίποτα κολλημένο πάνω τους, προπαντός μεταλλικό.</item>
+        <item>Τροφοδοσία ραντάρ μεταξύ 9,5 και 15,5 V: αν η μπαταρία είναι αδύναμη, συνδέστε φορτιστή.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Εμπρός: κρεμάστε το νήμα της στάθμης στο κέντρο του εμβλήματος και σημαδέψτε το σημείο A στο δάπεδο.</item>
+        <item>Πίσω: κάντε το ίδιο στο κέντρο του εμβλήματος και σημαδέψτε το σημείο B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Στερεώστε έναν σπάγκο στο σημείο B, τεντώστε τον προς τα εμπρός και μετακινήστε την ελεύθερη άκρη ώσπου να περνά ακριβώς πάνω από το A. Το ίδιο κάνει και ένα γραμμικό λέιζερ.</item>
+        <item>Πάνω σε αυτή τη γραμμή, μετρήστε {5m} μπροστά από το A και σημαδέψτε το σημείο C.</item>
+        <item>Πάντα B, C και μετά A: σπάγκος κρατημένος στο A μπορεί να ξεφύγει στο πλάι.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Στερεώστε τον ανακλαστήρα σε τρίποδο, {710mm} πάνω από το δάπεδο.</item>
+        <item>Αλφαδιάστε τον με τη φυσαλίδα του τριπόδου.</item>
+        <item>Κρεμάστε το νήμα της στάθμης κάτω από τον ανακλαστήρα και φέρτε το πάνω από το σημείο C.</item>
+        <item>Κοιτάξτε: η ανακλαστική πλευρά βλέπει προς το αυτοκίνητο.</item>
+        <item>Ελέγξτε ξανά το ύψος και το αλφάδιασμα.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Διακόπτης ανάφλεξης ανοιχτός, κινητήρας σβηστός: οι κραδασμοί του χαλούν τη μέτρηση.</item>
+        <item>Κιβώτιο στο P, ή στη νεκρά σε χειροκίνητο.</item>
+        <item>Κανείς δεν μπαίνει, δεν ανοίγει πόρτα και δεν αγγίζει το αυτοκίνητο ως το τέλος.</item>
+        <item>Μην κλείσετε τον διακόπτη ανάφλεξης κατά τη βαθμονόμηση.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Ο ανακλαστήρας είναι κακώς στημένος.</item>
+        <item>Τα σημεία A, B ή C έχουν σημαδευτεί λάθος.</item>
+        <item>Το ραντάρ είναι κακώς τοποθετημένο.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Ο ανακλαστήρας: σε ύψος {710mm}, αλφαδιασμένος, στραμμένος προς το αυτοκίνητο.</item>
+        <item>Τα σημάδια και ο σπάγκος: B, C, A σε μία ευθεία, {5m} από το A ως το C.</item>
+        <item>Το ραντάρ και η βάση του: σφιγμένα, ίσια, όχι στραβωμένα.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Κάτι άλλο κοντά στον ανακλαστήρα επιστρέφει τα κύματα.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Απομακρύνετε κάθε ανακλαστικό αντικείμενο γύρω από τον ανακλαστήρα: εργαλεία, μεταλλικά δοχεία, μεταλλικές πόρτες, παρκαρισμένα αυτοκίνητα.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Ο ανακλαστήρας μετακινήθηκε μπροστά από το ραντάρ κατά τη μέτρηση.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Το τρίποδο στέκεται σταθερά: χωρίς αέρα, χωρίς νήμα που ταλαντεύεται, κανείς κοντά του.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Η τροφοδοσία του ραντάρ είναι εκτός των 9,5 έως 15,5 V.</item>
+        <item>Κάνει υπερβολικό κρύο ή ζέστη.</item>
+        <item>Το ραντάρ, το έμβλημα ή ο ανακλαστήρας είναι βρόμικα.</item>
+        <item>Ο ανακλαστήρας είναι στραβωμένος.</item>
+        <item>Δεν υπάρχει ανακλαστήρας στο πεδίο του ραντάρ.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Η τάση: συνδέστε φορτιστή στην μπαταρία.</item>
+        <item>Η θερμοκρασία: μεταξύ {-30} και {60C}.</item>
+        <item>Καθαρίστε το ραντάρ, το έμβλημα και τον ανακλαστήρα.</item>
+        <item>Αντικαταστήστε τον στραβωμένο ανακλαστήρα.</item>
+        <item>Η θέση, το ύψος και η κατεύθυνση του ανακλαστήρα.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Το αυτοκίνητο κινήθηκε: μια πόρτα, κάποιος που μπήκε, ένας τροχός που γύρισε.</item>
+        <item>Παρατηρήθηκε στο αυτοκίνητο της δοκιμής: κανένας στόχος μπροστά από το ραντάρ.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Αυτόματο: επιλογέας στο P. Χειροκίνητο: λεβιές στη νεκρά.</item>
+        <item>Χειρόφρενο τραβηγμένο, πόρτες κλειστές, κανείς μέσα στο αυτοκίνητο.</item>
+        <item>Ο ανακλαστήρας είναι στη θέση του.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Το ραντάρ και η μονάδα ελέγχου του οχήματος δεν επικοινωνούν σωστά.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Διαβάστε ξανά το ραντάρ πριν από νέα προσπάθεια.</item>
+        <item>Διαβάστε τους κωδικούς βλάβης των άλλων μονάδων με πλήρες διαγνωστικό εργαλείο.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Ανακλαστήρας ραντάρ: χωρίς αυτόν δεν γίνεται βαθμονόμηση.</item>
+        <item>Αντάπτορας OBD συνδεδεμένος, διακόπτης ανάφλεξης ανοιχτός, κινητήρας σβηστός.</item>
+        <item>Οι άλλες εφαρμογές OBD κλειστές.</item>
+    </string-array>
+    <string name="unit_metres">Μέτρα</string>
+    <string name="unit_feet">Πόδια και ίντσες</string>
+    <string name="code_stored">%1$s (αποθηκευμένος)</string>
+    <string name="trouble_no_cable">Το καλώδιο δεν απαντά. Κάντε αναγκαστική διακοπή στις άλλες εφαρμογές OBD (και στο OBDrift), αποσυνδέστε το καλώδιο από το αυτοκίνητο και το τηλέφωνο για 5 δευτερόλεπτα και συνδέστε το ξανά: πρώτα στο αυτοκίνητο.</string>
+    <string name="start_usb">Έναρξη με το καλώδιο USB</string>
+    <string name="other_adapter">Χρήση άλλου αντάπτορα</string>
+    <string name="privacy">Πολιτική απορρήτου</string>
+</resources>

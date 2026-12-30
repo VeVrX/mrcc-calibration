@@ -44,6 +44,7 @@ interface Host {
     fun openBluetoothSettings()
     fun shareLog()
     fun openObdrift()
+    fun openPrivacy()
 }
 
 /** The first page. The adapters are in a drawer. */
@@ -90,6 +91,9 @@ internal fun ColumnScope.Connect(m: RadarModel, host: Host) {
         Modifier.fillMaxWidth().padding(top = 6.dp).clickable(role = Role.Button, onClick = host::shareLog).padding(vertical = 12.dp),
         ink.accent, style = Type.Note, textAlign = TextAlign.Center)
     Note(stringResource(R.string.not_mazda), modifier = Modifier.padding(top = 10.dp))
+    Text(stringResource(R.string.privacy),
+        Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = host::openPrivacy).padding(vertical = 12.dp),
+        ink.accent, style = Type.Note, textAlign = TextAlign.Center)
 }
 
 /** The reflector guide before any connection: without a reflector there is no point in going further. */

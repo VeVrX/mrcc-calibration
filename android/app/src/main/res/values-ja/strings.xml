@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration ログ</string>
+    <string name="intro">コード C1A67-78 のまま直らない Mazda のフロントレーダーを再調整します。</string>
+    <string name="powered_by">OBDrift Garage · Powered by OBDrift</string>
+    <string name="demo_banner">デモ：車は接続されていません</string>
+    <string name="demo_name">デモ車両</string>
+    <string name="demo">車なしで試す</string>
+    <string name="connecting">車に接続中…</string>
+    <string name="searching">検索中…</string>
+    <string name="share_log">最後のログを共有</string>
+    <string name="safety">始める前に</string>
+    <string name="safety_note">実験的なツールです。このレーダーは緊急ブレーキにも使われます。向きがずれていると、ブレーキが遅れたり、何もないのに作動したりするおそれがあります。</string>
+    <string name="not_mazda">Mazda とは関係のない独立したツールです。無保証のため、自己責任でお使いください。いかなる損害についても責任を負いません。</string>
+    <string name="trouble_no_link">アダプターが応答しません。差し込まれていること、他のアプリが使用していないことを確認してください。</string>
+    <string name="trouble_lost">アダプターとの接続が切れました。もう一度接続してください。</string>
+    <string name="trouble_unfit">このアダプターは、レーダーに必要なコマンドを受け付けません。安価な ELM327 のコピー品によくあることです。別のアダプターをお試しください。</string>
+    <string name="trouble_no_radar">車は応答しますが、どのレーダーも応答しません。イグニッションが ON であることを確認してください。この車にはフロントレーダーがないか、別の世代のレーダーが付いている可能性があります。</string>
+    <string name="radar">レーダー</string>
+    <string name="radar_fault">レーダー軸のずれ</string>
+    <string name="radar_fault_note">レーダーが再エイミングを求めています。</string>
+    <string name="radar_ok">軸ずれの異常なし</string>
+    <string name="radar_ok_note">レーダーはキャリブレーションを要求していません。取り外し、交換、または衝撃があった場合にのみ実施してください。</string>
+    <string name="radar_other">このアプリが対応していないレーダー</string>
+    <string name="radar_other_note">部品番号が Mazda のレーダーのものではないため、このレーダーには何も送信しません。</string>
+    <string name="part">部品番号</string>
+    <string name="part_proven">このアプリの方法でキャリブレーション実績あり</string>
+    <string name="part_unproven">この方法はまだ試されていません</string>
+    <string name="codes">故障コード</string>
+    <string name="none">なし</string>
+    <string name="car">車両</string>
+    <string name="engine">エンジン回転数</string>
+    <string name="engine_note">rpm、0 であること</string>
+    <string name="speed">車速</string>
+    <string name="battery">レーダー電源電圧</string>
+    <string name="battery_weak">低電圧：充電器を接続してください</string>
+    <string name="block_moving">車が動いています。</string>
+    <string name="block_engine">エンジンを停止してから、イグニッションを ON に戻してください。</string>
+    <string name="block_unknown">エンジン回転数、車速、または電圧が車から取得できませんでした。これらがないと何も開始しません。</string>
+    <string name="block_battery">バッテリー電圧が低すぎます。充電器を接続してください。</string>
+    <string name="mode">開始方法</string>
+    <string name="mode_standard">標準モード</string>
+    <string name="mode_standard_note">メーカーのツールと同じく、15 秒待ってから開始します。何も消去しません。</string>
+    <string name="mode_direct">ダイレクトモード</string>
+    <string name="mode_direct_note">レーダーの故障コードを消去してすぐに開始します。C1A67-78 が繰り返し再発するため、キャリブレーションが「条件不成立」で失敗するレーダー向けです。</string>
+    <string name="what">実行する作業</string>
+    <string name="aim">レーダーをキャリブレーション（エイミング）</string>
+    <string name="aim_note">車の前に置いたリフレクターを測定し、新しい軸を記憶します。</string>
+    <string name="init">レーダーを初期化</string>
+    <string name="init_note">メーカーのツールにもある、レーダーの「System Initialize」ルーチンです。キャリブレーションの代わりにはなりません。</string>
+    <string name="recheck">再読み取り</string>
+    <string name="reading">読み取り中…</string>
+    <string name="prepare_aim">リフレクターを設置</string>
+    <string name="prepare_init">レーダーを初期化</string>
+    <string name="prepare_aim_note">落ち着いて作業してください。レーダーは、リフレクターが見えた方向を記憶します。</string>
+    <string name="metres">m</string>
+    <string name="target_seen">ターゲット検出位置</string>
+    <string name="target_none">ターゲットなし</string>
+    <string name="target_angle">角度 %1$s°</string>
+    <string name="target_none_note">レーダーの前方に何も検出されていません。ターゲットがないとキャリブレーションは失敗します（テスト車両ではコード 7）。</string>
+    <string name="checklist">ご自身で確認してください</string>
+    <string name="check_engine">イグニッション ON、エンジン停止</string>
+    <string name="check_brake">シフトは P またはニュートラル、パーキングブレーキをかける</string>
+    <string name="check_doors">ドアとボンネットを閉め、車内に人がおらず、誰も車に触れていない</string>
+    <string name="check_target">リフレクターが設置され、位置を測定し、水平になっている</string>
+    <string name="check_clear">空けておく範囲に他の物がない（特に金属）</string>
+    <string name="check_erase">レーダーの故障コードの消去に同意します</string>
+    <string name="check_unproven">私のレーダーではこの方法が試されていないことを理解しています</string>
+    <string name="start_aim">キャリブレーションを開始</string>
+    <string name="start_init">初期化を開始</string>
+    <string name="back">戻る</string>
+    <string name="resting">待機中 %1$d 秒</string>
+    <string name="starting">開始中…</string>
+    <string name="running_aim">レーダーが測定中…</string>
+    <string name="running_init">レーダーを初期化中…</string>
+    <string name="running_note">車、ターゲット、イグニッションに触れないでください。少し時間がかかることがあります。</string>
+    <string name="passed_aim">キャリブレーション成功</string>
+    <string name="passed_aim_note">レーダーは新しい軸を受け付けました。</string>
+    <string name="passed_init">初期化成功</string>
+    <string name="passed_init_note">レーダーにはまだキャリブレーションが必要な場合があります。もう一度読み取ってください。</string>
+    <string name="next">状態が保たれるか確認</string>
+    <string name="next_steps">1. イグニッションを 15 秒以上 OFF にします。\n2. エンジンを停止したまま、再び ON にします。\n3. もう一度接続します。C1A67-78 が消えていなければなりません。</string>
+    <string name="drive_carefully">最初の走行では車間距離を十分にとり、ご自身でブレーキを踏めるようにしてください。</string>
+    <string name="failed">未完了：レーダーコード %1$d</string>
+    <string name="failed_init_note">レーダーは初期化を実行しましたが、完了しませんでした。再試行の前にレーダーをもう一度読み取ってください。</string>
+    <string name="refused">レーダーが開始を拒否しました</string>
+    <string name="refused_standard_note">応答 %1$s。C1A67-78 が繰り返し再発する場合に起こります。ダイレクトモードをお試しください。</string>
+    <string name="refused_direct_note">応答 %1$s。イグニッション、シフト位置、バッテリーを確認してから、もう一度お試しください。</string>
+    <string name="try_direct">ダイレクトモードを試す</string>
+    <string name="blocked">開始していません</string>
+    <string name="no_result">結果は不明です</string>
+    <string name="no_result_note">レーダーは開始しましたが、結果が届きませんでした。イグニッションを OFF にして再び ON にし、接続し直して故障コードを読み取ってください。それまでは緊急ブレーキを当てにしないでください。</string>
+    <string name="no_answer">レーダーが応答しなくなりました</string>
+    <string name="no_answer_note">ルーチンは開始されませんでした。イグニッションとアダプターを確認してから、もう一度お試しください。</string>
+    <string name="again">再試行</string>
+    <string name="back_to_radar">レーダーに戻る</string>
+    <string name="get_obdrift">アプリを見る</string>
+    <string name="usb">USB ケーブル</string>
+    <string name="usb_none">ケーブルが接続されていません。OBDLink EX、ELS27 などの ELM327 ケーブルは、スマートフォンの USB ポートに接続します（必要に応じて OTG アダプターを使用）。</string>
+    <string name="paired">ペア設定済みアダプター（Bluetooth Classic）</string>
+    <string name="paired_none">ペア設定されたものがありません。先に Bluetooth 設定でアダプターをペア設定してください（OBDLink MX は本体のボタンを押します）。</string>
+    <string name="pair_new">Bluetooth 設定で新しいアダプターをペア設定</string>
+    <string name="ble">Bluetooth LE アダプター（OBDLink CX、vLinker など）</string>
+    <string name="scan_again">再検索</string>
+    <string name="bluetooth_why">Bluetooth アダプターと通信するには、「付近のデバイス」の権限が必要です。選択したアダプターにのみ接続します。</string>
+    <string name="bluetooth_allow">Bluetooth を許可</string>
+    <string name="bluetooth_off">Bluetooth がオフです。</string>
+    <string name="bluetooth_settings">Bluetooth 設定を開く</string>
+    <string name="which">使えるアダプターは？</string>
+    <string name="which_show">一覧を表示</string>
+    <string name="which_hide">一覧を隠す</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic または LE</string>
+    <string name="link_usb">USB ケーブル</string>
+    <string name="status_tested">動作確認済み</string>
+    <string name="status_expected">動作するはず</string>
+    <string name="status_clone">コピー品により異なる</string>
+    <string name="status_unsupported">メーカー純正アプリでのみ動作</string>
+    <string name="choose">OBD アダプターを選択</string>
+    <string name="ble_note">これらは Android の設定でペア設定せず、ここで選んでください。</string>
+    <plurals name="others">
+        <item quantity="other">他のデバイス %d 台</item>
+    </plurals>
+    <string name="software">ソフトウェアとキャリブレーション</string>
+    <string name="not_read">未読み取り</string>
+    <string name="radar_unread">故障コード未読み取り</string>
+    <string name="radar_unread_note">レーダーは応答しましたが、故障コードの一覧が返りませんでした。もう一度読み取ってください。</string>
+    <string name="mode_direct_warning">これはメーカーの標準手順ではありません。</string>
+    <string name="live">レーダーが検出しているもの</string>
+    <string name="live_note">測定が間違っていた場合にのみリフレクターを動かしてください。基準は画面の点ではなく、車の中心線です。</string>
+    <string name="guide_source">第一世代のフロントレーダーを搭載した Mazda 向けです。整備書の高さが異なる場合は、整備書の値に従ってください。</string>
+    <string name="trouble_shared">別のアプリがこのアダプターを使用しているため、応答が混ざっています。他の OBD アプリ（OBDrift も）を強制停止し、アダプターを 5 秒間抜いてから、もう一度接続してください。</string>
+    <string name="see_guide">リフレクターの設置方法</string>
+    <string name="obdrift_pitch">あなたの車の「正常」を学習し、変化があればお知らせします。</string>
+    <string name="guide_place">場所を選ぶ</string>
+    <string name="guide_ground">床面を確認する</string>
+    <string name="guide_car">車を準備する</string>
+    <string name="guide_marks">A 点と B 点に印を付ける</string>
+    <string name="guide_line">線を引き、C 点に印を付ける</string>
+    <string name="guide_stand">C 点の上にリフレクターを置く</string>
+    <string name="guide_last">キャリブレーションを開始する前に</string>
+    <string name="picture_place">上から見ると、空けておく範囲はエンブレムから始まり、{5m} の位置で幅 {4m} に広がり、前方 {8m} まで続きます。横から見ると、{8m} の位置で高さ {1.2m} になります。</string>
+    <string name="ground_level">同じ高さ</string>
+    <string name="ground_step">段差</string>
+    <string name="ground_slope">傾斜</string>
+    <string name="picture_marks">車を横から見た図：フロントエンブレムから床の A 点へ下げ振りを垂らし、リアエンブレムから B 点へもう一本垂らします。</string>
+    <string name="guide_picture">上から見た図：車の後方の B 点から、フロントエンブレム下の A 点を通り、{5m} 前方の C 点まで線を引きます。</string>
+    <string name="picture_stand">水平にした三脚にリフレクターを載せ、床から {710mm} の高さで開口面を車に向け、下げ振りを C 点まで垂らします。</string>
+    <string name="to_the_car">車</string>
+    <string name="see_all_steps">全手順を見る</string>
+    <string name="codes_title">キャリブレーションが失敗した場合</string>
+    <string name="codes_note">レーダーはコードを返します。各コードについての整備書の記載：</string>
+    <string name="code_row">コード %1$d：%2$s</string>
+    <string name="causes">考えられる原因</string>
+    <string name="checks">確認項目</string>
+    <string name="code_again">すべて正常なのに再発する場合は、レーダー、そのブラケット、または車両コントロールモジュールの不具合が考えられます。それぞれの故障コードを読み取ってください。</string>
+    <string name="code_1">リフレクターの位置不良</string>
+    <string name="code_2">リフレクターの角度不良</string>
+    <string name="code_3">複数のターゲット</string>
+    <string name="code_4">ターゲットが動いた</string>
+    <string name="code_5">ターゲットなし</string>
+    <string name="code_7">車の準備ができていなかった</string>
+    <string name="code_8">結果が保存されなかった</string>
+    <string name="failed_note">このコードは整備書の表にありません。リフレクターの位置を確認し、他の金属物を取り除き、誰も車に触れないようにしてください。</string>
+    <string-array name="guide_place_steps">
+        <item>車の前方に長さ {8m}、幅 {4m} の空きスペースを確保します。</item>
+        <item>色の付いた空間には、金属も樹脂も何も置かないでください。{8m} の位置では高さ {1.2m} まで空けます。</item>
+        <item>気温 {-30}～{60C} で作業してください。</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>車とリフレクターは、同じ平らな床の上に置きます。</item>
+        <item>傾斜は前後・左右とも 1° 以内にしてください。</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>室内とトランクの荷物を降ろします。</item>
+        <item>タイヤを指定空気圧に調整します。</item>
+        <item>フロントエンブレムとレーダー表面を清掃します。何も貼り付けないでください（特に金属）。</item>
+        <item>レーダー電源電圧は 9.5～15.5 V。バッテリーが弱っている場合は充電器を接続します。</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>前：エンブレム中央から下げ振りを垂らし、床の A 点に印を付けます。</item>
+        <item>後：エンブレム中央で同様に行い、B 点に印を付けます。</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>糸を B 点に固定して前方へぴんと張り、A 点の真上を正確に通るまで自由端を動かします。レーザー墨出し器でも同じことができます。</item>
+        <item>その線上で、A から前方へ {5m} を測り、C 点に印を付けます。</item>
+        <item>常に B、C、A の順です。A で固定した糸は横にずれることがあります。</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>リフレクターを三脚に取り付け、床から {710mm} の高さにします。</item>
+        <item>三脚の水準器で水平にします。</item>
+        <item>リフレクターの下に下げ振りを垂らし、C 点の真上に合わせます。</item>
+        <item>反射面が車の方を向いていることを確認します。</item>
+        <item>高さと水平をもう一度確認します。</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>イグニッション ON、エンジンは停止。エンジンの振動は測定を狂わせます。</item>
+        <item>シフトは P。マニュアル車はニュートラル。</item>
+        <item>終了するまで、誰も乗り込まず、ドアを開けず、車に触れないでください。</item>
+        <item>キャリブレーション中はイグニッションを OFF にしないでください。</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>リフレクターの設置が不適切。</item>
+        <item>A、B、C 点の印が不正確。</item>
+        <item>レーダーの取り付けが不適切。</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>リフレクター：高さ {710mm}、水平、車に向いていること。</item>
+        <item>印と糸：B、C、A が一直線で、A から C まで {5m}。</item>
+        <item>レーダーとブラケット：緩み、傾き、曲がりがないこと。</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>リフレクター付近の別の物が電波を反射している。</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>リフレクター周辺の反射物をすべて取り除きます：工具、缶、金属製の扉、駐車車両。</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>測定中にレーダーの前でリフレクターが動いた。</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>三脚が安定していること：風がなく、下げ振りが揺れておらず、近くに人がいないこと。</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>レーダー電源電圧が 9.5～15.5 V の範囲外。</item>
+        <item>温度が低すぎる、または高すぎる。</item>
+        <item>レーダー、エンブレム、またはリフレクターが汚れている。</item>
+        <item>リフレクターが曲がっている。</item>
+        <item>レーダーの視野内にリフレクターがない。</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>電圧：バッテリーに充電器を接続します。</item>
+        <item>温度：{-30}～{60C} の範囲内。</item>
+        <item>レーダー、エンブレム、リフレクターを清掃します。</item>
+        <item>曲がったリフレクターは交換します。</item>
+        <item>リフレクターの位置、高さ、向き。</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>車が動いた：ドアの開閉、人の乗車、車輪の回転。</item>
+        <item>テスト車両で確認した例：レーダーの前にターゲットがない。</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>AT 車：レバーは P。MT 車：レバーはニュートラル。</item>
+        <item>パーキングブレーキをかけ、ドアを閉め、車内に人がいないこと。</item>
+        <item>リフレクターが正しく置かれていること。</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>レーダーと車両コントロールモジュールが正しく通信できていない。</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>再試行の前にレーダーをもう一度読み取ります。</item>
+        <item>総合診断機で他のモジュールの故障コードを読み取ります。</item>
+    </string-array>
+    <string-array name="before">
+        <item>レーダー用リフレクター：これがないとキャリブレーションはできません。</item>
+        <item>OBD アダプターを接続し、イグニッション ON、エンジン停止。</item>
+        <item>他の OBD アプリは終了。</item>
+    </string-array>
+    <string name="unit_metres">メートル</string>
+    <string name="unit_feet">フィートとインチ</string>
+    <string name="code_stored">%1$s（記憶）</string>
+    <string name="trouble_no_cable">ケーブルが応答しません。他の OBD アプリ（OBDrift も）を強制停止し、ケーブルを車とスマートフォンの両方から 5 秒間抜いてから、車側を先にして差し直してください。</string>
+    <string name="start_usb">USB ケーブルで始める</string>
+    <string name="other_adapter">別のアダプターを使う</string>
+    <string name="privacy">プライバシーポリシー</string>
+</resources>

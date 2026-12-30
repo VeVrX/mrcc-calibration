@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Журнал MRCC Calibration</string>
+    <string name="intro">Выставляет заново передний радар Mazda, застрявший на коде C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Работает на OBDrift</string>
+    <string name="demo_banner">ДЕМО: автомобиль не подключён</string>
+    <string name="demo_name">Демо-автомобиль</string>
+    <string name="demo">Посмотреть без автомобиля</string>
+    <string name="connecting">Подключение к автомобилю…</string>
+    <string name="searching">Поиск…</string>
+    <string name="share_log">Поделиться последним журналом</string>
+    <string name="safety">Перед началом</string>
+    <string name="safety_note">Экспериментальный инструмент. Этот радар также отвечает за экстренное торможение: при неверной настройке оси он может затормозить поздно или без причины.</string>
+    <string name="not_mazda">Независимый инструмент, не связан с Mazda. Без гарантий: используйте на свой риск. Мы не отвечаем за какой-либо ущерб.</string>
+    <string name="trouble_no_link">Адаптер не ответил. Проверьте, что он подключён и что его не использует другое приложение.</string>
+    <string name="trouble_lost">Связь с адаптером потеряна. Подключитесь снова.</string>
+    <string name="trouble_unfit">Адаптер отклоняет команду, нужную радару. С дешёвыми копиями ELM327 так бывает часто: попробуйте другой адаптер.</string>
+    <string name="trouble_no_radar">Автомобиль отвечает, но ни один радар не отвечает. Проверьте, что зажигание включено. Возможно, у автомобиля нет переднего радара или стоит радар другого поколения.</string>
+    <string name="radar">Радар</string>
+    <string name="radar_fault">Ось радара отклонена</string>
+    <string name="radar_fault_note">Радар требует повторной настройки оси.</string>
+    <string name="radar_ok">Ошибки оси нет</string>
+    <string name="radar_ok_note">Радар не требует калибровки. Делайте её, только если его снимали, заменяли или по нему ударили.</string>
+    <string name="radar_other">Радар, неизвестный приложению</string>
+    <string name="radar_other_note">Его номер детали не относится к радарам Mazda, поэтому ему ничего не будет отправлено.</string>
+    <string name="part">Номер детали</string>
+    <string name="part_proven">Уже откалиброван этим методом</string>
+    <string name="part_unproven">С этим методом ещё не проверялся</string>
+    <string name="codes">Коды неисправностей</string>
+    <string name="none">нет</string>
+    <string name="car">Автомобиль</string>
+    <string name="engine">Обороты двигателя</string>
+    <string name="engine_note">об/мин, должно быть 0</string>
+    <string name="speed">Скорость</string>
+    <string name="battery">Питание радара</string>
+    <string name="battery_weak">низкое: подключите зарядное</string>
+    <string name="block_moving">Автомобиль движется.</string>
+    <string name="block_engine">Заглушите двигатель и снова включите зажигание.</string>
+    <string name="block_unknown">Автомобиль не сообщил обороты двигателя, скорость или напряжение. Без этих данных ничего не запускается.</string>
+    <string name="block_battery">Аккумулятор слишком разряжен. Подключите зарядное устройство.</string>
+    <string name="mode">Способ запуска</string>
+    <string name="mode_standard">Стандартный режим</string>
+    <string name="mode_standard_note">Ждёт 15 секунд, затем запускает, как инструмент производителя. Ничего не стирает.</string>
+    <string name="mode_direct">Прямой режим</string>
+    <string name="mode_direct_note">Стирает коды радара и сразу запускает. Для радара, калибровка которого завершается ошибкой «условия не выполнены», потому что C1A67-78 постоянно возвращается.</string>
+    <string name="what">Что сделать</string>
+    <string name="aim">Калибровать радар (aiming)</string>
+    <string name="aim_note">Измеряет положение отражателя перед автомобилем и сохраняет новую ось.</string>
+    <string name="init">Инициализировать радар</string>
+    <string name="init_note">Процедура радара «System Initialize», как в инструменте производителя. Она не заменяет калибровку.</string>
+    <string name="recheck">Считать снова</string>
+    <string name="reading">Чтение…</string>
+    <string name="prepare_aim">Установите отражатель</string>
+    <string name="prepare_init">Инициализация радара</string>
+    <string name="prepare_aim_note">Не торопитесь: радар сохраняет направление, в котором видит отражатель.</string>
+    <string name="metres">м</string>
+    <string name="target_seen">Цель видна на</string>
+    <string name="target_none">Нет цели</string>
+    <string name="target_angle">угол %1$s°</string>
+    <string name="target_none_note">Радар ничего не видит перед собой. Без цели калибровка не проходит (код 7 на проверенном автомобиле).</string>
+    <string name="checklist">Проверьте сами</string>
+    <string name="check_engine">Зажигание включено, двигатель заглушен</string>
+    <string name="check_brake">Коробка передач в P или на нейтрали, стояночный тормоз включён</string>
+    <string name="check_doors">Двери и капот закрыты, в автомобиле никого нет и никто его не касается</string>
+    <string name="check_target">Отражатель на месте, выверен по размерам и по уровню</string>
+    <string name="check_clear">В свободной зоне нет ничего лишнего, особенно металла</string>
+    <string name="check_erase">Я согласен стереть коды неисправностей радара</string>
+    <string name="check_unproven">Я знаю, что этот метод не проверялся на моём радаре</string>
+    <string name="start_aim">Начать калибровку</string>
+    <string name="start_init">Начать инициализацию</string>
+    <string name="back">Назад</string>
+    <string name="resting">Ожидание %1$d с</string>
+    <string name="starting">Запуск…</string>
+    <string name="running_aim">Радар выполняет измерение…</string>
+    <string name="running_init">Радар инициализируется…</string>
+    <string name="running_note">Не трогайте автомобиль, цель и зажигание. Это может занять минуту.</string>
+    <string name="passed_aim">Калибровка пройдена</string>
+    <string name="passed_aim_note">Радар принял новую ось.</string>
+    <string name="passed_init">Инициализация пройдена</string>
+    <string name="passed_init_note">Радару всё ещё может требоваться калибровка: считайте его снова.</string>
+    <string name="next">Убедитесь, что результат держится</string>
+    <string name="next_steps">1. Выключите зажигание минимум на 15 секунд.\n2. Включите его снова, не запуская двигатель.\n3. Подключитесь снова: C1A67-78 должен исчезнуть.</string>
+    <string name="drive_carefully">В первой поездке держите дистанцию и будьте готовы тормозить самостоятельно.</string>
+    <string name="failed">Не выполнено: код радара %1$d</string>
+    <string name="failed_init_note">Радар запустил инициализацию, но не завершил её. Считайте радар снова перед новой попыткой.</string>
+    <string name="refused">Радар отказался запускать</string>
+    <string name="refused_standard_note">Ответ %1$s. Так бывает, когда C1A67-78 постоянно возвращается. Попробуйте прямой режим.</string>
+    <string name="refused_direct_note">Ответ %1$s. Проверьте зажигание, коробку передач и аккумулятор, затем повторите попытку.</string>
+    <string name="try_direct">Попробовать прямой режим</string>
+    <string name="blocked">Не запущено</string>
+    <string name="no_result">Результат неизвестен</string>
+    <string name="no_result_note">Радар начал процедуру, но результат так и не пришёл. Выключите и включите зажигание, подключитесь снова и считайте коды радара. До этого не рассчитывайте на экстренное торможение.</string>
+    <string name="no_answer">Радар перестал отвечать</string>
+    <string name="no_answer_note">Процедура не была запущена. Проверьте зажигание и адаптер, затем повторите попытку.</string>
+    <string name="again">Повторить</string>
+    <string name="back_to_radar">Вернуться к радару</string>
+    <string name="get_obdrift">Открыть приложение</string>
+    <string name="usb">Кабель USB</string>
+    <string name="usb_none">Кабель не подключён. OBDLink EX, ELS27 и другие кабели ELM327 подключаются к USB-порту телефона, при необходимости через адаптер OTG.</string>
+    <string name="paired">Сопряжённые адаптеры (Bluetooth Classic)</string>
+    <string name="paired_none">Пока ничего не сопряжено. Сначала выполните сопряжение с адаптером в настройках Bluetooth (OBDLink MX: нажмите кнопку на нём).</string>
+    <string name="pair_new">Добавить адаптер в настройках Bluetooth</string>
+    <string name="ble">Адаптеры Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Искать снова</string>
+    <string name="bluetooth_why">Приложению нужно разрешение «Устройства поблизости» для связи с адаптером Bluetooth. Оно подключается только к выбранному вами.</string>
+    <string name="bluetooth_allow">Разрешить Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth выключен.</string>
+    <string name="bluetooth_settings">Открыть настройки Bluetooth</string>
+    <string name="which">Какие адаптеры подходят?</string>
+    <string name="which_show">Показать список</string>
+    <string name="which_hide">Скрыть список</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic или LE</string>
+    <string name="link_usb">Кабель USB</string>
+    <string name="status_tested">Проверен</string>
+    <string name="status_expected">Должен работать</string>
+    <string name="status_clone">Копии различаются</string>
+    <string name="status_unsupported">Только с приложением производителя</string>
+    <string name="choose">Выберите OBD-адаптер</string>
+    <string name="ble_note">Не выполняйте сопряжение в настройках Android: выберите свой адаптер здесь.</string>
+    <plurals name="others">
+        <item quantity="one">%d другое устройство</item>
+        <item quantity="few">%d других устройства</item>
+        <item quantity="many">%d других устройств</item>
+        <item quantity="other">%d других устройств</item>
+    </plurals>
+    <string name="software">ПО и калибровка</string>
+    <string name="not_read">не считано</string>
+    <string name="radar_unread">Коды не считаны</string>
+    <string name="radar_unread_note">Радар ответил, но не передал список кодов. Считайте снова.</string>
+    <string name="mode_direct_warning">Это не стандартная процедура производителя.</string>
+    <string name="live">Что видит радар</string>
+    <string name="live_note">Передвигайте отражатель, только если ваши замеры были неверны: решает продольная ось автомобиля, а не точка.</string>
+    <string name="guide_source">Для Mazda с передним радаром первого поколения. Если в вашем руководстве по ремонту указана другая высота, используйте её.</string>
+    <string name="trouble_shared">Этот адаптер использует другое приложение, и ответы перемешиваются. Принудительно остановите другие OBD-приложения (и OBDrift тоже), отключите адаптер на 5 секунд, затем подключитесь снова.</string>
+    <string name="see_guide">Как установить отражатель</string>
+    <string name="obdrift_pitch">Узнаёт, что нормально для вашего автомобиля, и сообщает об отклонениях.</string>
+    <string name="guide_place">Выберите место</string>
+    <string name="guide_ground">Проверьте пол</string>
+    <string name="guide_car">Подготовьте автомобиль</string>
+    <string name="guide_marks">Отметьте точки A и B</string>
+    <string name="guide_line">Проведите линию, отметьте точку C</string>
+    <string name="guide_stand">Установите отражатель над точкой C</string>
+    <string name="guide_last">Перед началом калибровки</string>
+    <string name="picture_place">Вид сверху: свободная зона начинается от эмблемы и расширяется до {4m} в ширину на расстоянии {5m}, вплоть до {8m} вперёд. Вид сбоку: на расстоянии {8m} её высота достигает {1.2m}.</string>
+    <string name="ground_level">Один уровень</string>
+    <string name="ground_step">Ступенька</string>
+    <string name="ground_slope">Уклон</string>
+    <string name="picture_marks">Автомобиль сбоку: отвес опущен от передней эмблемы к точке A на полу, другой — от задней эмблемы к точке B.</string>
+    <string name="guide_picture">Вид сверху: линия идёт от точки B позади автомобиля через точку A под передней эмблемой к точке C, в {5m} впереди.</string>
+    <string name="picture_stand">Отражатель на выровненном штативе, в {710mm} над полом, открытой стороной к автомобилю, отвес опущен к точке C.</string>
+    <string name="to_the_car">авто</string>
+    <string name="see_all_steps">Вся процедура</string>
+    <string name="codes_title">Если калибровка не проходит</string>
+    <string name="codes_note">Радар выдаёт код. Что говорит руководство по ремонту о каждом:</string>
+    <string name="code_row">Код %1$d: %2$s</string>
+    <string name="causes">Возможные причины</string>
+    <string name="checks">Что проверить</string>
+    <string name="code_again">Если код возвращается, хотя всё в порядке, неисправны могут быть радар, его кронштейн или блок управления автомобиля: считайте их коды неисправностей.</string>
+    <string name="code_1">отражатель в неверном положении</string>
+    <string name="code_2">отражатель под неверным углом</string>
+    <string name="code_3">несколько целей</string>
+    <string name="code_4">цель сместилась</string>
+    <string name="code_5">нет цели</string>
+    <string name="code_7">автомобиль не был готов</string>
+    <string name="code_8">результат не сохранён</string>
+    <string name="failed_note">Этого кода нет в таблице руководства по ремонту. Проверьте положение отражателя, уберите другие металлические предметы и не позволяйте никому касаться автомобиля.</string>
+    <string-array name="guide_place_steps">
+        <item>Оставьте {8m} свободного пространства перед автомобилем при ширине {4m}.</item>
+        <item>Ничего в закрашенной зоне, ни металла, ни пластика: на расстоянии {8m} свободно до высоты {1.2m}.</item>
+        <item>Работайте при температуре от {-30} до {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Автомобиль и отражатель стоят на одном и том же ровном полу.</item>
+        <item>Уклон не более 1°, как спереди назад, так и из стороны в сторону.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Освободите салон и багажник.</item>
+        <item>Доведите давление в шинах до предписанного.</item>
+        <item>Очистите переднюю эмблему и лицевую поверхность радара. На них ничего не должно быть наклеено, особенно металлического.</item>
+        <item>Питание радара от 9,5 до 15,5 В: если аккумулятор слабый, подключите зарядное устройство.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Спереди: подвесьте отвес по центру эмблемы и отметьте на полу точку A.</item>
+        <item>Сзади: так же по центру эмблемы отметьте точку B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Закрепите шнур в точке B, туго натяните его вперёд и перемещайте свободный конец, пока шнур не пройдёт точно над A. Лазерный построитель линий даёт то же самое.</item>
+        <item>По этой линии отмерьте {5m} вперёд от A и отметьте точку C.</item>
+        <item>Всегда B, C, затем A: шнур, удерживаемый в A, может уйти в сторону.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Закрепите отражатель на штативе в {710mm} над полом.</item>
+        <item>Выровняйте его по пузырьковому уровню штатива.</item>
+        <item>Подвесьте отвес под отражателем и совместите его с точкой C.</item>
+        <item>Проверьте: отражающая сторона обращена к автомобилю.</item>
+        <item>Ещё раз проверьте высоту и уровень.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Зажигание включено, двигатель заглушен: его вибрации искажают измерение.</item>
+        <item>Коробка передач в P, на механике — нейтраль.</item>
+        <item>До окончания никто не садится в автомобиль, не открывает двери и не касается его.</item>
+        <item>Не выключайте зажигание во время калибровки.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Отражатель установлен неправильно.</item>
+        <item>Точки A, B или C отмечены неправильно.</item>
+        <item>Радар установлен неправильно.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Отражатель: на высоте {710mm}, по уровню, обращён к автомобилю.</item>
+        <item>Метки и шнур: B, C, A на одной линии, {5m} от A до C.</item>
+        <item>Радар и его кронштейн: затянуты, стоят ровно, не погнуты.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Что-то ещё рядом с отражателем отражает волны.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Уберите все отражающие предметы вокруг отражателя: инструменты, канистры, металлические двери, припаркованные машины.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Отражатель перед радаром сместился во время измерения.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Штатив стоит устойчиво: нет ветра, отвес не болтается, рядом никого.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Напряжение питания радара вне диапазона от 9,5 до 15,5 В.</item>
+        <item>Слишком холодно или слишком жарко.</item>
+        <item>Радар, эмблема или отражатель загрязнены.</item>
+        <item>Отражатель погнут.</item>
+        <item>В поле зрения радара нет отражателя.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Напряжение: подключите зарядное устройство к аккумулятору.</item>
+        <item>Температура: от {-30} до {60C}.</item>
+        <item>Очистите радар, эмблему и отражатель.</item>
+        <item>Замените погнутый отражатель.</item>
+        <item>Положение, высоту и направление отражателя.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Автомобиль сдвинулся: дверь, кто-то садится, поворачивается колесо.</item>
+        <item>Замечено на проверенном автомобиле: перед радаром нет цели.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Автомат: селектор в P. Механика: рычаг в нейтрали.</item>
+        <item>Стояночный тормоз включён, двери закрыты, в автомобиле никого.</item>
+        <item>Отражатель на месте.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Радар и блок управления автомобиля неправильно обмениваются данными.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Считайте радар снова перед новой попыткой.</item>
+        <item>Считайте коды неисправностей других блоков полноценным диагностическим прибором.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Уголковый отражатель для радара: без него калибровка невозможна.</item>
+        <item>OBD-адаптер подключён, зажигание включено, двигатель заглушен.</item>
+        <item>Другие OBD-приложения закрыты.</item>
+    </string-array>
+    <string name="unit_metres">Метры</string>
+    <string name="unit_feet">Футы и дюймы</string>
+    <string name="code_stored">%1$s (в памяти)</string>
+    <string name="trouble_no_cable">Кабель не отвечает. Принудительно остановите другие OBD-приложения (и OBDrift тоже), отключите кабель от автомобиля и от телефона на 5 секунд, затем подключите снова: сначала к автомобилю.</string>
+    <string name="start_usb">Начать с кабелем USB</string>
+    <string name="other_adapter">Выбрать другой адаптер</string>
+    <string name="privacy">Политика конфиденциальности</string>
+</resources>

@@ -27,7 +27,7 @@ A full calibration has passed on one car so far: a 2014 Mazda 6 2.2D, radar GHP9
 This radar also serves the emergency braking: badly aligned, it may brake late or for nothing. Use at your own risk.
 
 PRIVATE
-No account, no ads, no Internet permission. The logs stay on your phone unless you share them.
+No account, no tracking, no Internet permission. The logs stay on your phone unless you share them.
 
 Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
 

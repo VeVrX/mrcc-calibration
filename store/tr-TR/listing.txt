@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+C1A67-78 kodunda takılan Mazda ön radarını hizalayın. Ücretsiz, açık kaynak.
+
+FULL DESCRIPTION
+Mazda’nızın hız sabitleyici radarı C1A67-78 veriyor ve hiçbir cihaz kalibrasyonu başlatmıyor mu?
+
+Kod silindikten hemen sonra geri gelir ve başlatmayı engeller. 15 saniye bekleyen cihazlar geç kalır. MRCC Calibration radarın kodlarını siler ve radarın kendi kalibrasyonunu hemen başlatır.
+
+NE YAPAR
+• Radarın parça numaralarını ve arıza kodlarını okur
+• Radarın ilklendirmesini ve kalibrasyonunu (hedefleme) başlatır
+• C1A67-78 kodunda takılan radar için doğrudan mod, diğerleri için standart mod
+• Reflektörün nasıl yerleştirileceğini adım adım, metre veya fit olarak gösterir
+• Hata kodlarını ve nelerin kontrol edileceğini açıklar
+• Araçsız demo
+
+NE GEREKİR
+• Birinci nesil ön radarlı bir Mazda
+• OBD adaptörü: araçta OBDLink MX, CX ve EX (USB kablo) ile denendi
+• Servis el kitabınızın belirttiği şekilde yerleştirilmiş bir radar reflektörü. O olmadan kalibrasyon olmaz.
+
+DENEYSEL
+Şimdiye kadar tam kalibrasyon yalnızca bir araçta başarılı oldu: 2014 model Mazda 6 2.2D, radar GHP9-67Y1X. Diğer radarlar farklı yanıt verebilir.
+Bu radar acil frenlemeye de hizmet eder: yanlış hizalanırsa geç veya boş yere fren yapabilir. Kullanım riski size aittir.
+
+GİZLİLİK
+Hesap yok, İnternet izni yok. Kayıtlar, siz paylaşmadıkça telefonunuzda kalır.
+
+Açık kaynak (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Bağımsız bir araçtır; Mazda ile bağlantısı yoktur ve Mazda tarafından onaylanmamıştır. Mazda, sahibinin ticari markasıdır. OBDrift geliştiricilerinden.

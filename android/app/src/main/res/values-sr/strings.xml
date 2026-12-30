@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Дневник апликације MRCC Calibration</string>
+    <string name="intro">Поново поравнава предњи радар Mazda заглављен на коду C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Покреће OBDrift</string>
+    <string name="demo_banner">ДЕМО: ниједан ауто није повезан</string>
+    <string name="demo_name">Демо ауто</string>
+    <string name="demo">Разгледајте без аута</string>
+    <string name="connecting">Повезивање са аутом…</string>
+    <string name="searching">Претраживање…</string>
+    <string name="share_log">Подели последњи дневник</string>
+    <string name="safety">Пре него што почнете</string>
+    <string name="safety_note">Експериментални алат. Овај радар и кочи у нужди: лоше поравнат, може да закочи прекасно или без разлога.</string>
+    <string name="not_mazda">Независан алат, није повезан са фирмом Mazda. Без гаранције: користите на сопствену одговорност. Не одговарамо ни за какву штету.</string>
+    <string name="trouble_no_link">Адаптер није одговорио. Проверите да ли је прикључен и да га не користи друга апликација.</string>
+    <string name="trouble_lost">Веза са адаптером је прекинута. Повежите се поново.</string>
+    <string name="trouble_unfit">Овај адаптер одбија команду која је потребна радару. Јефтине копије ELM327 то често раде: пробајте други адаптер.</string>
+    <string name="trouble_no_radar">Ауто одговара, али ниједан радар не. Проверите да ли је контакт укључен. Овај ауто можда нема предњи радар или има радар друге генерације.</string>
+    <string name="radar">Радар</string>
+    <string name="radar_fault">Оса радара је одступила</string>
+    <string name="radar_fault_note">Радар тражи поновно усмеравање.</string>
+    <string name="radar_ok">Нема грешке осе</string>
+    <string name="radar_ok_note">Радар не тражи калибрацију. Урадите је само ако је био скинут, замењен или ударен.</string>
+    <string name="radar_other">Радар који апликација не познаје</string>
+    <string name="radar_other_note">Његов број дела није број радара Mazda, па му се ништа неће слати.</string>
+    <string name="part">Број дела</string>
+    <string name="part_proven">Калибрисан методом ове апликације</string>
+    <string name="part_unproven">Ова метода на њему још није испробана</string>
+    <string name="codes">Кодови грешака</string>
+    <string name="none">нема</string>
+    <string name="car">Ауто</string>
+    <string name="engine">Број обртаја мотора</string>
+    <string name="engine_note">о/мин, мора бити 0</string>
+    <string name="speed">Брзина</string>
+    <string name="battery">Напајање радара</string>
+    <string name="battery_weak">ниско: прикључите пуњач</string>
+    <string name="block_moving">Ауто се креће.</string>
+    <string name="block_engine">Угасите мотор и поново укључите контакт.</string>
+    <string name="block_unknown">Ауто није јавио број обртаја, брзину или напон. Без њих се ништа не покреће.</string>
+    <string name="block_battery">Акумулатор је преслаб. Прикључите пуњач.</string>
+    <string name="mode">Начин покретања</string>
+    <string name="mode_standard">Стандардни режим</string>
+    <string name="mode_standard_note">Чека 15 секунди, затим покреће, као алат произвођача. Ништа не брише.</string>
+    <string name="mode_direct">Директни режим</string>
+    <string name="mode_direct_note">Брише кодове радара и покреће одмах. За радар чија калибрација не успева уз поруку „услови нису испуњени“ јер се C1A67-78 стално враћа.</string>
+    <string name="what">Шта урадити</string>
+    <string name="aim">Калибриши радар (усмеравање)</string>
+    <string name="aim_note">Мери рефлектор испред аута и чува нову осу.</string>
+    <string name="init">Иницијализуј радар</string>
+    <string name="init_note">Поступак радара „System Initialize“, као у алату произвођача. Не замењује калибрацију.</string>
+    <string name="recheck">Очитај поново</string>
+    <string name="reading">Очитавање…</string>
+    <string name="prepare_aim">Поставите рефлектор</string>
+    <string name="prepare_init">Иницијализација радара</string>
+    <string name="prepare_aim_note">Не журите: радар памти правац у којем види рефлектор.</string>
+    <string name="metres">м</string>
+    <string name="target_seen">Мета виђена на</string>
+    <string name="target_none">Нема мете</string>
+    <string name="target_angle">угао %1$s°</string>
+    <string name="target_none_note">Радар испред себе не види ништа. Без мете калибрација не успева (код 7 на ауту на којем је испробано).</string>
+    <string name="checklist">Сами проверите</string>
+    <string name="check_engine">Контакт укључен, мотор угашен</string>
+    <string name="check_brake">Мењач у P или у неутралу, паркирна кочница повучена</string>
+    <string name="check_doors">Врата и хауба затворени, нико у ауту и нико га не дира</string>
+    <string name="check_target">Рефлектор је на месту, измерен и нивелисан</string>
+    <string name="check_clear">У слободном простору ништа друго, нарочито не метал</string>
+    <string name="check_erase">Пристајем на брисање кодова грешака радара</string>
+    <string name="check_unproven">Знам да ова метода није испробана на мом радару</string>
+    <string name="start_aim">Покрени калибрацију</string>
+    <string name="start_init">Покрени иницијализацију</string>
+    <string name="back">Назад</string>
+    <string name="resting">Чекање %1$d с</string>
+    <string name="starting">Покретање…</string>
+    <string name="running_aim">Радар мери…</string>
+    <string name="running_init">Радар се иницијализује…</string>
+    <string name="running_note">Не дирајте ауто, мету ни контакт. То може потрајати минут.</string>
+    <string name="passed_aim">Калибрација је успела</string>
+    <string name="passed_aim_note">Радар је прихватио нову осу.</string>
+    <string name="passed_init">Иницијализација је успела</string>
+    <string name="passed_init_note">Радару је можда и даље потребна калибрација: очитајте га поново.</string>
+    <string name="next">Проверите да ли држи</string>
+    <string name="next_steps">1. Искључите контакт на најмање 15 секунди.\n2. Поново га укључите, са угашеним мотором.\n3. Поново се повежите: C1A67-78 мора да нестане.</string>
+    <string name="drive_carefully">На првој вожњи држите растојање и будите спремни да сами кочите.</string>
+    <string name="failed">Није урађено: код радара %1$d</string>
+    <string name="failed_init_note">Радар је покренуо иницијализацију, али је није довршио. Пре новог покушаја поново га очитајте.</string>
+    <string name="refused">Радар је одбио покретање</string>
+    <string name="refused_standard_note">Одговор %1$s. То се дешава када се C1A67-78 стално враћа. Пробајте директни режим.</string>
+    <string name="refused_direct_note">Одговор %1$s. Проверите контакт, мењач и акумулатор, затим покушајте поново.</string>
+    <string name="try_direct">Пробај директни режим</string>
+    <string name="blocked">Није покренуто</string>
+    <string name="no_result">Резултат није познат</string>
+    <string name="no_result_note">Радар се покренуо, али резултат није стигао. Искључите и укључите контакт, поново се повежите и очитајте његове кодове. Дотад не рачунајте на кочење у нужди.</string>
+    <string name="no_answer">Радар је престао да одговара</string>
+    <string name="no_answer_note">Поступак није покренут. Проверите контакт и адаптер, затим покушајте поново.</string>
+    <string name="again">Покушај поново</string>
+    <string name="back_to_radar">Назад на радар</string>
+    <string name="get_obdrift">Погледај апликацију</string>
+    <string name="usb">USB кабл</string>
+    <string name="usb_none">Ниједан кабл није прикључен. OBDLink EX, ELS27 и други ELM327 каблови повезују се на USB прикључак телефона, по потреби преко OTG адаптера.</string>
+    <string name="paired">Упарени адаптери (Bluetooth Classic)</string>
+    <string name="paired_none">Још ништа није упарено. Прво упарите адаптер у Bluetooth подешавањима (OBDLink MX: притисните његово дугме).</string>
+    <string name="pair_new">Упари нови адаптер у Bluetooth подешавањима</string>
+    <string name="ble">Bluetooth LE адаптери (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Тражи поново</string>
+    <string name="bluetooth_why">За комуникацију са Bluetooth адаптером апликацији треба дозвола Уређаји у близини. Повезује се само са оним који изаберете.</string>
+    <string name="bluetooth_allow">Дозволи Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth је искључен.</string>
+    <string name="bluetooth_settings">Отвори Bluetooth подешавања</string>
+    <string name="which">Који адаптери раде?</string>
+    <string name="which_show">Прикажи списак</string>
+    <string name="which_hide">Сакриј списак</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic или LE</string>
+    <string name="link_usb">USB кабл</string>
+    <string name="status_tested">Испробано</string>
+    <string name="status_expected">Требало би да ради</string>
+    <string name="status_clone">Копије се разликују</string>
+    <string name="status_unsupported">Ради само са апликацијом произвођача</string>
+    <string name="choose">Изаберите свој OBD адаптер</string>
+    <string name="ble_note">Немојте их упаривати у Android подешавањима: свој изаберите овде.</string>
+    <plurals name="others">
+        <item quantity="one">%d други уређај</item>
+        <item quantity="few">%d друга уређаја</item>
+        <item quantity="other">%d других уређаја</item>
+    </plurals>
+    <string name="software">Софтвер и калибрација</string>
+    <string name="not_read">није очитано</string>
+    <string name="radar_unread">Кодови грешака нису очитани</string>
+    <string name="radar_unread_note">Радар је одговорио, али није навео кодове. Очитајте поново.</string>
+    <string name="mode_direct_warning">Ово није стандардни поступак произвођача.</string>
+    <string name="live">Шта радар види</string>
+    <string name="live_note">Померите рефлектор само ако су ваше мере биле погрешне: одлучује уздужна оса аута, а не тачка.</string>
+    <string name="guide_source">За возила Mazda са предњим радаром прве генерације. Ако ваш сервисни приручник наводи другу висину, користите њу.</string>
+    <string name="trouble_shared">Овај адаптер користи друга апликација и одговори се мешају. Принудно зауставите остале OBD апликације (и OBDrift), искључите адаптер на 5 секунди, затим се поново повежите.</string>
+    <string name="see_guide">Како поставити рефлектор</string>
+    <string name="obdrift_pitch">Учи шта је нормално за ваш ауто и јавља кад почне да одступа.</string>
+    <string name="guide_place">Изаберите место</string>
+    <string name="guide_ground">Проверите подлогу</string>
+    <string name="guide_car">Припремите ауто</string>
+    <string name="guide_marks">Означите тачке A и B</string>
+    <string name="guide_line">Повуците линију, означите тачку C</string>
+    <string name="guide_stand">Поставите рефлектор изнад тачке C</string>
+    <string name="guide_last">Пре покретања калибрације</string>
+    <string name="picture_place">Поглед одозго: слободан простор почиње код амблема и шири се на {4m} на удаљености {5m}, све до {8m} испред аута. Поглед са стране: досеже висину {1.2m} на удаљености {8m}.</string>
+    <string name="ground_level">Исти ниво</string>
+    <string name="ground_step">Степеник</string>
+    <string name="ground_slope">Нагиб</string>
+    <string name="picture_marks">Ауто са стране: висак виси са предњег амблема до тачке A на поду, други са задњег амблема до тачке B.</string>
+    <string name="guide_picture">Поглед одозго: линија иде од тачке B иза аута кроз тачку A испод предњег амблема до тачке C, {5m} испред.</string>
+    <string name="picture_stand">Рефлектор на нивелисаном стативу, {710mm} изнад пода, отвореном страном према ауту, са виском спуштеним на тачку C.</string>
+    <string name="to_the_car">ауто</string>
+    <string name="see_all_steps">Погледај цео поступак</string>
+    <string name="codes_title">Ако калибрација не успе</string>
+    <string name="codes_note">Радар јавља код. Шта сервисни приручник каже за сваки:</string>
+    <string name="code_row">Код %1$d: %2$s</string>
+    <string name="causes">Могући узроци</string>
+    <string name="checks">Шта проверити</string>
+    <string name="code_again">Ако се код враћа, а све је у реду, узрок могу бити радар, његов носач или управљачки модул возила: очитајте њихове кодове грешака.</string>
+    <string name="code_1">рефлектор на погрешном месту</string>
+    <string name="code_2">рефлектор под погрешним углом</string>
+    <string name="code_3">више мета</string>
+    <string name="code_4">мета се померила</string>
+    <string name="code_5">нема мете</string>
+    <string name="code_7">ауто није био спреман</string>
+    <string name="code_8">резултат није сачуван</string>
+    <string name="failed_note">Овог кода нема у табели сервисног приручника. Проверите положај рефлектора, уклоните друге металне предмете и никоме не дајте да дира ауто.</string>
+    <string-array name="guide_place_steps">
+        <item>Испред аута оставите слободних {8m} у дужину и {4m} у ширину.</item>
+        <item>У обојеном простору не сме бити ничега, ни металног ни пластичног: на удаљености {8m} слободно до висине {1.2m}.</item>
+        <item>Радите на температури од {-30} до {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Ауто и рефлектор стоје на истом равном поду.</item>
+        <item>Нагиб највише 1°, уздужно и попречно.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Испразните кабину и гепек.</item>
+        <item>Напумпајте гуме на прописани притисак.</item>
+        <item>Очистите предњи амблем и чело радара. На њима не сме бити ништа залепљено, нарочито не метал.</item>
+        <item>Напајање радара од 9,5 до 15,5 В: на слаб акумулатор прикључите пуњач.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Напред: окачите висак на средину амблема и на поду означите тачку A.</item>
+        <item>Позади: урадите исто на средини амблема и означите тачку B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Учврстите канап у тачки B, затегните га ка напред и померајте слободни крај док не пређе тачно преко A. Исто ради линијски ласер.</item>
+        <item>На тој линији измерите {5m} испред A и означите тачку C.</item>
+        <item>Увек B, C, па тек A: канап држан у A може да побегне у страну.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Учврстите рефлектор на статив, {710mm} изнад пода.</item>
+        <item>Нивелишите га помоћу либеле статива.</item>
+        <item>Окачите висак испод рефлектора и доведите га изнад тачке C.</item>
+        <item>Проверите: рефлектујућа страна окренута је према ауту.</item>
+        <item>Поново проверите висину и нивелисаност.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Контакт укључен, мотор угашен: његове вибрације кваре мерење.</item>
+        <item>Мењач у P, а код ручног у неутралу.</item>
+        <item>До краја нико не улази, не отвара врата и не дира ауто.</item>
+        <item>Не искључујте контакт током калибрације.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Рефлектор је лоше постављен.</item>
+        <item>Тачке A, B или C су лоше означене.</item>
+        <item>Радар је лоше монтиран.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Рефлектор: на висини {710mm}, нивелисан, окренут према ауту.</item>
+        <item>Ознаке и канап: B, C, A на једној линији, {5m} од A до C.</item>
+        <item>Радар и његов носач: притегнути, равно, нису савијени.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Нешто друго близу рефлектора одбија таласе назад.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Уклоните све рефлектујуће предмете око рефлектора: алат, лименке, метална врата, паркиране аутомобиле.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Рефлектор се померио испред радара током мерења.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Статив стоји чврсто: без ветра, без лабавог виска, никога у близини.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Напајање радара је ван опсега од 9,5 до 15,5 В.</item>
+        <item>Превише је хладно или превише вруће.</item>
+        <item>Радар, амблем или рефлектор је прљав.</item>
+        <item>Рефлектор је савијен.</item>
+        <item>У видном пољу радара нема рефлектора.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Напон: прикључите пуњач на акумулатор.</item>
+        <item>Температура: од {-30} до {60C}.</item>
+        <item>Очистите радар, амблем и рефлектор.</item>
+        <item>Замените савијени рефлектор.</item>
+        <item>Место, висина и правац рефлектора.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Ауто се померио: врата, неко је улазио, точак се окренуо.</item>
+        <item>Примећено на ауту на којем је испробано: нема мете испред радара.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Аутоматик: ручица у P. Ручни: ручица у неутралу.</item>
+        <item>Паркирна кочница повучена, врата затворена, нико у ауту.</item>
+        <item>Рефлектор је на месту.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Радар и управљачки модул возила не комуницирају исправно.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Пре новог покушаја поново очитајте радар.</item>
+        <item>Комплетним дијагностичким уређајем очитајте кодове грешака осталих модула.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Радарски рефлектор: без њега нема калибрације.</item>
+        <item>OBD адаптер прикључен, контакт укључен, мотор угашен.</item>
+        <item>Остале OBD апликације затворене.</item>
+    </string-array>
+    <string name="unit_metres">Метри</string>
+    <string name="unit_feet">Стопе и инчи</string>
+    <string name="code_stored">%1$s (сачуван)</string>
+    <string name="trouble_no_cable">Кабл не одговара. Принудно зауставите остале OBD апликације (и OBDrift), искључите кабл из аута и из телефона на 5 секунди, затим га поново прикључите: прво у ауто.</string>
+    <string name="start_usb">Почни са USB каблом</string>
+    <string name="other_adapter">Користи други адаптер</string>
+    <string name="privacy">Политика приватности</string>
+</resources>

@@ -2,8 +2,8 @@
 
 Last updated: 30 December 2026. App: `org.obdrift.garage.radar`, by HDT Software Ltd.
 
-**The app collects nothing and sends nothing.** It has no Internet permission, no account, no ads and no
-analytics.
+**The app collects nothing and sends nothing.** It has no Internet permission, no account and no
+analytics. The only promotion is a card for OBDrift, our other app: it is part of the app and follows nobody.
 
 - **Bluetooth and USB** are used only to talk to the OBD adapter you choose.
 - **Location** is asked on Android 11 and older only, because Android requires it there to search for

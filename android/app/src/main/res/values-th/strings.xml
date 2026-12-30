@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">บันทึกของ MRCC Calibration</string>
+    <string name="intro">ปรับแนวเรดาร์หน้าของ Mazda ที่ค้างรหัส C1A67-78 ใหม่</string>
+    <string name="powered_by">OBDrift Garage · ขับเคลื่อนโดย OBDrift</string>
+    <string name="demo_banner">สาธิต: ไม่ได้เชื่อมต่อกับรถ</string>
+    <string name="demo_name">รถสาธิต</string>
+    <string name="demo">ลองดูโดยไม่ต้องมีรถ</string>
+    <string name="connecting">กำลังเชื่อมต่อกับรถ…</string>
+    <string name="searching">กำลังค้นหา…</string>
+    <string name="share_log">แชร์บันทึกล่าสุด</string>
+    <string name="safety">ก่อนเริ่มต้น</string>
+    <string name="safety_note">เครื่องมือทดลอง เรดาร์นี้ยังใช้เบรกฉุกเฉินด้วย: หากปรับแนวไม่ดี อาจเบรกช้าหรือเบรกโดยไม่มีสาเหตุ</string>
+    <string name="not_mazda">เครื่องมืออิสระ ไม่เกี่ยวข้องกับ Mazda ไม่มีการรับประกัน: ใช้งานโดยยอมรับความเสี่ยงเอง เราไม่รับผิดชอบต่อความเสียหายใด ๆ</string>
+    <string name="trouble_no_link">อะแดปเตอร์ไม่ตอบสนอง ตรวจสอบว่าเสียบอยู่และไม่มีแอปอื่นใช้งานอยู่</string>
+    <string name="trouble_lost">การเชื่อมต่อกับอะแดปเตอร์ขาดหาย โปรดเชื่อมต่อใหม่</string>
+    <string name="trouble_unfit">อะแดปเตอร์นี้ปฏิเสธคำสั่งที่เรดาร์ต้องใช้ ELM327 เลียนแบบราคาถูกมักเป็นเช่นนี้: โปรดลองอะแดปเตอร์ตัวอื่น</string>
+    <string name="trouble_no_radar">รถตอบสนอง แต่ไม่มีเรดาร์ตอบสนอง ตรวจสอบว่าเปิดสวิตช์กุญแจแล้ว รถคันนี้อาจไม่มีเรดาร์หน้า หรือมีเรดาร์รุ่นอื่น</string>
+    <string name="radar">เรดาร์</string>
+    <string name="radar_fault">แกนเรดาร์คลาดเคลื่อน</string>
+    <string name="radar_fault_note">เรดาร์ขอให้ปรับเล็งใหม่</string>
+    <string name="radar_ok">ไม่มีข้อขัดข้องเรื่องแกน</string>
+    <string name="radar_ok_note">เรดาร์ไม่ได้ขอให้ปรับเทียบ ให้ทำเฉพาะเมื่อมีการถอด เปลี่ยน หรือถูกกระแทก</string>
+    <string name="radar_other">เรดาร์ที่แอปนี้ไม่รู้จัก</string>
+    <string name="radar_other_note">หมายเลขอะไหล่ไม่ใช่ของเรดาร์ Mazda จึงจะไม่ส่งสิ่งใดไปยังเรดาร์นี้</string>
+    <string name="part">หมายเลขอะไหล่</string>
+    <string name="part_proven">เคยปรับเทียบด้วยวิธีของแอปนี้แล้ว</string>
+    <string name="part_unproven">ยังไม่เคยลองด้วยวิธีนี้</string>
+    <string name="codes">รหัสข้อขัดข้อง</string>
+    <string name="none">ไม่มี</string>
+    <string name="car">รถ</string>
+    <string name="engine">รอบเครื่องยนต์</string>
+    <string name="engine_note">rpm ต้องเป็น 0</string>
+    <string name="speed">ความเร็ว</string>
+    <string name="battery">แรงดันไฟเลี้ยงเรดาร์</string>
+    <string name="battery_weak">ต่ำ: โปรดต่อเครื่องชาร์จ</string>
+    <string name="block_moving">รถกำลังเคลื่อนที่</string>
+    <string name="block_engine">ดับเครื่องยนต์ แล้วเปิดสวิตช์กุญแจอีกครั้ง</string>
+    <string name="block_unknown">รถไม่ได้ส่งค่ารอบเครื่องยนต์ ความเร็ว หรือแรงดันไฟ หากไม่มีค่าเหล่านี้จะไม่เริ่มการทำงานใด ๆ</string>
+    <string name="block_battery">แบตเตอรี่อ่อนเกินไป โปรดต่อเครื่องชาร์จ</string>
+    <string name="mode">วิธีเริ่มทำงาน</string>
+    <string name="mode_standard">โหมดมาตรฐาน</string>
+    <string name="mode_standard_note">รอ 15 วินาทีแล้วจึงเริ่ม เหมือนเครื่องมือของผู้ผลิต ไม่ลบข้อมูลใด</string>
+    <string name="mode_direct">โหมดตรง</string>
+    <string name="mode_direct_note">ลบรหัสของเรดาร์แล้วเริ่มทันที สำหรับเรดาร์ที่ปรับเทียบล้มเหลวด้วยข้อความ “เงื่อนไขไม่ครบ” เพราะ C1A67-78 กลับมาซ้ำ ๆ</string>
+    <string name="what">ต้องการทำอะไร</string>
+    <string name="aim">ปรับเทียบเรดาร์ (ปรับเล็ง)</string>
+    <string name="aim_note">วัดตำแหน่งตัวสะท้อนเรดาร์หน้ารถ แล้วบันทึกแกนใหม่</string>
+    <string name="init">เริ่มต้นระบบเรดาร์ใหม่</string>
+    <string name="init_note">ขั้นตอน “System Initialize” ของเรดาร์ เช่นเดียวกับในเครื่องมือของผู้ผลิต ไม่สามารถใช้แทนการปรับเทียบได้</string>
+    <string name="recheck">อ่านอีกครั้ง</string>
+    <string name="reading">กำลังอ่าน…</string>
+    <string name="prepare_aim">วางตัวสะท้อน</string>
+    <string name="prepare_init">เริ่มต้นระบบเรดาร์ใหม่</string>
+    <string name="prepare_aim_note">ค่อย ๆ ทำ: เรดาร์จะบันทึกทิศทางที่มองเห็นตัวสะท้อน</string>
+    <string name="metres">ม.</string>
+    <string name="target_seen">พบเป้าที่</string>
+    <string name="target_none">ไม่พบเป้า</string>
+    <string name="target_angle">มุม %1$s°</string>
+    <string name="target_none_note">เรดาร์ไม่เห็นสิ่งใดด้านหน้า หากไม่มีเป้า การปรับเทียบจะล้มเหลว (รหัส 7 ในรถที่ใช้ทดลอง)</string>
+    <string name="checklist">ตรวจสอบด้วยตัวคุณเอง</string>
+    <string name="check_engine">เปิดสวิตช์กุญแจ เครื่องยนต์ดับ</string>
+    <string name="check_brake">เกียร์อยู่ที่ P หรือเกียร์ว่าง ดึงเบรกจอดแล้ว</string>
+    <string name="check_doors">ปิดประตูและฝากระโปรงหน้า ไม่มีคนอยู่ในรถหรือสัมผัสรถ</string>
+    <string name="check_target">ตัวสะท้อนอยู่ในตำแหน่ง วัดแล้วและได้ระดับ</string>
+    <string name="check_clear">ไม่มีสิ่งอื่นในพื้นที่โล่ง โดยเฉพาะโลหะ</string>
+    <string name="check_erase">ฉันยินยอมให้ลบรหัสข้อขัดข้องของเรดาร์</string>
+    <string name="check_unproven">ฉันทราบว่าวิธีนี้ยังไม่เคยลองกับเรดาร์ของฉัน</string>
+    <string name="start_aim">เริ่มการปรับเทียบ</string>
+    <string name="start_init">เริ่มการเริ่มต้นระบบ</string>
+    <string name="back">กลับ</string>
+    <string name="resting">รอ %1$d วินาที</string>
+    <string name="starting">กำลังเริ่ม…</string>
+    <string name="running_aim">เรดาร์กำลังวัด…</string>
+    <string name="running_init">เรดาร์กำลังเริ่มต้นระบบ…</string>
+    <string name="running_note">ห้ามแตะรถ เป้า หรือสวิตช์กุญแจ อาจใช้เวลาประมาณหนึ่งนาที</string>
+    <string name="passed_aim">ปรับเทียบสำเร็จ</string>
+    <string name="passed_aim_note">เรดาร์ยอมรับแกนใหม่แล้ว</string>
+    <string name="passed_init">เริ่มต้นระบบสำเร็จ</string>
+    <string name="passed_init_note">เรดาร์อาจยังต้องปรับเทียบ: โปรดอ่านอีกครั้ง</string>
+    <string name="next">ตรวจว่าผลยังคงอยู่</string>
+    <string name="next_steps">1. ปิดสวิตช์กุญแจอย่างน้อย 15 วินาที\n2. เปิดอีกครั้ง โดยเครื่องยนต์ดับ\n3. เชื่อมต่อใหม่: C1A67-78 ต้องหายไปแล้ว</string>
+    <string name="drive_carefully">ในการขับครั้งแรก ให้รักษาระยะห่างและพร้อมเหยียบเบรกเอง</string>
+    <string name="failed">ไม่สำเร็จ: รหัสเรดาร์ %1$d</string>
+    <string name="failed_init_note">เรดาร์ทำการเริ่มต้นระบบแล้วแต่ไม่เสร็จสมบูรณ์ โปรดอ่านเรดาร์อีกครั้งก่อนลองใหม่</string>
+    <string name="refused">เรดาร์ปฏิเสธการเริ่มทำงาน</string>
+    <string name="refused_standard_note">คำตอบ %1$s เกิดขึ้นเมื่อ C1A67-78 กลับมาซ้ำ ๆ โปรดลองโหมดตรง</string>
+    <string name="refused_direct_note">คำตอบ %1$s ตรวจสอบสวิตช์กุญแจ เกียร์ และแบตเตอรี่ แล้วลองอีกครั้ง</string>
+    <string name="try_direct">ลองโหมดตรง</string>
+    <string name="blocked">ยังไม่เริ่ม</string>
+    <string name="no_result">ไม่ทราบผลลัพธ์</string>
+    <string name="no_result_note">เรดาร์เริ่มทำงานแล้วแต่ไม่ส่งผลกลับมา ปิดแล้วเปิดสวิตช์กุญแจ เชื่อมต่อใหม่และอ่านรหัส จนกว่าจะถึงตอนนั้น อย่าพึ่งพาเบรกฉุกเฉิน</string>
+    <string name="no_answer">เรดาร์หยุดตอบสนอง</string>
+    <string name="no_answer_note">ขั้นตอนยังไม่ได้เริ่ม ตรวจสอบสวิตช์กุญแจและอะแดปเตอร์ แล้วลองอีกครั้ง</string>
+    <string name="again">ลองอีกครั้ง</string>
+    <string name="back_to_radar">กลับไปที่เรดาร์</string>
+    <string name="get_obdrift">ดูแอป</string>
+    <string name="usb">สาย USB</string>
+    <string name="usb_none">ไม่ได้เสียบสาย สาย OBDLink EX, ELS27 และสาย ELM327 อื่น ๆ ต่อกับพอร์ต USB ของโทรศัพท์ โดยใช้อะแดปเตอร์ OTG หากจำเป็น</string>
+    <string name="paired">อะแดปเตอร์ที่จับคู่แล้ว (Bluetooth Classic)</string>
+    <string name="paired_none">ยังไม่มีการจับคู่ โปรดจับคู่อะแดปเตอร์ในการตั้งค่าบลูทูธก่อน (OBDLink MX: กดปุ่มบนตัวเครื่อง)</string>
+    <string name="pair_new">จับคู่อะแดปเตอร์ใหม่ในการตั้งค่าบลูทูธ</string>
+    <string name="ble">อะแดปเตอร์ Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">ค้นหาอีกครั้ง</string>
+    <string name="bluetooth_why">แอปต้องได้รับสิทธิ์อุปกรณ์ที่อยู่ใกล้เคียงเพื่อสื่อสารกับอะแดปเตอร์บลูทูธ โดยจะเชื่อมต่อเฉพาะตัวที่คุณเลือกเท่านั้น</string>
+    <string name="bluetooth_allow">อนุญาตบลูทูธ</string>
+    <string name="bluetooth_off">บลูทูธปิดอยู่</string>
+    <string name="bluetooth_settings">เปิดการตั้งค่าบลูทูธ</string>
+    <string name="which">อะแดปเตอร์ใดใช้ได้?</string>
+    <string name="which_show">แสดงรายการ</string>
+    <string name="which_hide">ซ่อนรายการ</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic หรือ LE</string>
+    <string name="link_usb">สาย USB</string>
+    <string name="status_tested">ทดสอบแล้ว</string>
+    <string name="status_expected">น่าจะใช้ได้</string>
+    <string name="status_clone">ของเลียนแบบให้ผลต่างกัน</string>
+    <string name="status_unsupported">ใช้ได้กับแอปของผู้ผลิตนั้นเท่านั้น</string>
+    <string name="choose">เลือกอะแดปเตอร์ OBD</string>
+    <string name="ble_note">อย่าจับคู่อุปกรณ์เหล่านี้ในการตั้งค่า Android: ให้เลือกที่นี่</string>
+    <plurals name="others">
+        <item quantity="other">อุปกรณ์อื่น %d เครื่อง</item>
+    </plurals>
+    <string name="software">ซอฟต์แวร์และค่าคาลิเบรชัน</string>
+    <string name="not_read">ยังไม่ได้อ่าน</string>
+    <string name="radar_unread">ยังไม่ได้อ่านรหัสข้อขัดข้อง</string>
+    <string name="radar_unread_note">เรดาร์ตอบกลับ แต่ไม่ได้แสดงรายการรหัส โปรดอ่านอีกครั้ง</string>
+    <string name="mode_direct_warning">นี่ไม่ใช่ขั้นตอนมาตรฐานของผู้ผลิต</string>
+    <string name="live">สิ่งที่เรดาร์มองเห็น</string>
+    <string name="live_note">ย้ายตัวสะท้อนเฉพาะเมื่อคุณวัดผิด: ให้ยึดเส้นกึ่งกลางรถ ไม่ใช่จุดบนหน้าจอ</string>
+    <string name="guide_source">สำหรับ Mazda ที่มีเรดาร์หน้ารุ่นแรก หากคู่มือซ่อมระบุความสูงอื่น ให้ใช้ค่าตามคู่มือ</string>
+    <string name="trouble_shared">มีแอปอื่นใช้อะแดปเตอร์นี้อยู่ คำตอบจึงปะปนกัน ให้บังคับหยุดแอป OBD อื่น (รวมถึง OBDrift) ถอดอะแดปเตอร์ 5 วินาที แล้วเชื่อมต่อใหม่</string>
+    <string name="see_guide">วิธีวางตัวสะท้อน</string>
+    <string name="obdrift_pitch">เรียนรู้ว่าอะไรคือสภาพปกติของรถคุณ และแจ้งเมื่อเริ่มผิดไปจากเดิม</string>
+    <string name="guide_place">เลือกสถานที่</string>
+    <string name="guide_ground">ตรวจสอบพื้น</string>
+    <string name="guide_car">เตรียมรถ</string>
+    <string name="guide_marks">ทำเครื่องหมายจุด A และ B</string>
+    <string name="guide_line">ขีดเส้นตรง แล้วทำเครื่องหมายจุด C</string>
+    <string name="guide_stand">ตั้งตัวสะท้อนเหนือจุด C</string>
+    <string name="guide_last">ก่อนเริ่มการปรับเทียบ</string>
+    <string name="picture_place">มองจากด้านบน พื้นที่ที่ต้องเคลียร์เริ่มจากตราสัญลักษณ์และกว้างออกเป็น {4m} ที่ระยะ {5m} ต่อไปจนถึง {8m} ด้านหน้า มองจากด้านข้าง สูงถึง {1.2m} ที่ระยะ {8m}</string>
+    <string name="ground_level">ระดับเดียวกัน</string>
+    <string name="ground_step">พื้นต่างระดับ</string>
+    <string name="ground_slope">ทางลาด</string>
+    <string name="picture_marks">รถมองจากด้านข้าง: ลูกดิ่งห้อยจากตราสัญลักษณ์หน้าลงสู่จุด A บนพื้น อีกเส้นห้อยจากตราสัญลักษณ์ท้ายลงสู่จุด B</string>
+    <string name="guide_picture">มองจากด้านบน: เส้นลากจากจุด B ท้ายรถ ผ่านจุด A ใต้ตราสัญลักษณ์หน้า ไปยังจุด C ห่างไปข้างหน้า {5m}</string>
+    <string name="picture_stand">ตัวสะท้อนบนขาตั้งสามขาที่ได้ระดับ สูงจากพื้น {710mm} ด้านเปิดหันเข้าหารถ ลูกดิ่งห้อยลงถึงจุด C</string>
+    <string name="to_the_car">รถ</string>
+    <string name="see_all_steps">ดูขั้นตอนทั้งหมด</string>
+    <string name="codes_title">หากการปรับเทียบล้มเหลว</string>
+    <string name="codes_note">เรดาร์จะแจ้งรหัส คู่มือซ่อมอธิบายแต่ละรหัสดังนี้:</string>
+    <string name="code_row">รหัส %1$d: %2$s</string>
+    <string name="causes">สาเหตุที่เป็นไปได้</string>
+    <string name="checks">สิ่งที่ต้องตรวจสอบ</string>
+    <string name="code_again">หากทุกอย่างเรียบร้อยแต่รหัสยังกลับมา เรดาร์ ขายึดเรดาร์ หรือกล่องควบคุมรถอาจบกพร่อง: โปรดอ่านรหัสข้อขัดข้องของอุปกรณ์เหล่านั้น</string>
+    <string name="code_1">ตัวสะท้อนอยู่ผิดตำแหน่ง</string>
+    <string name="code_2">ตัวสะท้อนอยู่ผิดมุม</string>
+    <string name="code_3">มีหลายเป้า</string>
+    <string name="code_4">เป้าเคลื่อนที่</string>
+    <string name="code_5">ไม่มีเป้า</string>
+    <string name="code_7">รถยังไม่พร้อม</string>
+    <string name="code_8">ผลไม่ถูกบันทึก</string>
+    <string name="failed_note">รหัสนี้ไม่อยู่ในตารางของคู่มือซ่อม ตรวจสอบตำแหน่งตัวสะท้อน นำวัตถุโลหะอื่นออก และอย่าให้ใครแตะรถ</string>
+    <string-array name="guide_place_steps">
+        <item>เว้นพื้นที่ว่างหน้ารถ {8m} กว้าง {4m}</item>
+        <item>ห้ามมีสิ่งใดในพื้นที่ระบายสี ไม่ว่าโลหะหรือพลาสติก: ที่ระยะ {8m} ต้องโล่งสูงถึง {1.2m}</item>
+        <item>ทำงานที่อุณหภูมิระหว่าง {-30} ถึง {60C}</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>รถและตัวสะท้อนตั้งอยู่บนพื้นเรียบระนาบเดียวกัน</item>
+        <item>ความลาดเอียงไม่เกิน 1° ทั้งหน้าหลังและซ้ายขวา</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>นำของออกจากห้องโดยสารและท้ายรถ</item>
+        <item>เติมลมยางตามค่าที่กำหนด</item>
+        <item>ทำความสะอาดตราสัญลักษณ์หน้าและหน้าเรดาร์ ห้ามมีสิ่งใดติดอยู่ โดยเฉพาะโลหะ</item>
+        <item>แรงดันไฟเลี้ยงเรดาร์ต้องอยู่ระหว่าง 9.5 ถึง 15.5 V: หากแบตเตอรี่อ่อนให้ต่อเครื่องชาร์จ</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>ด้านหน้า: ห้อยลูกดิ่งที่กึ่งกลางตราสัญลักษณ์ แล้วทำเครื่องหมายจุด A บนพื้น</item>
+        <item>ด้านหลัง: ทำแบบเดียวกันที่กึ่งกลางตราสัญลักษณ์ แล้วทำเครื่องหมายจุด B</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>ยึดเชือกที่จุด B ขึงให้ตึงไปด้านหน้า แล้วขยับปลายอิสระจนเชือกพาดผ่านเหนือจุด A พอดี ใช้เลเซอร์เส้นแทนได้</item>
+        <item>บนเส้นนั้น วัดจากจุด A ไปข้างหน้า {5m} แล้วทำเครื่องหมายจุด C</item>
+        <item>เรียงลำดับ B, C แล้วจึง A เสมอ: เชือกที่ยึดไว้ที่ A อาจเบี้ยวออกข้างได้</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>ยึดตัวสะท้อนบนขาตั้งสามขา สูงจากพื้น {710mm}</item>
+        <item>ปรับให้ได้ระดับด้วยลูกน้ำของขาตั้ง</item>
+        <item>ห้อยลูกดิ่งใต้ตัวสะท้อน แล้วเลื่อนให้ตรงจุด C</item>
+        <item>ตรวจดูว่าด้านสะท้อนหันเข้าหารถ</item>
+        <item>ตรวจความสูงและระดับอีกครั้ง</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>เปิดสวิตช์กุญแจ เครื่องยนต์ดับ: แรงสั่นของเครื่องยนต์ทำให้การวัดเพี้ยน</item>
+        <item>เกียร์อยู่ที่ P หรือเกียร์ว่างสำหรับเกียร์ธรรมดา</item>
+        <item>ห้ามผู้ใดขึ้นรถ เปิดประตู หรือแตะรถจนกว่าจะเสร็จ</item>
+        <item>ห้ามปิดสวิตช์กุญแจระหว่างการปรับเทียบ</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>ติดตั้งตัวสะท้อนไม่ถูกต้อง</item>
+        <item>ทำเครื่องหมายจุด A, B หรือ C ผิด</item>
+        <item>ติดตั้งเรดาร์ไม่ถูกต้อง</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>ตัวสะท้อน: สูง {710mm} ได้ระดับ หันเข้าหารถ</item>
+        <item>เครื่องหมายและเชือก: B, C, A อยู่ในแนวเส้นตรงเดียว ระยะจาก A ถึง C {5m}</item>
+        <item>เรดาร์และขายึด: แน่น ตรง ไม่งอ</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>มีวัตถุอื่นใกล้ตัวสะท้อนสะท้อนคลื่นกลับมา</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>นำวัตถุสะท้อนคลื่นรอบตัวสะท้อนออกให้หมด: เครื่องมือ กระป๋อง ประตูโลหะ รถที่จอดอยู่</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>ตัวสะท้อนเคลื่อนที่หน้าเรดาร์ระหว่างการวัด</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>ขาตั้งสามขาตั้งมั่นคง: ไม่มีลม ลูกดิ่งไม่แกว่ง ไม่มีคนอยู่ใกล้</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>แรงดันไฟเลี้ยงเรดาร์อยู่นอกช่วง 9.5 ถึง 15.5 V</item>
+        <item>อากาศเย็นหรือร้อนเกินไป</item>
+        <item>เรดาร์ ตราสัญลักษณ์ หรือตัวสะท้อนสกปรก</item>
+        <item>ตัวสะท้อนบิดงอ</item>
+        <item>ไม่มีตัวสะท้อนอยู่ในมุมมองของเรดาร์</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>แรงดันไฟ: ต่อเครื่องชาร์จกับแบตเตอรี่</item>
+        <item>อุณหภูมิ: ระหว่าง {-30} ถึง {60C}</item>
+        <item>ทำความสะอาดเรดาร์ ตราสัญลักษณ์ และตัวสะท้อน</item>
+        <item>เปลี่ยนตัวสะท้อนที่บิดงอ</item>
+        <item>ตำแหน่ง ความสูง และทิศทางของตัวสะท้อน</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>รถขยับ: เปิดปิดประตู มีคนขึ้นรถ ล้อหมุน</item>
+        <item>ที่พบในรถที่ใช้ทดลอง: ไม่มีเป้าหน้าเรดาร์</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>เกียร์อัตโนมัติ: คันเกียร์อยู่ที่ P เกียร์ธรรมดา: คันเกียร์อยู่ที่เกียร์ว่าง</item>
+        <item>ดึงเบรกจอด ปิดประตู ไม่มีคนในรถ</item>
+        <item>ตัวสะท้อนอยู่ในตำแหน่ง</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>เรดาร์กับกล่องควบคุมรถสื่อสารกันไม่ถูกต้อง</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>อ่านเรดาร์อีกครั้งก่อนลองใหม่</item>
+        <item>อ่านรหัสข้อขัดข้องของกล่องควบคุมอื่นด้วยเครื่องวิเคราะห์แบบครบระบบ</item>
+    </string-array>
+    <string-array name="before">
+        <item>ตัวสะท้อนเรดาร์: หากไม่มีจะปรับเทียบไม่ได้</item>
+        <item>เสียบอะแดปเตอร์ OBD เปิดสวิตช์กุญแจ เครื่องยนต์ดับ</item>
+        <item>ปิดแอป OBD อื่นแล้ว</item>
+    </string-array>
+    <string name="unit_metres">เมตร</string>
+    <string name="unit_feet">ฟุตและนิ้ว</string>
+    <string name="code_stored">%1$s (บันทึกไว้)</string>
+    <string name="trouble_no_cable">สายไม่ตอบสนอง ให้บังคับหยุดแอป OBD อื่น (รวมถึง OBDrift) ถอดสายจากรถและโทรศัพท์ 5 วินาที แล้วเสียบใหม่: ฝั่งรถก่อน</string>
+    <string name="start_usb">เริ่มด้วยสาย USB</string>
+    <string name="other_adapter">ใช้อะแดปเตอร์อื่น</string>
+    <string name="privacy">นโยบายความเป็นส่วนตัว</string>
+</resources>

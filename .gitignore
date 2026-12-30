@@ -11,3 +11,4 @@ build/
 *.apk
 *.idsig
 logs/
+android/app/src/main/play/

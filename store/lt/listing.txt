@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Nustato Mazda priekinį radarą su kodu C1A67-78. Nemokama, atvirojo kodo.
+
+FULL DESCRIPTION
+Jūsų Mazda pastoviojo greičio palaikymo radaras rodo C1A67-78, o visi įrankiai atsisako pradėti kalibravimą?
+
+Kodas sugrįžta iškart po ištrynimo ir neleidžia pradėti. Įrankiai, kurie laukia 15 sekundžių, pavėluoja. MRCC Calibration ištrina radaro kodus ir iš karto paleidžia paties radaro kalibravimą.
+
+KĄ DARO PROGRAMĖLĖ
+• Nuskaito radaro detalių numerius ir gedimų kodus
+• Paleidžia radaro inicijavimą ir kalibravimą (aiming)
+• Tiesioginis režimas radarui, užstrigusiam ties C1A67-78, standartinis režimas kitiems
+• Žingsnis po žingsnio parodo, kaip pastatyti reflektorių, metrais arba pėdomis
+• Paaiškina nesėkmės kodus ir ką patikrinti
+• Demonstracinis režimas be automobilio
+
+KO JUMS REIKIA
+• Mazda su pirmos kartos priekiniu radaru
+• OBD adapterio: automobilyje išbandyti OBDLink MX, CX ir EX (USB kabelis)
+• Kampinio radaro reflektoriaus, pastatyto taip, kaip nurodyta jūsų remonto vadove. Be jo kalibravimas neįmanomas.
+
+EKSPERIMENTINĖ
+Kol kas visas kalibravimas pavyko tik viename automobilyje: 2014 m. Mazda 6 2.2D, radaras GHP9-67Y1X. Kiti radarai gali atsakyti kitaip.
+Šis radaras taip pat atsakingas už avarinį stabdymą: blogai nukreiptas jis gali stabdyti per vėlai arba be reikalo. Naudojate savo rizika.
+
+PRIVATUMAS
+Jokios paskyros, jokio leidimo naudotis internetu. Žurnalai lieka jūsų telefone, nebent patys jais pasidalytumėte.
+
+Atvirasis kodas (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Nepriklausomas įrankis, nesusijęs su Mazda ir jos nepatvirtintas. Mazda yra jos savininko prekės ženklas. Sukurta OBDrift kūrėjų.

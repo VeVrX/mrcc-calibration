@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">MRCC Calibration-logboek</string>
+    <string name="intro">Lijnt een Mazda-frontradar opnieuw uit die vastzit op code C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Mogelijk gemaakt door OBDrift</string>
+    <string name="demo_banner">DEMO: geen auto verbonden</string>
+    <string name="demo_name">Demo-auto</string>
+    <string name="demo">Rondkijken zonder auto</string>
+    <string name="connecting">Verbinden met de auto…</string>
+    <string name="searching">Zoeken…</string>
+    <string name="share_log">Laatste logboek delen</string>
+    <string name="safety">Voordat je begint</string>
+    <string name="safety_note">Experimentele tool. Deze radar remt ook in noodgevallen: slecht uitgelijnd kan hij te laat of zonder reden remmen.</string>
+    <string name="not_mazda">Onafhankelijke tool, niet verbonden aan Mazda. Geen garantie: gebruik op eigen risico. Wij zijn niet aansprakelijk voor enige schade.</string>
+    <string name="trouble_no_link">De adapter antwoordt niet. Controleer of hij is aangesloten en geen andere app hem gebruikt.</string>
+    <string name="trouble_lost">De verbinding met de adapter is verbroken. Verbind opnieuw.</string>
+    <string name="trouble_unfit">Deze adapter weigert een opdracht die de radar nodig heeft. Goedkope ELM327-kopieën doen dat vaak: probeer een andere adapter.</string>
+    <string name="trouble_no_radar">De auto antwoordt, maar geen radar. Controleer of het contact aan staat. Mogelijk heeft deze auto geen frontradar, of een van een andere generatie.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Radaras afgeweken</string>
+    <string name="radar_fault_note">De radar vraagt om opnieuw uitgelijnd te worden.</string>
+    <string name="radar_ok">Geen asfout</string>
+    <string name="radar_ok_note">De radar vraagt niet om kalibratie. Doe het alleen als hij is gedemonteerd, vervangen of aangestoten.</string>
+    <string name="radar_other">Radar onbekend voor de app</string>
+    <string name="radar_other_note">Het onderdeelnummer is niet van een Mazda-radar, dus er wordt niets naartoe gestuurd.</string>
+    <string name="part">Onderdeelnummer</string>
+    <string name="part_proven">Gekalibreerd met deze methode</string>
+    <string name="part_unproven">Nog niet geprobeerd met deze methode</string>
+    <string name="codes">Foutcodes</string>
+    <string name="none">geen</string>
+    <string name="car">Auto</string>
+    <string name="engine">Motortoerental</string>
+    <string name="engine_note">tpm, moet 0 zijn</string>
+    <string name="speed">Snelheid</string>
+    <string name="battery">Voeding radar</string>
+    <string name="battery_weak">laag: sluit een lader aan</string>
+    <string name="block_moving">De auto rijdt.</string>
+    <string name="block_engine">Zet de motor uit en zet het contact weer aan.</string>
+    <string name="block_unknown">De auto gaf zijn toerental, snelheid of spanning niet door. Zonder die gegevens wordt niets gestart.</string>
+    <string name="block_battery">De accu is te zwak. Sluit een lader aan.</string>
+    <string name="mode">Manier van starten</string>
+    <string name="mode_standard">Standaardmodus</string>
+    <string name="mode_standard_note">Wacht 15 seconden en start dan, zoals het apparaat van de fabrikant. Wist niets.</string>
+    <string name="mode_direct">Directe modus</string>
+    <string name="mode_direct_note">Wist de codes van de radar en start meteen. Voor een radar waarvan de kalibratie mislukt met “voorwaarden niet vervuld” omdat C1A67-78 steeds terugkomt.</string>
+    <string name="what">Wat te doen</string>
+    <string name="aim">Radar kalibreren (aiming)</string>
+    <string name="aim_note">Meet de reflector voor de auto en slaat de nieuwe as op.</string>
+    <string name="init">Radar initialiseren</string>
+    <string name="init_note">De routine “System Initialize” van de radar, zoals in het apparaat van de fabrikant. Ze vervangt de kalibratie niet.</string>
+    <string name="recheck">Opnieuw uitlezen</string>
+    <string name="reading">Uitlezen…</string>
+    <string name="prepare_aim">Plaats de reflector</string>
+    <string name="prepare_init">Radar initialiseren</string>
+    <string name="prepare_aim_note">Neem de tijd: de radar slaat de richting op waarin hij de reflector ziet.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Doel gezien op</string>
+    <string name="target_none">Geen doel</string>
+    <string name="target_angle">hoek %1$s°</string>
+    <string name="target_none_note">De radar ziet niets voor zich. Zonder doel mislukt de kalibratie (code 7 bij de testauto).</string>
+    <string name="checklist">Controleer zelf</string>
+    <string name="check_engine">Contact aan, motor uit</string>
+    <string name="check_brake">Versnellingsbak in P of neutraal, parkeerrem aangetrokken</string>
+    <string name="check_doors">Portieren en motorkap dicht, niemand in of aan de auto</string>
+    <string name="check_target">De reflector staat op zijn plaats, uitgemeten en waterpas</string>
+    <string name="check_clear">Niets anders in de vrije zone, vooral geen metaal</string>
+    <string name="check_erase">Ik ga akkoord met het wissen van de foutcodes van de radar</string>
+    <string name="check_unproven">Ik weet dat deze methode niet op mijn radar is geprobeerd</string>
+    <string name="start_aim">Start de kalibratie</string>
+    <string name="start_init">Start de initialisatie</string>
+    <string name="back">Terug</string>
+    <string name="resting">Wachten: %1$d s</string>
+    <string name="starting">Starten…</string>
+    <string name="running_aim">De radar meet…</string>
+    <string name="running_init">De radar initialiseert…</string>
+    <string name="running_note">Raak de auto, het doel en het contact niet aan. Dit kan een minuut duren.</string>
+    <string name="passed_aim">Kalibratie geslaagd</string>
+    <string name="passed_aim_note">De radar heeft zijn nieuwe as aanvaard.</string>
+    <string name="passed_init">Initialisatie geslaagd</string>
+    <string name="passed_init_note">De radar kan nog kalibratie nodig hebben: lees hem opnieuw uit.</string>
+    <string name="next">Controleer of het blijft</string>
+    <string name="next_steps">1. Zet het contact minstens 15 seconden uit.\n2. Zet het weer aan, motor uit.\n3. Verbind opnieuw: C1A67-78 moet verdwenen zijn.</string>
+    <string name="drive_carefully">Houd bij de eerste rit afstand en wees klaar om zelf te remmen.</string>
+    <string name="failed">Niet uitgevoerd: radarcode %1$d</string>
+    <string name="failed_init_note">De radar voerde de initialisatie uit maar voltooide die niet. Lees de radar opnieuw uit voor een nieuwe poging.</string>
+    <string name="refused">De radar weigerde te starten</string>
+    <string name="refused_standard_note">Antwoord %1$s. Dit gebeurt als C1A67-78 steeds terugkomt. Probeer de directe modus.</string>
+    <string name="refused_direct_note">Antwoord %1$s. Controleer het contact, de versnellingsbak en de accu en probeer opnieuw.</string>
+    <string name="try_direct">Probeer de directe modus</string>
+    <string name="blocked">Niet gestart</string>
+    <string name="no_result">Het resultaat is onbekend</string>
+    <string name="no_result_note">De radar is gestart, maar het resultaat kwam nooit. Zet het contact uit en aan, verbind opnieuw en lees de codes uit. Vertrouw tot dan niet op de noodremfunctie.</string>
+    <string name="no_answer">De radar antwoordt niet meer</string>
+    <string name="no_answer_note">De routine is niet gestart. Controleer het contact en de adapter en probeer opnieuw.</string>
+    <string name="again">Opnieuw proberen</string>
+    <string name="back_to_radar">Terug naar de radar</string>
+    <string name="get_obdrift">Bekijk de app</string>
+    <string name="usb">USB-kabel</string>
+    <string name="usb_none">Geen kabel aangesloten. OBDLink EX, ELS27 en andere ELM327-kabels gaan in de USB-poort van de telefoon, zo nodig met een OTG-adapter.</string>
+    <string name="paired">Gekoppelde adapters (Bluetooth Classic)</string>
+    <string name="paired_none">Nog niets gekoppeld. Koppel de adapter eerst in de Bluetooth-instellingen (OBDLink MX: druk op de knop).</string>
+    <string name="pair_new">Nieuwe adapter koppelen in Bluetooth-instellingen</string>
+    <string name="ble">Bluetooth LE-adapters (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Opnieuw zoeken</string>
+    <string name="bluetooth_why">De app heeft de toestemming ‘Apparaten in de buurt’ nodig om met een Bluetooth-adapter te praten. Ze verbindt alleen met de adapter die je kiest.</string>
+    <string name="bluetooth_allow">Bluetooth toestaan</string>
+    <string name="bluetooth_off">Bluetooth staat uit.</string>
+    <string name="bluetooth_settings">Bluetooth-instellingen openen</string>
+    <string name="which">Welke adapters werken?</string>
+    <string name="which_show">Lijst tonen</string>
+    <string name="which_hide">Lijst verbergen</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic of LE</string>
+    <string name="link_usb">USB-kabel</string>
+    <string name="status_tested">Getest</string>
+    <string name="status_expected">Zou moeten werken</string>
+    <string name="status_clone">Kopieën verschillen</string>
+    <string name="status_unsupported">Werkt alleen met de app van de maker</string>
+    <string name="choose">Kies je OBD-adapter</string>
+    <string name="ble_note">Koppel deze niet in de Android-instellingen: kies de jouwe hier.</string>
+    <plurals name="others">
+        <item quantity="one">%d ander apparaat</item>
+        <item quantity="other">%d andere apparaten</item>
+    </plurals>
+    <string name="software">Software en kalibratie</string>
+    <string name="not_read">niet uitgelezen</string>
+    <string name="radar_unread">Foutcodes niet uitgelezen</string>
+    <string name="radar_unread_note">De radar antwoordde, maar gaf zijn codes niet. Lees opnieuw uit.</string>
+    <string name="mode_direct_warning">Dit is niet de standaardprocedure van de fabrikant.</string>
+    <string name="live">Wat de radar ziet</string>
+    <string name="live_note">Verplaats de reflector alleen als je maten fout waren: de middellijn van de auto beslist, niet de stip.</string>
+    <string name="guide_source">Voor Mazda’s met een frontradar van de eerste generatie. Geeft je werkplaatshandboek een andere hoogte, gebruik dan die.</string>
+    <string name="trouble_shared">Een andere app gebruikt deze adapter en de antwoorden lopen door elkaar. Dwing de andere OBD-apps te stoppen (ook OBDrift), haal de adapter 5 seconden los en verbind opnieuw.</string>
+    <string name="see_guide">Zo plaats je de reflector</string>
+    <string name="obdrift_pitch">Leert wat normaal is voor je auto en waarschuwt als die afwijkt.</string>
+    <string name="guide_place">Kies de plek</string>
+    <string name="guide_ground">Controleer de vloer</string>
+    <string name="guide_car">Bereid de auto voor</string>
+    <string name="guide_marks">Markeer punt A en B</string>
+    <string name="guide_line">Trek de lijn, markeer punt C</string>
+    <string name="guide_stand">Zet de reflector boven punt C</string>
+    <string name="guide_last">Voordat je de kalibratie start</string>
+    <string name="picture_place">Van boven begint de vrij te maken ruimte bij het embleem en wordt {4m} breed op {5m}, tot {8m} naar voren. Van opzij reikt ze tot {1.2m} hoog op {8m}.</string>
+    <string name="ground_level">Zelfde niveau</string>
+    <string name="ground_step">Een trede</string>
+    <string name="ground_slope">Een helling</string>
+    <string name="picture_marks">Auto van opzij: een schietlood hangt van het voorste embleem tot punt A op de vloer, een ander van het achterste embleem tot punt B.</string>
+    <string name="guide_picture">Van boven gezien: een lijn loopt van punt B achter de auto via punt A onder het voorste embleem naar punt C, {5m} ervoor.</string>
+    <string name="picture_stand">De reflector op een waterpas statief, {710mm} boven de vloer, de open kant naar de auto, een schietlood omlaag naar punt C.</string>
+    <string name="to_the_car">auto</string>
+    <string name="see_all_steps">Bekijk de hele procedure</string>
+    <string name="codes_title">Als de kalibratie mislukt</string>
+    <string name="codes_note">De radar geeft een code. Dit zegt het werkplaatshandboek over elke code:</string>
+    <string name="code_row">Code %1$d: %2$s</string>
+    <string name="causes">Mogelijke oorzaken</string>
+    <string name="checks">Wat controleren</string>
+    <string name="code_again">Komt hij terug terwijl alles in orde is, dan kan de fout in de radar, de beugel of de regeleenheid van het voertuig zitten: lees hun foutcodes uit.</string>
+    <string name="code_1">reflector op de verkeerde plaats</string>
+    <string name="code_2">reflector onder de verkeerde hoek</string>
+    <string name="code_3">meerdere doelen</string>
+    <string name="code_4">het doel is bewogen</string>
+    <string name="code_5">geen doel</string>
+    <string name="code_7">de auto was niet klaar</string>
+    <string name="code_8">het resultaat is niet opgeslagen</string>
+    <string name="failed_note">Deze code staat niet in de tabel van het werkplaatshandboek. Controleer de plaats van de reflector, verwijder andere metalen voorwerpen en laat niemand de auto aanraken.</string>
+    <string-array name="guide_place_steps">
+        <item>Houd {8m} vrij voor de auto, {4m} breed.</item>
+        <item>Niets in de gekleurde ruimte, geen metaal of kunststof: op {8m} vrij tot {1.2m} hoog.</item>
+        <item>Werk tussen {-30} en {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>De auto en de reflector staan op dezelfde vlakke vloer.</item>
+        <item>Niet meer dan 1° helling, in de lengte en in de breedte.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Maak het interieur en de kofferbak leeg.</item>
+        <item>Breng de banden op de voorgeschreven spanning.</item>
+        <item>Reinig het voorste embleem en het radarvlak. Niets erop geplakt, vooral geen metaal.</item>
+        <item>Voeding radar tussen 9,5 en 15,5 V: zet een lader op een zwakke accu.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Voor: hang het schietlood in het midden van het embleem en markeer punt A op de vloer.</item>
+        <item>Achter: doe hetzelfde in het midden van het embleem en markeer punt B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Maak een koord vast op punt B, trek het strak naar voren en verschuif het vrije uiteinde tot het precies over A loopt. Een lijnlaser doet hetzelfde.</item>
+        <item>Meet op die lijn {5m} vóór A en markeer punt C.</item>
+        <item>Altijd B, C en dan A: een koord dat bij A wordt vastgehouden kan zijwaarts afwijken.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Bevestig de reflector op een statief, {710mm} boven de vloer.</item>
+        <item>Zet hem waterpas met de libel van het statief.</item>
+        <item>Hang het schietlood onder de reflector en breng het boven punt C.</item>
+        <item>Kijk: de reflecterende kant wijst naar de auto.</item>
+        <item>Controleer de hoogte en het waterpas nogmaals.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Contact aan, motor uit: de trillingen verstoren de meting.</item>
+        <item>Versnellingsbak in P, of neutraal bij handgeschakeld.</item>
+        <item>Niemand stapt in, opent een portier of raakt de auto aan tot het einde.</item>
+        <item>Zet het contact niet uit tijdens de kalibratie.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>De reflector staat slecht.</item>
+        <item>Punt A, B of C is verkeerd gemarkeerd.</item>
+        <item>De radar is slecht gemonteerd.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>De reflector: {710mm} hoog, waterpas, naar de auto gericht.</item>
+        <item>De markeringen en het koord: B, C, A op één lijn, {5m} van A tot C.</item>
+        <item>De radar en zijn beugel: vast, recht, niet verbogen.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Iets anders bij de reflector kaatst de golven terug.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Haal elk reflecterend voorwerp rond de reflector weg: gereedschap, blikken, metalen deuren, geparkeerde auto’s.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>De reflector bewoog voor de radar tijdens de meting.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Het statief staat stevig: geen wind, geen slingerend schietlood, niemand in de buurt.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>De voeding van de radar valt buiten 9,5 tot 15,5 V.</item>
+        <item>Het is te koud of te warm.</item>
+        <item>De radar, het embleem of de reflector is vuil.</item>
+        <item>De reflector is verbogen.</item>
+        <item>Geen reflector in het zicht van de radar.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>De spanning: zet een lader op de accu.</item>
+        <item>De temperatuur: tussen {-30} en {60C}.</item>
+        <item>Reinig de radar, het embleem en de reflector.</item>
+        <item>Vervang een verbogen reflector.</item>
+        <item>De plaats, hoogte en richting van de reflector.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>De auto bewoog: een portier, iemand die instapt, een draaiend wiel.</item>
+        <item>Gezien bij de testauto: geen doel voor de radar.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automaat: hendel in P. Handgeschakeld: pook in neutraal.</item>
+        <item>Parkeerrem aangetrokken, portieren dicht, niemand in de auto.</item>
+        <item>De reflector staat op zijn plaats.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>De radar en de regeleenheid van het voertuig communiceren niet goed met elkaar.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Lees de radar opnieuw uit voor een nieuwe poging.</item>
+        <item>Lees de foutcodes van de andere regeleenheden uit met een volwaardig diagnoseapparaat.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Een radarreflector: zonder is er geen kalibratie.</item>
+        <item>OBD-adapter aangesloten, contact aan, motor uit.</item>
+        <item>Andere OBD-apps gesloten.</item>
+    </string-array>
+    <string name="unit_metres">Meters</string>
+    <string name="unit_feet">Voet en inch</string>
+    <string name="code_stored">%1$s (opgeslagen)</string>
+    <string name="trouble_no_cable">De kabel antwoordt niet. Dwing de andere OBD-apps te stoppen (ook OBDrift), haal de kabel 5 seconden los uit de auto en uit de telefoon en sluit hem weer aan: eerst de auto.</string>
+    <string name="start_usb">Starten met de USB-kabel</string>
+    <string name="other_adapter">Andere adapter gebruiken</string>
+    <string name="privacy">Privacybeleid</string>
+</resources>

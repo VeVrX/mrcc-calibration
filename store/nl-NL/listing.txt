@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Lijn een Mazda-frontradar met code C1A67-78 opnieuw uit. Gratis en open source.
+
+FULL DESCRIPTION
+Meldt de cruisecontrolradar van je Mazda C1A67-78, en weigert elk apparaat de kalibratie te starten?
+
+De code komt meteen na het wissen terug en blokkeert de start. Apparaten die 15 seconden wachten zijn te laat. MRCC Calibration wist de codes van de radar en start meteen de eigen kalibratie van de radar.
+
+WAT DE APP DOET
+• Leest de onderdeelnummers en foutcodes van de radar
+• Start de initialisatie van de radar en zijn kalibratie (aiming)
+• Directe modus voor een radar die vastzit op C1A67-78, standaardmodus voor de andere
+• Toont stap voor stap hoe je de reflector plaatst, in meters of in voet
+• Legt de foutcodes uit en wat je moet controleren
+• Demo zonder auto
+
+WAT JE NODIG HEBT
+• Een Mazda met een frontradar van de eerste generatie
+• Een OBD-adapter: in een auto geprobeerd met OBDLink MX, CX en EX (USB-kabel)
+• Een radarreflector, geplaatst zoals je werkplaatshandboek zegt. Zonder is er geen kalibratie.
+
+EXPERIMENTEEL
+Een volledige kalibratie is tot nu toe op één auto geslaagd: een Mazda 6 2.2D uit 2014, radar GHP9-67Y1X. Andere radars kunnen anders reageren.
+Deze radar dient ook voor de noodremfunctie: slecht uitgelijnd kan hij te laat of zonder reden remmen. Gebruik op eigen risico.
+
+PRIVÉ
+Geen account, geen internettoestemming. De logboeken blijven op je telefoon, tenzij je ze deelt.
+
+Open source (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Onafhankelijke tool, niet verbonden aan of goedgekeurd door Mazda. Mazda is een merk van zijn eigenaar. Van de makers van OBDrift.

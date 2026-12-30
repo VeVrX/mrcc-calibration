@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Log MRCC Calibration</string>
+    <string name="intro">Menyetel ulang radar depan Mazda yang tertahan pada kode C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Didukung oleh OBDrift</string>
+    <string name="demo_banner">DEMO: tidak ada mobil terhubung</string>
+    <string name="demo_name">Mobil demo</string>
+    <string name="demo">Jelajahi tanpa mobil</string>
+    <string name="connecting">Menghubungkan ke mobil…</string>
+    <string name="searching">Mencari…</string>
+    <string name="share_log">Bagikan log terakhir</string>
+    <string name="safety">Sebelum mulai</string>
+    <string name="safety_note">Alat eksperimental. Radar ini juga mengerem dalam keadaan darurat: jika salah disetel, pengereman bisa terlambat atau terjadi tanpa sebab.</string>
+    <string name="not_mazda">Alat independen, tidak berafiliasi dengan Mazda. Tanpa garansi: gunakan dengan risiko sendiri. Kami tidak bertanggung jawab atas kerusakan apa pun.</string>
+    <string name="trouble_no_link">Adaptor tidak menjawab. Pastikan sudah terpasang dan tidak dipakai aplikasi lain.</string>
+    <string name="trouble_lost">Sambungan ke adaptor terputus. Hubungkan lagi.</string>
+    <string name="trouble_unfit">Adaptor ini menolak perintah yang dibutuhkan radar. Tiruan ELM327 murah sering begitu: coba adaptor lain.</string>
+    <string name="trouble_no_radar">Mobil menjawab, tetapi tidak ada radar yang menjawab. Pastikan kunci kontak ON. Mobil ini mungkin tidak punya radar depan, atau radarnya generasi lain.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Sumbu radar menyimpang</string>
+    <string name="radar_fault_note">Radar minta dibidik ulang.</string>
+    <string name="radar_ok">Tidak ada gangguan sumbu</string>
+    <string name="radar_ok_note">Radar tidak minta dikalibrasi. Lakukan hanya jika radar pernah dilepas, diganti, atau terbentur.</string>
+    <string name="radar_other">Radar tidak dikenal aplikasi</string>
+    <string name="radar_other_note">Nomor suku cadangnya bukan milik radar Mazda, jadi tidak ada yang akan dikirim kepadanya.</string>
+    <string name="part">Nomor suku cadang</string>
+    <string name="part_proven">Sudah dikalibrasi dengan metode aplikasi ini</string>
+    <string name="part_unproven">Belum dicoba dengan metode ini</string>
+    <string name="codes">Kode gangguan</string>
+    <string name="none">tidak ada</string>
+    <string name="car">Mobil</string>
+    <string name="engine">Putaran mesin</string>
+    <string name="engine_note">rpm, harus 0</string>
+    <string name="speed">Kecepatan</string>
+    <string name="battery">Catu daya radar</string>
+    <string name="battery_weak">rendah: pasang charger</string>
+    <string name="block_moving">Mobil sedang bergerak.</string>
+    <string name="block_engine">Matikan mesin, lalu putar kunci kontak ke ON lagi.</string>
+    <string name="block_unknown">Mobil tidak memberikan putaran mesin, kecepatan, atau tegangannya. Tanpa itu tidak ada yang dijalankan.</string>
+    <string name="block_battery">Aki terlalu lemah. Pasang charger.</string>
+    <string name="mode">Cara memulai</string>
+    <string name="mode_standard">Mode standar</string>
+    <string name="mode_standard_note">Menunggu 15 detik lalu mulai, seperti alat pabrikan. Tidak menghapus apa pun.</string>
+    <string name="mode_direct">Mode langsung</string>
+    <string name="mode_direct_note">Menghapus kode radar lalu langsung mulai. Untuk radar yang kalibrasinya gagal dengan “conditions not met” karena C1A67-78 terus muncul lagi.</string>
+    <string name="what">Yang akan dilakukan</string>
+    <string name="aim">Kalibrasi radar (pembidikan)</string>
+    <string name="aim_note">Mengukur reflektor di depan mobil dan menyimpan sumbu baru.</string>
+    <string name="init">Inisialisasi radar</string>
+    <string name="init_note">Rutin “System Initialize” milik radar, seperti pada alat pabrikan. Tidak menggantikan kalibrasi.</string>
+    <string name="recheck">Baca lagi</string>
+    <string name="reading">Membaca…</string>
+    <string name="prepare_aim">Pasang reflektor</string>
+    <string name="prepare_init">Inisialisasi radar</string>
+    <string name="prepare_aim_note">Jangan terburu-buru: radar menyimpan arah tempat ia melihat reflektor.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Target terlihat pada</string>
+    <string name="target_none">Tidak ada target</string>
+    <string name="target_angle">sudut %1$s°</string>
+    <string name="target_none_note">Radar tidak melihat apa pun di depannya. Tanpa target, kalibrasi gagal (kode 7 pada mobil uji).</string>
+    <string name="checklist">Periksa sendiri hal berikut</string>
+    <string name="check_engine">Kunci kontak ON, mesin mati</string>
+    <string name="check_brake">Transmisi di P atau netral, rem parkir aktif</string>
+    <string name="check_doors">Pintu dan kap mesin tertutup, tidak ada orang di dalam mobil atau menyentuhnya</string>
+    <string name="check_target">Reflektor sudah terpasang, terukur, dan rata</string>
+    <string name="check_clear">Tidak ada benda lain di area kosong, terutama logam</string>
+    <string name="check_erase">Saya setuju kode gangguan radar dihapus</string>
+    <string name="check_unproven">Saya tahu metode ini belum dicoba pada radar saya</string>
+    <string name="start_aim">Mulai kalibrasi</string>
+    <string name="start_init">Mulai inisialisasi</string>
+    <string name="back">Kembali</string>
+    <string name="resting">Menunggu %1$d dtk</string>
+    <string name="starting">Memulai…</string>
+    <string name="running_aim">Radar sedang mengukur…</string>
+    <string name="running_init">Radar sedang inisialisasi…</string>
+    <string name="running_note">Jangan sentuh mobil, target, atau kunci kontak. Ini bisa memakan waktu satu menit.</string>
+    <string name="passed_aim">Kalibrasi berhasil</string>
+    <string name="passed_aim_note">Radar menerima sumbu barunya.</string>
+    <string name="passed_init">Inisialisasi berhasil</string>
+    <string name="passed_init_note">Radar mungkin masih perlu dikalibrasi: baca lagi.</string>
+    <string name="next">Pastikan hasilnya bertahan</string>
+    <string name="next_steps">1. Matikan kunci kontak setidaknya 15 detik.\n2. Putar ke ON lagi, mesin mati.\n3. Hubungkan lagi: C1A67-78 harus sudah hilang.</string>
+    <string name="drive_carefully">Pada perjalanan pertama, jaga jarak dan bersiaplah mengerem sendiri.</string>
+    <string name="failed">Tidak berhasil: kode radar %1$d</string>
+    <string name="failed_init_note">Radar menjalankan inisialisasi tetapi tidak menyelesaikannya. Baca radar lagi sebelum mencoba lagi.</string>
+    <string name="refused">Radar menolak memulai</string>
+    <string name="refused_standard_note">Jawaban %1$s. Ini terjadi jika C1A67-78 terus muncul lagi. Coba mode langsung.</string>
+    <string name="refused_direct_note">Jawaban %1$s. Periksa kunci kontak, transmisi, dan aki, lalu coba lagi.</string>
+    <string name="try_direct">Coba mode langsung</string>
+    <string name="blocked">Tidak dimulai</string>
+    <string name="no_result">Hasilnya tidak diketahui</string>
+    <string name="no_result_note">Radar sudah mulai tetapi hasilnya tidak pernah datang. Matikan lalu nyalakan kunci kontak, hubungkan lagi, dan baca kodenya. Sampai saat itu, jangan mengandalkan pengereman darurat.</string>
+    <string name="no_answer">Radar berhenti menjawab</string>
+    <string name="no_answer_note">Rutin tidak dimulai. Periksa kunci kontak dan adaptor, lalu coba lagi.</string>
+    <string name="again">Coba lagi</string>
+    <string name="back_to_radar">Kembali ke radar</string>
+    <string name="get_obdrift">Lihat aplikasinya</string>
+    <string name="usb">Kabel USB</string>
+    <string name="usb_none">Tidak ada kabel terpasang. Kabel OBDLink EX, ELS27, dan ELM327 lainnya tersambung ke port USB ponsel, dengan adaptor OTG bila perlu.</string>
+    <string name="paired">Adaptor tersandingkan (Bluetooth Classic)</string>
+    <string name="paired_none">Belum ada yang tersandingkan. Sandingkan adaptor di setelan Bluetooth dahulu (OBDLink MX: tekan tombolnya).</string>
+    <string name="pair_new">Sandingkan adaptor baru di setelan Bluetooth</string>
+    <string name="ble">Adaptor Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Cari lagi</string>
+    <string name="bluetooth_why">Aplikasi memerlukan izin Perangkat di sekitar untuk berkomunikasi dengan adaptor Bluetooth. Aplikasi hanya terhubung ke adaptor yang Anda pilih.</string>
+    <string name="bluetooth_allow">Izinkan Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth mati.</string>
+    <string name="bluetooth_settings">Buka setelan Bluetooth</string>
+    <string name="which">Adaptor apa yang bisa dipakai?</string>
+    <string name="which_show">Tampilkan daftar</string>
+    <string name="which_hide">Sembunyikan daftar</string>
+    <string name="link_classic">Bluetooth Classic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth Classic atau LE</string>
+    <string name="link_usb">Kabel USB</string>
+    <string name="status_tested">Teruji</string>
+    <string name="status_expected">Seharusnya bisa</string>
+    <string name="status_clone">Tiruan berbeda-beda</string>
+    <string name="status_unsupported">Hanya bisa dengan aplikasi pembuatnya</string>
+    <string name="choose">Pilih adaptor OBD Anda</string>
+    <string name="ble_note">Jangan sandingkan ini di setelan Android: pilih adaptor Anda di sini.</string>
+    <plurals name="others">
+        <item quantity="other">%d perangkat lain</item>
+    </plurals>
+    <string name="software">Perangkat lunak dan kalibrasi</string>
+    <string name="not_read">belum dibaca</string>
+    <string name="radar_unread">Kode gangguan belum terbaca</string>
+    <string name="radar_unread_note">Radar menjawab, tetapi tidak menyebutkan kodenya. Baca lagi.</string>
+    <string name="mode_direct_warning">Ini bukan prosedur standar pabrikan.</string>
+    <string name="live">Yang dilihat radar</string>
+    <string name="live_note">Geser reflektor hanya jika pengukuran Anda salah: yang menentukan adalah garis tengah mobil, bukan titiknya.</string>
+    <string name="guide_source">Untuk Mazda dengan radar depan generasi pertama. Jika buku manual bengkel Anda menyebut tinggi lain, gunakan itu.</string>
+    <string name="trouble_shared">Aplikasi lain sedang memakai adaptor ini, sehingga jawabannya tercampur. Paksa berhenti aplikasi OBD lain (OBDrift juga), cabut adaptor selama 5 detik, lalu hubungkan lagi.</string>
+    <string name="see_guide">Cara memasang reflektor</string>
+    <string name="obdrift_pitch">Mempelajari apa yang normal bagi mobil Anda, dan memberi tahu saat mulai menyimpang.</string>
+    <string name="guide_place">Pilih tempat</string>
+    <string name="guide_ground">Periksa lantai</string>
+    <string name="guide_car">Siapkan mobil</string>
+    <string name="guide_marks">Tandai titik A dan B</string>
+    <string name="guide_line">Tarik garis, tandai titik C</string>
+    <string name="guide_stand">Pasang reflektor di atas titik C</string>
+    <string name="guide_last">Sebelum memulai kalibrasi</string>
+    <string name="picture_place">Dari atas, ruang yang harus dikosongkan berawal di emblem dan melebar hingga {4m} pada jarak {5m}, sampai {8m} ke depan. Dari samping, tingginya mencapai {1.2m} pada jarak {8m}.</string>
+    <string name="ground_level">Sama rata</string>
+    <string name="ground_step">Ada undakan</string>
+    <string name="ground_slope">Ada kemiringan</string>
+    <string name="picture_marks">Mobil dari samping: unting-unting menggantung dari emblem depan ke titik A di lantai, satu lagi dari emblem belakang ke titik B.</string>
+    <string name="guide_picture">Dilihat dari atas: garis ditarik dari titik B di belakang mobil, melalui titik A di bawah emblem depan, ke titik C, {5m} di depan.</string>
+    <string name="picture_stand">Reflektor pada tripod yang rata, {710mm} di atas lantai, sisi terbukanya menghadap mobil, dengan unting-unting ke titik C.</string>
+    <string name="to_the_car">mobil</string>
+    <string name="see_all_steps">Lihat seluruh prosedur</string>
+    <string name="codes_title">Jika kalibrasi gagal</string>
+    <string name="codes_note">Radar memberikan kode. Penjelasan buku manual bengkel untuk tiap kode:</string>
+    <string name="code_row">Kode %1$d: %2$s</string>
+    <string name="causes">Kemungkinan penyebab</string>
+    <string name="checks">Yang perlu diperiksa</string>
+    <string name="code_again">Jika kode muncul lagi padahal semuanya sudah benar, radar, braketnya, atau modul kontrol kendaraan mungkin rusak: baca kode gangguannya.</string>
+    <string name="code_1">posisi reflektor salah</string>
+    <string name="code_2">sudut reflektor salah</string>
+    <string name="code_3">ada beberapa target</string>
+    <string name="code_4">target bergerak</string>
+    <string name="code_5">tidak ada target</string>
+    <string name="code_7">mobil belum siap</string>
+    <string name="code_8">hasil tidak tersimpan</string>
+    <string name="failed_note">Kode ini tidak ada dalam tabel buku manual bengkel. Periksa posisi reflektor, singkirkan benda logam lain, dan jangan biarkan siapa pun menyentuh mobil.</string>
+    <string-array name="guide_place_steps">
+        <item>Sisakan ruang kosong {8m} di depan mobil, selebar {4m}.</item>
+        <item>Tidak boleh ada apa pun di ruang berwarna, logam maupun plastik: pada jarak {8m}, kosong sampai tinggi {1.2m}.</item>
+        <item>Bekerjalah pada suhu antara {-30} dan {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Mobil dan reflektor berdiri di lantai rata yang sama.</item>
+        <item>Kemiringan tidak lebih dari 1°, dari depan ke belakang dan dari sisi ke sisi.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Kosongkan kabin dan bagasi.</item>
+        <item>Setel tekanan ban sesuai spesifikasi.</item>
+        <item>Bersihkan emblem depan dan permukaan radar. Tidak boleh ada yang menempel, terutama logam.</item>
+        <item>Catu daya radar antara 9,5 dan 15,5 V: pasang charger jika aki lemah.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Depan: gantung unting-unting di tengah emblem dan tandai titik A di lantai.</item>
+        <item>Belakang: lakukan hal yang sama di tengah emblem dan tandai titik B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Ikat tali di titik B, tarik kencang ke depan, lalu geser ujung bebasnya sampai tali tepat melewati A. Laser garis juga bisa.</item>
+        <item>Pada garis itu, ukur {5m} di depan A dan tandai titik C.</item>
+        <item>Selalu B, C, lalu A: tali yang dipegang di A bisa bergeser ke samping.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Pasang reflektor pada tripod, {710mm} di atas lantai.</item>
+        <item>Ratakan dengan gelembung waterpas tripod.</item>
+        <item>Gantung unting-unting di bawah reflektor dan posisikan di atas titik C.</item>
+        <item>Lihat: sisi pemantul menghadap mobil.</item>
+        <item>Periksa lagi tinggi dan kerataannya.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Kunci kontak ON, mesin mati: getarannya merusak pengukuran.</item>
+        <item>Transmisi di P, atau netral pada manual.</item>
+        <item>Tidak ada yang masuk, membuka pintu, atau menyentuh mobil sampai selesai.</item>
+        <item>Jangan matikan kunci kontak selama kalibrasi.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflektor tidak dipasang dengan benar.</item>
+        <item>Titik A, B, atau C salah ditandai.</item>
+        <item>Radar tidak terpasang dengan benar.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflektor: tinggi {710mm}, rata, menghadap mobil.</item>
+        <item>Tanda dan tali: B, C, A segaris, {5m} dari A ke C.</item>
+        <item>Radar dan braketnya: kencang, lurus, tidak bengkok.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Ada benda lain di dekat reflektor yang memantulkan gelombang.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Singkirkan semua benda pemantul di sekitar reflektor: perkakas, kaleng, pintu logam, mobil yang diparkir.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Reflektor bergerak di depan radar selama pengukuran.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Tripod berdiri kokoh: tanpa angin, unting-unting tidak berayun, tidak ada orang di dekatnya.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Catu daya radar di luar 9,5 sampai 15,5 V.</item>
+        <item>Suhu terlalu dingin atau terlalu panas.</item>
+        <item>Radar, emblem, atau reflektor kotor.</item>
+        <item>Reflektor bengkok.</item>
+        <item>Tidak ada reflektor dalam pandangan radar.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Tegangan: pasang charger pada aki.</item>
+        <item>Suhu: antara {-30} dan {60C}.</item>
+        <item>Bersihkan radar, emblem, dan reflektor.</item>
+        <item>Ganti reflektor yang bengkok.</item>
+        <item>Posisi, tinggi, dan arah reflektor.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Mobil bergerak: pintu, orang masuk, roda berputar.</item>
+        <item>Ditemukan pada mobil uji: tidak ada target di depan radar.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Otomatis: tuas di P. Manual: tuas di netral.</item>
+        <item>Rem parkir aktif, pintu tertutup, tidak ada orang di dalam mobil.</item>
+        <item>Reflektor terpasang di tempatnya.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radar dan modul kontrol kendaraan tidak berkomunikasi dengan baik.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Baca radar lagi sebelum mencoba lagi.</item>
+        <item>Baca kode gangguan modul lain dengan alat diagnosis lengkap.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Reflektor radar: tanpa itu tidak ada kalibrasi.</item>
+        <item>Adaptor OBD terpasang, kunci kontak ON, mesin mati.</item>
+        <item>Aplikasi OBD lain ditutup.</item>
+    </string-array>
+    <string name="unit_metres">Meter</string>
+    <string name="unit_feet">Kaki dan inci</string>
+    <string name="code_stored">%1$s (tersimpan)</string>
+    <string name="trouble_no_cable">Kabel tidak menjawab. Paksa berhenti aplikasi OBD lain (OBDrift juga), cabut kabel dari mobil dan dari ponsel selama 5 detik, lalu pasang lagi: ke mobil dulu.</string>
+    <string name="start_usb">Mulai dengan kabel USB</string>
+    <string name="other_adapter">Gunakan adaptor lain</string>
+    <string name="privacy">Kebijakan privasi</string>
+</resources>

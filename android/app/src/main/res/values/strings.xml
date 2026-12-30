@@ -265,4 +265,5 @@
     <string name="trouble_no_cable">The cable does not answer. Force stop the other OBD apps (OBDrift too), unplug the cable from the car and from the phone for 5 seconds, then plug it in again: car first.</string>
     <string name="start_usb">Start with the USB cable</string>
     <string name="other_adapter">Use another adapter</string>
+    <string name="privacy">Privacy policy</string>
 </resources>

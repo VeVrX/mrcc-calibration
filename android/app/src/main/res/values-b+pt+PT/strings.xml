@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Registo do MRCC Calibration</string>
+    <string name="intro">Realinha o radar dianteiro de um Mazda preso no código C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Com tecnologia OBDrift</string>
+    <string name="demo_banner">DEMO: nenhum carro está ligado</string>
+    <string name="demo_name">Carro de demonstração</string>
+    <string name="demo">Explorar sem carro</string>
+    <string name="connecting">A ligar ao carro…</string>
+    <string name="searching">A procurar…</string>
+    <string name="share_log">Partilhar o último registo</string>
+    <string name="safety">Antes de começar</string>
+    <string name="safety_note">Ferramenta experimental. Este radar também trava em emergência: mal alinhado, pode travar tarde ou sem motivo.</string>
+    <string name="not_mazda">Ferramenta independente, sem ligação à Mazda. Sem garantia: utilize por sua conta e risco. Não nos responsabilizamos por quaisquer danos.</string>
+    <string name="trouble_no_link">O adaptador não respondeu. Verifique se está ligado à tomada e se nenhuma outra app o está a usar.</string>
+    <string name="trouble_lost">Perdeu-se a ligação ao adaptador. Volte a ligar.</string>
+    <string name="trouble_unfit">Este adaptador recusa um comando de que o radar precisa. Acontece muitas vezes com cópias baratas do ELM327: experimente outro adaptador.</string>
+    <string name="trouble_no_radar">O carro responde, mas nenhum radar responde. Verifique se a ignição está ligada. Este carro pode não ter radar dianteiro, ou ter um de outra geração.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Eixo do radar desviado</string>
+    <string name="radar_fault_note">O radar pede para ser apontado de novo.</string>
+    <string name="radar_ok">Sem avaria de eixo</string>
+    <string name="radar_ok_note">O radar não pede calibração. Faça-a apenas se foi desmontado, substituído ou sofreu um impacto.</string>
+    <string name="radar_other">Radar desconhecido pela app</string>
+    <string name="radar_other_note">A sua referência não é a de um radar Mazda, por isso nada lhe será enviado.</string>
+    <string name="part">Referência</string>
+    <string name="part_proven">Já calibrado com este método</string>
+    <string name="part_unproven">Ainda não experimentado com este método</string>
+    <string name="codes">Códigos de avaria</string>
+    <string name="none">nenhum</string>
+    <string name="car">Carro</string>
+    <string name="engine">Regime do motor</string>
+    <string name="engine_note">rpm, tem de ser 0</string>
+    <string name="speed">Velocidade</string>
+    <string name="battery">Alimentação do radar</string>
+    <string name="battery_weak">fraca: ligue um carregador</string>
+    <string name="block_moving">O carro está em movimento.</string>
+    <string name="block_engine">Desligue o motor e volte a ligar a ignição.</string>
+    <string name="block_unknown">O carro não indicou o regime, a velocidade ou a tensão. Sem eles, nada é iniciado.</string>
+    <string name="block_battery">A bateria está demasiado fraca. Ligue um carregador.</string>
+    <string name="mode">Como iniciar</string>
+    <string name="mode_standard">Modo padrão</string>
+    <string name="mode_standard_note">Espera 15 segundos e depois inicia, como a ferramenta do fabricante. Não apaga nada.</string>
+    <string name="mode_direct">Modo direto</string>
+    <string name="mode_direct_note">Apaga os códigos do radar e inicia de imediato. Para um radar cuja calibração falha com «condições não cumpridas» porque o C1A67-78 volta sempre.</string>
+    <string name="what">O que fazer</string>
+    <string name="aim">Calibrar o radar (aiming)</string>
+    <string name="aim_note">Mede o refletor à frente do carro e memoriza o novo eixo.</string>
+    <string name="init">Inicializar o radar</string>
+    <string name="init_note">A função «System Initialize» do radar, como na ferramenta do fabricante. Não substitui a calibração.</string>
+    <string name="recheck">Ler de novo</string>
+    <string name="reading">A ler…</string>
+    <string name="prepare_aim">Posicione o refletor</string>
+    <string name="prepare_init">Inicializar o radar</string>
+    <string name="prepare_aim_note">Sem pressa: o radar memoriza a direção em que vê o refletor.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Alvo visto a</string>
+    <string name="target_none">Sem alvo</string>
+    <string name="target_angle">ângulo %1$s°</string>
+    <string name="target_none_note">O radar não vê nada à sua frente. Sem alvo, a calibração falha (código 7 no carro em que foi experimentada).</string>
+    <string name="checklist">Verifique pessoalmente</string>
+    <string name="check_engine">Ignição ligada, motor desligado</string>
+    <string name="check_brake">Caixa em P ou ponto morto, travão de estacionamento acionado</string>
+    <string name="check_doors">Portas e capô fechados, ninguém no carro nem a tocar-lhe</string>
+    <string name="check_target">O refletor está no lugar, medido e nivelado</string>
+    <string name="check_clear">Mais nada na zona livre, sobretudo metal</string>
+    <string name="check_erase">Aceito apagar os códigos de avaria do radar</string>
+    <string name="check_unproven">Sei que este método não foi experimentado no meu radar</string>
+    <string name="start_aim">Iniciar a calibração</string>
+    <string name="start_init">Iniciar a inicialização</string>
+    <string name="back">Voltar</string>
+    <string name="resting">A aguardar %1$d s</string>
+    <string name="starting">A iniciar…</string>
+    <string name="running_aim">O radar está a medir…</string>
+    <string name="running_init">O radar está a inicializar…</string>
+    <string name="running_note">Não toque no carro, no alvo nem na ignição. Pode demorar um minuto.</string>
+    <string name="passed_aim">Calibração bem-sucedida</string>
+    <string name="passed_aim_note">O radar aceitou o novo eixo.</string>
+    <string name="passed_init">Inicialização bem-sucedida</string>
+    <string name="passed_init_note">O radar pode ainda precisar de calibração: leia-o de novo.</string>
+    <string name="next">Confirme que se mantém</string>
+    <string name="next_steps">1. Desligue a ignição durante pelo menos 15 segundos.\n2. Volte a ligá-la, com o motor desligado.\n3. Ligue de novo: o C1A67-78 deve ter desaparecido.</string>
+    <string name="drive_carefully">Na primeira viagem, mantenha a distância e esteja pronto para travar.</string>
+    <string name="failed">Não concluído: código do radar %1$d</string>
+    <string name="failed_init_note">O radar executou a inicialização mas não a concluiu. Leia o radar de novo antes de outra tentativa.</string>
+    <string name="refused">O radar recusou iniciar</string>
+    <string name="refused_standard_note">Resposta %1$s. É o que acontece quando o C1A67-78 volta sempre. Experimente o modo direto.</string>
+    <string name="refused_direct_note">Resposta %1$s. Verifique a ignição, a caixa e a bateria e tente de novo.</string>
+    <string name="try_direct">Experimentar o modo direto</string>
+    <string name="blocked">Não iniciado</string>
+    <string name="no_result">Resultado desconhecido</string>
+    <string name="no_result_note">O radar arrancou mas o resultado nunca chegou. Desligue e ligue a ignição, ligue de novo e leia os códigos. Até lá, não conte com a travagem de emergência.</string>
+    <string name="no_answer">O radar deixou de responder</string>
+    <string name="no_answer_note">A função não foi iniciada. Verifique a ignição e o adaptador e tente de novo.</string>
+    <string name="again">Tentar de novo</string>
+    <string name="back_to_radar">Voltar ao radar</string>
+    <string name="get_obdrift">Ver a app</string>
+    <string name="usb">Cabo USB</string>
+    <string name="usb_none">Nenhum cabo ligado. Os cabos OBDLink EX, ELS27 e outros ELM327 ligam-se à porta USB do telemóvel, com um adaptador OTG se necessário.</string>
+    <string name="paired">Adaptadores emparelhados (Bluetooth clássico)</string>
+    <string name="paired_none">Ainda nada emparelhado. Emparelhe primeiro o adaptador nas definições de Bluetooth (OBDLink MX: prima o botão).</string>
+    <string name="pair_new">Emparelhar um adaptador nas definições de Bluetooth</string>
+    <string name="ble">Adaptadores Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Procurar de novo</string>
+    <string name="bluetooth_why">A app precisa da autorização Dispositivos próximos para comunicar com um adaptador Bluetooth. Só se liga ao que escolher.</string>
+    <string name="bluetooth_allow">Permitir Bluetooth</string>
+    <string name="bluetooth_off">O Bluetooth está desligado.</string>
+    <string name="bluetooth_settings">Abrir definições de Bluetooth</string>
+    <string name="which">Que adaptadores funcionam?</string>
+    <string name="which_show">Mostrar a lista</string>
+    <string name="which_hide">Ocultar a lista</string>
+    <string name="link_classic">Bluetooth clássico</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth clássico ou LE</string>
+    <string name="link_usb">Cabo USB</string>
+    <string name="status_tested">Testado</string>
+    <string name="status_expected">Deve funcionar</string>
+    <string name="status_clone">As cópias variam</string>
+    <string name="status_unsupported">Só funciona com a app do fabricante</string>
+    <string name="choose">Escolha o seu adaptador OBD</string>
+    <string name="ble_note">Não os emparelhe nas definições do Android: escolha o seu aqui.</string>
+    <plurals name="others">
+        <item quantity="one">%d outro dispositivo</item>
+        <item quantity="other">%d outros dispositivos</item>
+    </plurals>
+    <string name="software">Software e calibração</string>
+    <string name="not_read">não lidos</string>
+    <string name="radar_unread">Códigos de avaria não lidos</string>
+    <string name="radar_unread_note">O radar respondeu, mas não listou os códigos. Leia de novo.</string>
+    <string name="mode_direct_warning">Este não é o procedimento padrão do fabricante.</string>
+    <string name="live">O que o radar vê</string>
+    <string name="live_note">Mova o refletor apenas se as suas medidas estavam erradas: quem decide é o eixo do carro, não o ponto.</string>
+    <string name="guide_source">Para Mazda com radar dianteiro de primeira geração. Se o seu manual de oficina indicar outra altura, use essa.</string>
+    <string name="trouble_shared">Outra app está a usar este adaptador e as respostas misturam-se. Force a paragem das outras apps OBD (OBDrift incluída), desligue o adaptador durante 5 segundos e ligue de novo.</string>
+    <string name="see_guide">Como posicionar o refletor</string>
+    <string name="obdrift_pitch">Aprende o que é normal no seu carro e avisa quando se desvia.</string>
+    <string name="guide_place">Escolha o local</string>
+    <string name="guide_ground">Verifique o piso</string>
+    <string name="guide_car">Prepare o carro</string>
+    <string name="guide_marks">Marque os pontos A e B</string>
+    <string name="guide_line">Trace a linha, marque o ponto C</string>
+    <string name="guide_stand">Coloque o refletor sobre o ponto C</string>
+    <string name="guide_last">Antes de iniciar a calibração</string>
+    <string name="picture_place">Visto de cima, o espaço a desimpedir começa no emblema e abre até {4m} de largura aos {5m}, até {8m} à frente. De lado, atinge {1.2m} de altura aos {8m}.</string>
+    <string name="ground_level">Mesmo nível</string>
+    <string name="ground_step">Um degrau</string>
+    <string name="ground_slope">Uma inclinação</string>
+    <string name="picture_marks">Carro de lado: um fio de prumo pende do emblema dianteiro até ao ponto A no chão, outro do emblema traseiro até ao ponto B.</string>
+    <string name="guide_picture">Visto de cima: uma linha vai do ponto B atrás do carro, passa pelo ponto A sob o emblema dianteiro e chega ao ponto C, {5m} à frente.</string>
+    <string name="picture_stand">O refletor num tripé nivelado, a {710mm} do chão, com o lado aberto virado para o carro e um fio de prumo até ao ponto C.</string>
+    <string name="to_the_car">carro</string>
+    <string name="see_all_steps">Ver todo o procedimento</string>
+    <string name="codes_title">Se a calibração falhar</string>
+    <string name="codes_note">O radar dá um código. O que o manual de oficina diz de cada um:</string>
+    <string name="code_row">Código %1$d: %2$s</string>
+    <string name="causes">Causas possíveis</string>
+    <string name="checks">O que verificar</string>
+    <string name="code_again">Se voltar com tudo em ordem, o radar, o seu suporte ou o módulo de controlo do veículo podem estar avariados: leia os códigos de avaria.</string>
+    <string name="code_1">refletor na posição errada</string>
+    <string name="code_2">refletor no ângulo errado</string>
+    <string name="code_3">vários alvos</string>
+    <string name="code_4">o alvo moveu-se</string>
+    <string name="code_5">sem alvo</string>
+    <string name="code_7">o carro não estava pronto</string>
+    <string name="code_8">o resultado não foi memorizado</string>
+    <string name="failed_note">Este código não está na tabela do manual de oficina. Verifique a posição do refletor, retire outros objetos metálicos e não deixe ninguém tocar no carro.</string>
+    <string-array name="guide_place_steps">
+        <item>Mantenha {8m} livres à frente do carro, com {4m} de largura.</item>
+        <item>Nada no espaço colorido, nem metal nem plástico: aos {8m}, livre até {1.2m} de altura.</item>
+        <item>Trabalhe entre {-30} e {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>O carro e o refletor assentam no mesmo piso plano.</item>
+        <item>Não mais de 1° de inclinação, de frente para trás e de lado a lado.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Esvazie o habitáculo e a bagageira.</item>
+        <item>Ponha os pneus à pressão especificada.</item>
+        <item>Limpe o emblema dianteiro e a face do radar. Nada colado neles, sobretudo metal.</item>
+        <item>Alimentação do radar entre 9,5 e 15,5 V: ligue um carregador a uma bateria fraca.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>À frente: suspenda o fio de prumo no centro do emblema e marque o ponto A no chão.</item>
+        <item>Atrás: faça o mesmo no centro do emblema e marque o ponto B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Fixe um cordel no ponto B, estique-o para a frente e mova a ponta livre até passar exatamente sobre A. Uma linha laser faz o mesmo.</item>
+        <item>Nessa linha, meça {5m} à frente de A e marque o ponto C.</item>
+        <item>Sempre B, C e depois A: um cordel preso em A pode desviar-se.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Fixe o refletor num tripé, a {710mm} do chão.</item>
+        <item>Nivele-o com a bolha do tripé.</item>
+        <item>Suspenda o fio de prumo sob o refletor e leve-o até ao ponto C.</item>
+        <item>Confirme: o lado refletor está virado para o carro.</item>
+        <item>Volte a verificar a altura e o nível.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Ignição ligada, motor parado: as suas vibrações estragam a medição.</item>
+        <item>Caixa em P, ou ponto morto numa manual.</item>
+        <item>Ninguém entra, abre uma porta ou toca no carro até ao fim.</item>
+        <item>Não desligue a ignição durante a calibração.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>O refletor está mal colocado.</item>
+        <item>Os pontos A, B ou C estão mal marcados.</item>
+        <item>O radar está mal montado.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>O refletor: a {710mm} de altura, nivelado, virado para o carro.</item>
+        <item>As marcas e o cordel: B, C, A numa só linha, {5m} de A a C.</item>
+        <item>O radar e o suporte: apertados, direitos, sem empenos.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Outra coisa perto do refletor devolve as ondas.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Retire todos os objetos refletores em redor do refletor: ferramentas, latas, portas metálicas, carros estacionados.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>O refletor moveu-se à frente do radar durante a medição.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>O tripé está firme: sem vento, sem fio de prumo solto, ninguém por perto.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>A alimentação do radar está fora de 9,5 a 15,5 V.</item>
+        <item>Está demasiado frio ou demasiado quente.</item>
+        <item>O radar, o emblema ou o refletor estão sujos.</item>
+        <item>O refletor está empenado.</item>
+        <item>Nenhum refletor no campo do radar.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>A tensão: ligue um carregador à bateria.</item>
+        <item>A temperatura: entre {-30} e {60C}.</item>
+        <item>Limpe o radar, o emblema e o refletor.</item>
+        <item>Substitua um refletor empenado.</item>
+        <item>O local, a altura e a direção do refletor.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>O carro moveu-se: uma porta, alguém a entrar, uma roda a rodar.</item>
+        <item>Observado no carro de ensaio: nenhum alvo à frente do radar.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automática: alavanca em P. Manual: alavanca em ponto morto.</item>
+        <item>Travão de estacionamento acionado, portas fechadas, ninguém no carro.</item>
+        <item>O refletor está no lugar.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>O radar e o módulo de controlo do veículo não comunicam corretamente.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Leia o radar de novo antes de outra tentativa.</item>
+        <item>Leia os códigos de avaria dos outros módulos com uma ferramenta de diagnóstico completa.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Um refletor de radar: sem ele não há calibração.</item>
+        <item>Adaptador OBD ligado, ignição ligada, motor desligado.</item>
+        <item>Outras apps OBD fechadas.</item>
+    </string-array>
+    <string name="unit_metres">Metros</string>
+    <string name="unit_feet">Pés e polegadas</string>
+    <string name="code_stored">%1$s (memorizado)</string>
+    <string name="trouble_no_cable">O cabo não responde. Force a paragem das outras apps OBD (OBDrift incluída), desligue o cabo do carro e do telemóvel durante 5 segundos e volte a ligá-lo: primeiro no carro.</string>
+    <string name="start_usb">Começar com o cabo USB</string>
+    <string name="other_adapter">Usar outro adaptador</string>
+    <string name="privacy">Política de privacidade</string>
+</resources>

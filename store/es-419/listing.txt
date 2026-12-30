@@ -1,0 +1,34 @@
+TITLE
+MRCC Calibration
+
+SHORT DESCRIPTION
+Realinea un radar Mazda atorado en C1A67-78. Gratis y de código abierto.
+
+FULL DESCRIPTION
+¿El radar del control de crucero de tu Mazda marca C1A67-78 y ninguna herramienta logra iniciar la calibración?
+
+El código regresa justo después de borrarlo e impide el inicio. Las herramientas que esperan 15 segundos llegan demasiado tarde. MRCC Calibration borra los códigos del radar e inicia de inmediato la calibración del propio radar.
+
+QUÉ HACE
+• Lee los números de parte y los códigos de falla del radar
+• Inicia la inicialización del radar y su calibración (aiming)
+• Modo directo para un radar atorado en C1A67-78, modo estándar para los demás
+• Muestra cómo colocar el reflector, paso a paso, en metros o en pies
+• Explica los códigos de error y qué revisar
+• Demo sin auto
+
+QUÉ NECESITAS
+• Un Mazda con radar delantero de primera generación
+• Un adaptador OBD: probado en un auto con OBDLink MX, CX y EX (cable USB)
+• Un reflector de radar, colocado como indique tu manual de taller. Sin él no hay calibración.
+
+EXPERIMENTAL
+Hasta ahora, una calibración completa se ha logrado en un solo auto: un Mazda 6 2.2D 2014, radar GHP9-67Y1X. Otros radares pueden responder distinto.
+Este radar también sirve para el frenado de emergencia: mal alineado, puede frenar tarde o sin motivo. Úsalo bajo tu propio riesgo.
+
+PRIVADO
+Sin cuenta, sin permiso de Internet. Los registros se quedan en tu teléfono a menos que los compartas.
+
+Código abierto (AGPL-3.0): https://github.com/VeVrX/mrcc-calibration
+
+Herramienta independiente, sin relación con Mazda ni aprobada por ella. Mazda es una marca de su propietario. De los creadores de OBDrift.

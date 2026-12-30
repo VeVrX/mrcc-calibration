@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MRCC Calibration</string>
+    <string name="log_subject">Jurnal MRCC Calibration</string>
+    <string name="intro">Realiniază radarul frontal al unei Mazda blocat pe codul C1A67-78.</string>
+    <string name="powered_by">OBDrift Garage · Cu tehnologie OBDrift</string>
+    <string name="demo_banner">DEMO: nicio mașină nu este conectată</string>
+    <string name="demo_name">Mașină demo</string>
+    <string name="demo">Explorați fără mașină</string>
+    <string name="connecting">Conectare la mașină…</string>
+    <string name="searching">Se caută…</string>
+    <string name="share_log">Distribuiți ultimul jurnal</string>
+    <string name="safety">Înainte de a începe</string>
+    <string name="safety_note">Instrument experimental. Acest radar frânează și în caz de urgență: dacă este aliniat greșit, poate frâna târziu sau fără motiv.</string>
+    <string name="not_mazda">Instrument independent, fără legătură cu Mazda. Fără garanție: utilizați pe propriul risc. Nu răspundem pentru niciun fel de daune.</string>
+    <string name="trouble_no_link">Adaptorul nu a răspuns. Verificați dacă este conectat și dacă nicio altă aplicație nu îl folosește.</string>
+    <string name="trouble_lost">Legătura cu adaptorul s-a pierdut. Conectați din nou.</string>
+    <string name="trouble_unfit">Acest adaptor refuză o comandă de care radarul are nevoie. Copiile ieftine de ELM327 fac adesea asta: încercați alt adaptor.</string>
+    <string name="trouble_no_radar">Mașina răspunde, dar niciun radar nu răspunde. Verificați dacă este pus contactul. Această mașină poate să nu aibă radar frontal sau să aibă unul din altă generație.</string>
+    <string name="radar">Radar</string>
+    <string name="radar_fault">Axa radarului deviată</string>
+    <string name="radar_fault_note">Radarul cere să fie orientat din nou.</string>
+    <string name="radar_ok">Fără defect de axă</string>
+    <string name="radar_ok_note">Radarul nu cere calibrare. Faceți una doar dacă a fost demontat, înlocuit sau lovit.</string>
+    <string name="radar_other">Radar necunoscut aplicației</string>
+    <string name="radar_other_note">Codul piesei nu este al unui radar Mazda, deci nu i se va trimite nimic.</string>
+    <string name="part">Cod piesă</string>
+    <string name="part_proven">Deja calibrat cu această metodă</string>
+    <string name="part_unproven">Încă netestat cu această metodă</string>
+    <string name="codes">Coduri de defect</string>
+    <string name="none">niciunul</string>
+    <string name="car">Mașina</string>
+    <string name="engine">Turația motorului</string>
+    <string name="engine_note">rpm, trebuie să fie 0</string>
+    <string name="speed">Viteza</string>
+    <string name="battery">Alimentarea radarului</string>
+    <string name="battery_weak">slabă: conectați un redresor</string>
+    <string name="block_moving">Mașina este în mișcare.</string>
+    <string name="block_engine">Opriți motorul și puneți din nou contactul.</string>
+    <string name="block_unknown">Mașina nu a transmis turația, viteza sau tensiunea. Fără ele nu se pornește nimic.</string>
+    <string name="block_battery">Bateria este prea slabă. Conectați un redresor.</string>
+    <string name="mode">Cum se pornește</string>
+    <string name="mode_standard">Mod standard</string>
+    <string name="mode_standard_note">Așteaptă 15 secunde, apoi pornește, ca instrumentul producătorului. Nu șterge nimic.</string>
+    <string name="mode_direct">Mod direct</string>
+    <string name="mode_direct_note">Șterge codurile radarului și pornește imediat. Pentru un radar a cărui calibrare eșuează cu „condiții neîndeplinite” deoarece C1A67-78 tot revine.</string>
+    <string name="what">Ce faceți</string>
+    <string name="aim">Calibrați radarul (aiming)</string>
+    <string name="aim_note">Măsoară reflectorul din fața mașinii și memorează noua axă.</string>
+    <string name="init">Inițializați radarul</string>
+    <string name="init_note">Funcția „System Initialize” a radarului, ca în instrumentul producătorului. Nu înlocuiește calibrarea.</string>
+    <string name="recheck">Citiți din nou</string>
+    <string name="reading">Se citește…</string>
+    <string name="prepare_aim">Așezați reflectorul</string>
+    <string name="prepare_init">Inițializați radarul</string>
+    <string name="prepare_aim_note">Nu vă grăbiți: radarul memorează direcția în care vede reflectorul.</string>
+    <string name="metres">m</string>
+    <string name="target_seen">Țintă văzută la</string>
+    <string name="target_none">Nicio țintă</string>
+    <string name="target_angle">unghi %1$s°</string>
+    <string name="target_none_note">Radarul nu vede nimic în fața sa. Fără țintă, calibrarea eșuează (codul 7 la mașina pe care a fost încercată).</string>
+    <string name="checklist">Verificați personal</string>
+    <string name="check_engine">Contact pus, motor oprit</string>
+    <string name="check_brake">Cutia în P sau punct mort, frâna de parcare trasă</string>
+    <string name="check_doors">Uși și capotă închise, nimeni în mașină sau atingând-o</string>
+    <string name="check_target">Reflectorul este la locul lui, măsurat și la nivel</string>
+    <string name="check_clear">Nimic altceva în zona liberă, mai ales metal</string>
+    <string name="check_erase">Sunt de acord cu ștergerea codurilor de defect ale radarului</string>
+    <string name="check_unproven">Știu că această metodă nu a fost încercată pe radarul meu</string>
+    <string name="start_aim">Porniți calibrarea</string>
+    <string name="start_init">Porniți inițializarea</string>
+    <string name="back">Înapoi</string>
+    <string name="resting">Așteptare %1$d s</string>
+    <string name="starting">Se pornește…</string>
+    <string name="running_aim">Radarul măsoară…</string>
+    <string name="running_init">Radarul se inițializează…</string>
+    <string name="running_note">Nu atingeți mașina, ținta sau contactul. Poate dura un minut.</string>
+    <string name="passed_aim">Calibrare reușită</string>
+    <string name="passed_aim_note">Radarul a acceptat noua axă.</string>
+    <string name="passed_init">Inițializare reușită</string>
+    <string name="passed_init_note">Radarul poate avea încă nevoie de calibrare: citiți-l din nou.</string>
+    <string name="next">Verificați că rămâne</string>
+    <string name="next_steps">1. Luați contactul cel puțin 15 secunde.\n2. Puneți-l din nou, cu motorul oprit.\n3. Conectați din nou: C1A67-78 trebuie să fi dispărut.</string>
+    <string name="drive_carefully">La primul drum, păstrați distanța și fiți gata să frânați singur.</string>
+    <string name="failed">Nereușit: cod radar %1$d</string>
+    <string name="failed_init_note">Radarul a rulat inițializarea, dar nu a finalizat-o. Citiți din nou radarul înainte de o nouă încercare.</string>
+    <string name="refused">Radarul a refuzat pornirea</string>
+    <string name="refused_standard_note">Răspuns %1$s. Așa se întâmplă când C1A67-78 tot revine. Încercați modul direct.</string>
+    <string name="refused_direct_note">Răspuns %1$s. Verificați contactul, cutia de viteze și bateria, apoi încercați din nou.</string>
+    <string name="try_direct">Încercați modul direct</string>
+    <string name="blocked">Nepornit</string>
+    <string name="no_result">Rezultat necunoscut</string>
+    <string name="no_result_note">Radarul a pornit, dar rezultatul nu a venit. Luați și puneți contactul, conectați din nou și citiți codurile. Până atunci, nu vă bazați pe frânarea de urgență.</string>
+    <string name="no_answer">Radarul nu mai răspunde</string>
+    <string name="no_answer_note">Funcția nu a fost pornită. Verificați contactul și adaptorul, apoi încercați din nou.</string>
+    <string name="again">Încercați din nou</string>
+    <string name="back_to_radar">Înapoi la radar</string>
+    <string name="get_obdrift">Vedeți aplicația</string>
+    <string name="usb">Cablu USB</string>
+    <string name="usb_none">Niciun cablu conectat. Cablurile OBDLink EX, ELS27 și alte cabluri ELM327 se conectează la portul USB al telefonului, cu un adaptor OTG dacă e nevoie.</string>
+    <string name="paired">Adaptoare asociate (Bluetooth clasic)</string>
+    <string name="paired_none">Nimic asociat încă. Asociați mai întâi adaptorul în setările Bluetooth (OBDLink MX: apăsați butonul).</string>
+    <string name="pair_new">Asociați un adaptor în setările Bluetooth</string>
+    <string name="ble">Adaptoare Bluetooth LE (OBDLink CX, vLinker…)</string>
+    <string name="scan_again">Căutați din nou</string>
+    <string name="bluetooth_why">Aplicația are nevoie de permisiunea Dispozitive din apropiere pentru a comunica cu un adaptor Bluetooth. Se conectează numai la cel ales de dumneavoastră.</string>
+    <string name="bluetooth_allow">Permiteți Bluetooth</string>
+    <string name="bluetooth_off">Bluetooth este dezactivat.</string>
+    <string name="bluetooth_settings">Deschideți setările Bluetooth</string>
+    <string name="which">Ce adaptoare funcționează?</string>
+    <string name="which_show">Afișați lista</string>
+    <string name="which_hide">Ascundeți lista</string>
+    <string name="link_classic">Bluetooth clasic</string>
+    <string name="link_ble">Bluetooth LE</string>
+    <string name="link_either">Bluetooth clasic sau LE</string>
+    <string name="link_usb">Cablu USB</string>
+    <string name="status_tested">Testat</string>
+    <string name="status_expected">Ar trebui să meargă</string>
+    <string name="status_clone">Copiile diferă</string>
+    <string name="status_unsupported">Merge doar cu aplicația producătorului</string>
+    <string name="choose">Alegeți adaptorul OBD</string>
+    <string name="ble_note">Nu le asociați în setările Android: alegeți-l pe al dumneavoastră aici.</string>
+    <plurals name="others">
+        <item quantity="one">%d alt dispozitiv</item>
+        <item quantity="few">%d alte dispozitive</item>
+        <item quantity="other">%d de alte dispozitive</item>
+    </plurals>
+    <string name="software">Software și calibrare</string>
+    <string name="not_read">necitite</string>
+    <string name="radar_unread">Coduri de defect necitite</string>
+    <string name="radar_unread_note">Radarul a răspuns, dar nu și-a listat codurile. Citiți din nou.</string>
+    <string name="mode_direct_warning">Aceasta nu este procedura standard a producătorului.</string>
+    <string name="live">Ce vede radarul</string>
+    <string name="live_note">Mutați reflectorul doar dacă măsurătorile au fost greșite: hotărăște axa mașinii, nu punctul.</string>
+    <string name="guide_source">Pentru Mazda cu radar frontal de primă generație. Dacă manualul de atelier indică altă înălțime, folosiți-o pe aceea.</string>
+    <string name="trouble_shared">O altă aplicație folosește acest adaptor, iar răspunsurile se amestecă. Forțați oprirea celorlalte aplicații OBD (și OBDrift), deconectați adaptorul 5 secunde, apoi conectați din nou.</string>
+    <string name="see_guide">Cum se așază reflectorul</string>
+    <string name="obdrift_pitch">Învață ce este normal pentru mașina dumneavoastră și vă anunță când se abate.</string>
+    <string name="guide_place">Alegeți locul</string>
+    <string name="guide_ground">Verificați solul</string>
+    <string name="guide_car">Pregătiți mașina</string>
+    <string name="guide_marks">Marcați punctele A și B</string>
+    <string name="guide_line">Trasați linia, marcați punctul C</string>
+    <string name="guide_stand">Puneți reflectorul peste punctul C</string>
+    <string name="guide_last">Înainte de a porni calibrarea</string>
+    <string name="picture_place">Văzut de sus, spațiul de eliberat începe de la emblemă și se lărgește până la {4m} lățime la {5m}, până la {8m} în față. Din lateral, ajunge la {1.2m} înălțime la {8m}.</string>
+    <string name="ground_level">Același nivel</string>
+    <string name="ground_step">O treaptă</string>
+    <string name="ground_slope">O pantă</string>
+    <string name="picture_marks">Mașina din lateral: un fir cu plumb coboară de la emblema din față până la punctul A de pe sol, altul de la emblema din spate până la punctul B.</string>
+    <string name="guide_picture">Văzut de sus: o linie pornește din punctul B din spatele mașinii, trece prin punctul A de sub emblema din față și ajunge în punctul C, {5m} în față.</string>
+    <string name="picture_stand">Reflectorul pe un trepied la nivel, la {710mm} de sol, cu partea deschisă spre mașină și un fir cu plumb până la punctul C.</string>
+    <string name="to_the_car">mașină</string>
+    <string name="see_all_steps">Vedeți toată procedura</string>
+    <string name="codes_title">Dacă calibrarea eșuează</string>
+    <string name="codes_note">Radarul dă un cod. Ce spune manualul de atelier despre fiecare:</string>
+    <string name="code_row">Cod %1$d: %2$s</string>
+    <string name="causes">Cauze posibile</string>
+    <string name="checks">Ce verificați</string>
+    <string name="code_again">Dacă revine deși totul este în ordine, radarul, suportul lui sau modulul de control al vehiculului poate fi defect: citiți codurile lor de defect.</string>
+    <string name="code_1">reflector în poziție greșită</string>
+    <string name="code_2">reflector la unghi greșit</string>
+    <string name="code_3">mai multe ținte</string>
+    <string name="code_4">ținta s-a mișcat</string>
+    <string name="code_5">nicio țintă</string>
+    <string name="code_7">mașina nu era pregătită</string>
+    <string name="code_8">rezultatul nu a fost memorat</string>
+    <string name="failed_note">Acest cod nu se află în tabelul din manualul de atelier. Verificați locul reflectorului, îndepărtați alte obiecte metalice și nu lăsați pe nimeni să atingă mașina.</string>
+    <string-array name="guide_place_steps">
+        <item>Lăsați {8m} liberi în fața mașinii, pe {4m} lățime.</item>
+        <item>Nimic în spațiul colorat, nici metal, nici plastic: la {8m}, liber până la {1.2m} înălțime.</item>
+        <item>Lucrați între {-30} și {60C}.</item>
+    </string-array>
+    <string-array name="guide_ground_steps">
+        <item>Mașina și reflectorul stau pe același sol plan.</item>
+        <item>Cel mult 1° de pantă, din față în spate și dintr-o parte în alta.</item>
+    </string-array>
+    <string-array name="guide_car_steps">
+        <item>Goliți habitaclul și portbagajul.</item>
+        <item>Aduceți anvelopele la presiunea specificată.</item>
+        <item>Curățați emblema din față și fața radarului. Nimic lipit pe ele, mai ales metal.</item>
+        <item>Alimentarea radarului între 9,5 și 15,5 V: puneți un redresor la o baterie slăbită.</item>
+    </string-array>
+    <string-array name="guide_marks_steps">
+        <item>Față: țineți firul cu plumb în centrul emblemei și marcați punctul A pe sol.</item>
+        <item>Spate: faceți la fel în centrul emblemei și marcați punctul B.</item>
+    </string-array>
+    <string-array name="guide_line_steps">
+        <item>Fixați o sfoară în punctul B, întindeți-o spre față și mutați capătul liber până trece exact peste A. O linie laser face același lucru.</item>
+        <item>Pe acea linie, măsurați {5m} în fața lui A și marcați punctul C.</item>
+        <item>Mereu B, C, apoi A: o sfoară ținută în A poate devia lateral.</item>
+    </string-array>
+    <string-array name="guide_stand_steps">
+        <item>Fixați reflectorul pe un trepied, la {710mm} de sol.</item>
+        <item>Aduceți-l la nivel cu bula trepiedului.</item>
+        <item>Atârnați firul cu plumb sub reflector și aduceți-l peste punctul C.</item>
+        <item>Priviți: partea reflectorizantă este îndreptată spre mașină.</item>
+        <item>Verificați din nou înălțimea și nivelul.</item>
+    </string-array>
+    <string-array name="guide_last_steps">
+        <item>Contact pus, motor oprit: vibrațiile lui strică măsurarea.</item>
+        <item>Cutia în P sau, la cutia manuală, în punct mort.</item>
+        <item>Nimeni nu urcă, nu deschide o ușă și nu atinge mașina până la final.</item>
+        <item>Nu luați contactul în timpul calibrării.</item>
+    </string-array>
+    <string-array name="code_place_causes">
+        <item>Reflectorul este așezat greșit.</item>
+        <item>Punctele A, B sau C sunt marcate greșit.</item>
+        <item>Radarul este montat greșit.</item>
+    </string-array>
+    <string-array name="code_place_checks">
+        <item>Reflectorul: la {710mm} înălțime, la nivel, cu fața spre mașină.</item>
+        <item>Marcajele și sfoara: B, C, A pe o singură linie, {5m} de la A la C.</item>
+        <item>Radarul și suportul lui: strânse, drepte, neîndoite.</item>
+    </string-array>
+    <string-array name="code_3_causes">
+        <item>Altceva de lângă reflector trimite undele înapoi.</item>
+    </string-array>
+    <string-array name="code_3_checks">
+        <item>Îndepărtați orice obiect reflectorizant din jurul reflectorului: scule, bidoane, uși metalice, mașini parcate.</item>
+    </string-array>
+    <string-array name="code_4_causes">
+        <item>Reflectorul s-a mișcat în fața radarului în timpul măsurării.</item>
+    </string-array>
+    <string-array name="code_4_checks">
+        <item>Trepiedul stă ferm: fără vânt, fără fir cu plumb care se leagănă, nimeni în apropiere.</item>
+    </string-array>
+    <string-array name="code_5_causes">
+        <item>Alimentarea radarului este în afara intervalului 9,5 – 15,5 V.</item>
+        <item>Este prea frig sau prea cald.</item>
+        <item>Radarul, emblema sau reflectorul este murdar.</item>
+        <item>Reflectorul este îndoit.</item>
+        <item>Niciun reflector în câmpul radarului.</item>
+    </string-array>
+    <string-array name="code_5_checks">
+        <item>Tensiunea: puneți un redresor la baterie.</item>
+        <item>Temperatura: între {-30} și {60C}.</item>
+        <item>Curățați radarul, emblema și reflectorul.</item>
+        <item>Înlocuiți un reflector îndoit.</item>
+        <item>Locul, înălțimea și orientarea reflectorului.</item>
+    </string-array>
+    <string-array name="code_7_causes">
+        <item>Mașina s-a mișcat: o ușă, cineva care urcă, o roată care se învârte.</item>
+        <item>Constatat la mașina de test: nicio țintă în fața radarului.</item>
+    </string-array>
+    <string-array name="code_7_checks">
+        <item>Automată: selectorul în P. Manuală: maneta în punct mort.</item>
+        <item>Frâna de parcare trasă, uși închise, nimeni în mașină.</item>
+        <item>Reflectorul este la locul lui.</item>
+    </string-array>
+    <string-array name="code_8_causes">
+        <item>Radarul și modulul de control al vehiculului nu comunică corect.</item>
+    </string-array>
+    <string-array name="code_8_checks">
+        <item>Citiți din nou radarul înainte de o nouă încercare.</item>
+        <item>Citiți codurile de defect ale celorlalte module cu un tester de diagnoză complet.</item>
+    </string-array>
+    <string-array name="before">
+        <item>Un reflector radar: fără el nu există calibrare.</item>
+        <item>Adaptor OBD conectat, contact pus, motor oprit.</item>
+        <item>Celelalte aplicații OBD închise.</item>
+    </string-array>
+    <string name="unit_metres">Metri</string>
+    <string name="unit_feet">Picioare și inci</string>
+    <string name="code_stored">%1$s (memorat)</string>
+    <string name="trouble_no_cable">Cablul nu răspunde. Forțați oprirea celorlalte aplicații OBD (și OBDrift), deconectați cablul de la mașină și de la telefon 5 secunde, apoi conectați-l din nou: întâi la mașină.</string>
+    <string name="start_usb">Începeți cu cablul USB</string>
+    <string name="other_adapter">Folosiți alt adaptor</string>
+    <string name="privacy">Politica de confidențialitate</string>
+</resources>
