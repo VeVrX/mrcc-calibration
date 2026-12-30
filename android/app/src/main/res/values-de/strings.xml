@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Der Radar verlangt keine Kalibrierung. Führen Sie nur eine durch, wenn er ausgebaut, ersetzt oder angestoßen wurde.</string>
     <string name="radar_other">Radar der App unbekannt</string>
     <string name="radar_other_note">Seine Teilenummer ist nicht die eines Mazda-Radars, daher wird nichts an ihn gesendet.</string>
-    <string name="part">Teilenummer</string>
+    <string name="part">Fahrzeugsteuergerät</string>
     <string name="part_proven">Mit dieser Methode kalibriert</string>
     <string name="part_unproven">Mit dieser Methode noch nicht erprobt</string>
     <string name="codes">Fehlercodes</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Mit USB-Kabel starten</string>
     <string name="other_adapter">Anderen Adapter verwenden</string>
     <string name="privacy">Datenschutzerklärung</string>
+    <string name="module_update">Mazda hat festgestellt, dass die Software des Fahrzeugsteuergeräts auf langen Fahrten C1A67-78 auslösen kann, bei einigen 2012 und 2013 für die USA gebauten Mazda 6. Das Update verhindert, dass der Fehler wiederkommt, richtet den Radar aber nicht neu aus: Dafür braucht es die Kalibrierung. Fragen Sie einen Händler, ob Ihr Auto es hat.</string>
 </resources>

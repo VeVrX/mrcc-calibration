@@ -23,7 +23,7 @@ CZEGO POTRZEBUJESZ
 • Reflektor radarowy, ustawiony zgodnie z instrukcją warsztatową. Bez niego nie ma kalibracji.
 
 WERSJA EKSPERYMENTALNA
-Pełna kalibracja powiodła się dotąd w jednym aucie: Mazda 6 2.2D z 2014 roku, radar GHP9-67Y1X. Inne radary mogą odpowiadać inaczej.
+Pełna kalibracja powiodła się dotąd w jednym aucie: Mazda 6 2.2D z 2014 roku, moduł sterujący GHP9-67Y1X. Inne radary mogą odpowiadać inaczej.
 Ten radar obsługuje też hamowanie awaryjne: źle ustawiony może zahamować za późno albo bez powodu. Używasz na własne ryzyko.
 
 PRYWATNOŚĆ

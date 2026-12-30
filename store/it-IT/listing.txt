@@ -23,7 +23,7 @@ COSA SERVE
 • Un riflettore radar, posizionato come indica il tuo manuale d’officina. Senza, niente calibrazione.
 
 SPERIMENTALE
-Finora una calibrazione completa è riuscita su una sola auto: una Mazda 6 2.2D del 2014, radar GHP9-67Y1X. Altri radar possono rispondere diversamente.
+Finora una calibrazione completa è riuscita su una sola auto: una Mazda 6 2.2D del 2014, modulo di controllo del veicolo GHP9-67Y1X. Altri radar possono rispondere diversamente.
 Questo radar serve anche alla frenata di emergenza: se allineato male, può frenare in ritardo o senza motivo. Usalo a tuo rischio.
 
 PRIVACY

@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar kalibrasyon istemiyor. Yalnızca söküldüyse, değiştirildiyse veya darbe aldıysa yapın.</string>
     <string name="radar_other">Uygulamanın tanımadığı bir radar</string>
     <string name="radar_other_note">Parça numarası bir Mazda radarına ait değil, bu yüzden ona hiçbir şey gönderilmeyecek.</string>
-    <string name="part">Parça numarası</string>
+    <string name="part">Araç kontrol modülü</string>
     <string name="part_proven">Bu uygulamanın yöntemiyle kalibre edildi</string>
     <string name="part_unproven">Bu yöntemle henüz denenmedi</string>
     <string name="codes">Arıza kodları</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">USB kabloyla başla</string>
     <string name="other_adapter">Başka adaptör kullan</string>
     <string name="privacy">Gizlilik politikası</string>
+    <string name="module_update">Mazda, ABD için 2012 ve 2013 yıllarında üretilen bazı Mazda 6 araçlarda, araç kontrol modülü yazılımının uzun yolculuklarda C1A67-78 koduna yol açabildiğini tespit etti. Güncelleme arızanın geri gelmesini önler, ancak radarı yeniden hizalamaz: bunun için kalibrasyon gerekir. Aracınızda bu güncellemenin olup olmadığını yetkili servise sorun.</string>
 </resources>

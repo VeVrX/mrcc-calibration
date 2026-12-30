@@ -23,7 +23,7 @@ KAS JUMS VAJADZĪGS
 • Radara stūra atstarotājs, novietots tā, kā norādīts jūsu remonta rokasgrāmatā. Bez tā kalibrēšana nav iespējama.
 
 EKSPERIMENTĀLI
-Līdz šim pilna kalibrēšana ir izdevusies tikai vienā automašīnā: 2014. gada Mazda 6 2.2D, radars GHP9-67Y1X. Citi radari var atbildēt citādi.
+Līdz šim pilna kalibrēšana ir izdevusies tikai vienā automašīnā: 2014. gada Mazda 6 2.2D, vadības bloks GHP9-67Y1X. Citi radari var atbildēt citādi.
 Šis radars nodrošina arī ārkārtas bremzēšanu: ja tas ir slikti noregulēts, tas var bremzēt par vēlu vai bez iemesla. Lietojat uz savu risku.
 
 PRIVĀTUMS

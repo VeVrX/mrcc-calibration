@@ -24,7 +24,7 @@
     <string name="radar_ok_note">रडार कैलिब्रेशन नहीं माँग रहा। कैलिब्रेशन तभी करें जब रडार निकाला गया हो, बदला गया हो या उसे चोट लगी हो।</string>
     <string name="radar_other">ऐप इस रडार को नहीं पहचानता</string>
     <string name="radar_other_note">इसका पार्ट नंबर Mazda रडार का नहीं है, इसलिए इसे कुछ नहीं भेजा जाएगा।</string>
-    <string name="part">पार्ट नंबर</string>
+    <string name="part">वाहन कंट्रोल मॉड्यूल</string>
     <string name="part_proven">इस ऐप के तरीके से कैलिब्रेट हो चुका है</string>
     <string name="part_unproven">इस तरीके से अभी आज़माया नहीं गया</string>
     <string name="codes">फ़ॉल्ट कोड</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">USB केबल से शुरू करें</string>
     <string name="other_adapter">दूसरा अडैप्टर इस्तेमाल करें</string>
     <string name="privacy">प्राइवेसी पॉलिसी</string>
+    <string name="module_update">Mazda ने पाया कि वाहन के कंट्रोल मॉड्यूल का सॉफ़्टवेयर लंबे सफ़र में C1A67-78 पैदा कर सकता है, अमेरिका के लिए 2012 और 2013 में बनी कुछ Mazda 6 कारों में। इसका अपडेट खराबी को लौटने से रोकता है, लेकिन रडार को दोबारा सीध में नहीं लाता: उसके लिए कैलिब्रेशन ज़रूरी है। डीलर से पूछें कि आपकी कार में यह अपडेट हुआ है या नहीं।</string>
 </resources>

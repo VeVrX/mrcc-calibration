@@ -23,7 +23,7 @@ WAT JE NODIG HEBT
 • Een radarreflector, geplaatst zoals je werkplaatshandboek zegt. Zonder is er geen kalibratie.
 
 EXPERIMENTEEL
-Een volledige kalibratie is tot nu toe op één auto geslaagd: een Mazda 6 2.2D uit 2014, radar GHP9-67Y1X. Andere radars kunnen anders reageren.
+Een volledige kalibratie is tot nu toe op één auto geslaagd: een Mazda 6 2.2D uit 2014, regeleenheid GHP9-67Y1X. Andere radars kunnen anders reageren.
 Deze radar dient ook voor de noodremfunctie: slecht uitgelijnd kan hij te laat of zonder reden remmen. Gebruik op eigen risico.
 
 PRIVÉ

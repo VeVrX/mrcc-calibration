@@ -23,7 +23,7 @@ NE GEREKİR
 • Servis el kitabınızın belirttiği şekilde yerleştirilmiş bir radar reflektörü. O olmadan kalibrasyon olmaz.
 
 DENEYSEL
-Şimdiye kadar tam kalibrasyon yalnızca bir araçta başarılı oldu: 2014 model Mazda 6 2.2D, radar GHP9-67Y1X. Diğer radarlar farklı yanıt verebilir.
+Şimdiye kadar tam kalibrasyon yalnızca bir araçta başarılı oldu: 2014 model Mazda 6 2.2D, araç kontrol modülü GHP9-67Y1X. Diğer radarlar farklı yanıt verebilir.
 Bu radar acil frenlemeye de hizmet eder: yanlış hizalanırsa geç veya boş yere fren yapabilir. Kullanım riski size aittir.
 
 GİZLİLİK

@@ -27,7 +27,8 @@ sealed interface Answer {
 }
 
 /**
- * [hardware] and [software]: the part numbers the radar gives; the end of the second (---44) is its calibration.
+ * [hardware] and [software]: the part numbers given at 764. Mazda's bulletins (01-016/14) call GHP9-67Y1X the
+ * vehicle control module's, not the radar sensor's (GHP9-67XA1); the end of the second (---44) is its calibration.
  * [codes] null: the radar did not list them, which is not "no codes".
  * [stored]: those of them only kept in memory, not failing now. After the calibration of 2026-12-29 the radar still
  * held C1A67-54 so (status 08); the fault itself, C1A67-78, had status 8A.
@@ -38,8 +39,10 @@ data class Radar(val hardware: String?, val software: String?, val codes: List<S
      * their own radar, and nothing may be written to those.
      */
     val isMazda: Boolean get() = listOfNotNull(hardware, software).any { MAZDA_RADAR.containsMatchIn(it) }
-    /** The one radar a full calibration was seen passing on (2026-12-29). */
+    /** The one module a full calibration was seen passing on (2026-12-29). */
     val isProven: Boolean get() = hardware?.startsWith("GHP9-67Y1X") == true
+    /** Mazda's update against C1A67-78 on long drives is in: bulletin 01-016/14 checks it by the 44 at the end. */
+    val hasUpdate: Boolean get() = software?.let { it.startsWith("GHP9-67Y10") && it.endsWith("44") } == true
     val axisFault: Boolean get() = codes.orEmpty().any { it.startsWith("C1A67") && it !in stored }
 
     private companion object { val MAZDA_RADAR = Regex("^[A-Z0-9]{4}-67Y") }

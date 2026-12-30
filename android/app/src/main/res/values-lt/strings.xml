@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radaras neprašo kalibravimo. Atlikite jį tik jei radaras buvo nuimtas, pakeistas ar sutrenktas.</string>
     <string name="radar_other">Programėlei nežinomas radaras</string>
     <string name="radar_other_note">Jo detalės numeris nėra Mazda radaro, todėl jam nieko nebus siunčiama.</string>
-    <string name="part">Detalės numeris</string>
+    <string name="part">Automobilio valdymo blokas</string>
     <string name="part_proven">Jau kalibruotas šiuo būdu</string>
     <string name="part_unproven">Šiuo būdu dar nebandytas</string>
     <string name="codes">Gedimų kodai</string>
@@ -268,4 +268,5 @@
     <string name="start_usb">Pradėti su USB kabeliu</string>
     <string name="other_adapter">Naudoti kitą adapterį</string>
     <string name="privacy">Privatumo politika</string>
+    <string name="module_update">Mazda nustatė, kad automobilio valdymo bloko programinė įranga per ilgas keliones gali sukelti C1A67-78 kai kuriuose Mazda 6, pagamintuose 2012 ir 2013 m. JAV rinkai. Atnaujinimas neleidžia gedimui sugrįžti, bet radaro iš naujo nenustato: tam reikia kalibravimo. Paklauskite atstovo, ar jis įdiegtas jūsų automobilyje.</string>
 </resources>

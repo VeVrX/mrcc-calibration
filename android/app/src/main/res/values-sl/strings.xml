@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar ne zahteva kalibracije. Opravite jo le, če je bil odstranjen, zamenjan ali je dobil udarec.</string>
     <string name="radar_other">Radar, ki ga aplikacija ne pozna</string>
     <string name="radar_other_note">Njegova številka dela ni številka radarja Mazda, zato se vanj ne bo poslalo nič.</string>
-    <string name="part">Številka dela</string>
+    <string name="part">Krmilni modul vozila</string>
     <string name="part_proven">Kalibriran po metodi te aplikacije</string>
     <string name="part_unproven">Ta metoda na njem še ni bila preizkušena</string>
     <string name="codes">Kode napak</string>
@@ -268,4 +268,5 @@
     <string name="start_usb">Začni s kablom USB</string>
     <string name="other_adapter">Uporabi drug adapter</string>
     <string name="privacy">Pravilnik o zasebnosti</string>
+    <string name="module_update">Mazda je ugotovila, da lahko programska oprema krmilnega modula vozila na dolgih vožnjah povzroči C1A67-78 pri nekaterih vozilih Mazda 6, izdelanih v letih 2012 in 2013 za ZDA. Posodobitev prepreči, da bi se napaka vrnila, vendar radarja ne poravna znova: za to je potrebna kalibracija. Pri trgovcu preverite, ali jo vaš avto ima.</string>
 </resources>

@@ -103,6 +103,7 @@ private fun ColumnScope.RadarPage(m: RadarModel) {
     InfoRow(stringResource(R.string.software), r.software ?: "–", style = Type.Note)
     InfoRow(stringResource(R.string.codes), r.codes?.map { if (it in r.stored) stringResource(R.string.code_stored, it) else it }?.joinToString("\n")?.ifEmpty { stringResource(R.string.none) } ?: stringResource(R.string.not_read),
         color = if (r.codes?.isEmpty() == true) ink.text else ink.late, style = Type.Note)
+    if (r.isMazda && r.axisFault && !r.hasUpdate) Note(stringResource(R.string.module_update), modifier = Modifier.padding(top = 6.dp))
     Section(stringResource(R.string.car))
     InfoRow(stringResource(R.string.engine), c.rpm?.toString() ?: "–", stringResource(R.string.engine_note), if (c.rpm == 0) ink.text else ink.danger)
     InfoRow(stringResource(R.string.speed), c.speedKmh?.toString() ?: "–", "km/h", if (c.speedKmh == 0) ink.text else ink.danger)
@@ -209,6 +210,7 @@ private fun ColumnScope.Result(m: RadarModel, onShare: () -> Unit) {
         Section(stringResource(R.string.next))
         Text(stringResource(R.string.next_steps), color = ink.text, style = Type.Name)
         Note(stringResource(R.string.drive_carefully), ink.late, Modifier.padding(top = 10.dp))
+        if (m.radar?.hasUpdate == false) Note(stringResource(R.string.module_update), modifier = Modifier.padding(top = 10.dp))
     }
     Spacer(Modifier.height(10.dp))
     if (o is Outcome.Refused && m.mode == Mode.STANDARD && m.connected)

@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar tidak minta dikalibrasi. Lakukan hanya jika radar pernah dilepas, diganti, atau terbentur.</string>
     <string name="radar_other">Radar tidak dikenal aplikasi</string>
     <string name="radar_other_note">Nomor suku cadangnya bukan milik radar Mazda, jadi tidak ada yang akan dikirim kepadanya.</string>
-    <string name="part">Nomor suku cadang</string>
+    <string name="part">Modul kontrol kendaraan</string>
     <string name="part_proven">Sudah dikalibrasi dengan metode aplikasi ini</string>
     <string name="part_unproven">Belum dicoba dengan metode ini</string>
     <string name="codes">Kode gangguan</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">Mulai dengan kabel USB</string>
     <string name="other_adapter">Gunakan adaptor lain</string>
     <string name="privacy">Kebijakan privasi</string>
+    <string name="module_update">Mazda menemukan bahwa perangkat lunak modul kontrol kendaraan dapat memicu C1A67-78 pada perjalanan jauh, pada sebagian Mazda 6 buatan 2012 dan 2013 untuk AS. Pembaruannya mencegah gangguan muncul lagi, tetapi tidak meluruskan ulang radar: untuk itu perlu kalibrasi. Tanyakan ke dealer apakah mobil Anda sudah mendapatkannya.</string>
 </resources>

@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar tidak meminta penentukuran. Lakukannya hanya jika radar pernah ditanggalkan, diganti atau terlanggar.</string>
     <string name="radar_other">Radar tidak dikenali aplikasi</string>
     <string name="radar_other_note">Nombor alat gantinya bukan milik radar Mazda, jadi tiada apa akan dihantar kepadanya.</string>
-    <string name="part">Nombor alat ganti</string>
+    <string name="part">Modul kawalan kenderaan</string>
     <string name="part_proven">Pernah ditentukur dengan kaedah aplikasi ini</string>
     <string name="part_unproven">Belum dicuba dengan kaedah ini</string>
     <string name="codes">Kod kerosakan</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">Mula dengan kabel USB</string>
     <string name="other_adapter">Guna penyesuai lain</string>
     <string name="privacy">Dasar privasi</string>
+    <string name="module_update">Mazda mendapati perisian modul kawalan kenderaan boleh mencetuskan C1A67-78 semasa perjalanan jauh, pada sesetengah Mazda 6 yang dibina pada 2012 dan 2013 untuk AS. Kemas kininya menghalang kerosakan daripada berulang, tetapi tidak menjajarkan semula radar: untuk itu penentukuran diperlukan. Tanya pengedar sama ada kereta anda sudah menerimanya.</string>
 </resources>

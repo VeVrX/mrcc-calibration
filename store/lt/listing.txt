@@ -23,7 +23,7 @@ KO JUMS REIKIA
 • Kampinio radaro reflektoriaus, pastatyto taip, kaip nurodyta jūsų remonto vadove. Be jo kalibravimas neįmanomas.
 
 EKSPERIMENTINĖ
-Kol kas visas kalibravimas pavyko tik viename automobilyje: 2014 m. Mazda 6 2.2D, radaras GHP9-67Y1X. Kiti radarai gali atsakyti kitaip.
+Kol kas visas kalibravimas pavyko tik viename automobilyje: 2014 m. Mazda 6 2.2D, valdymo blokas GHP9-67Y1X. Kiti radarai gali atsakyti kitaip.
 Šis radaras taip pat atsakingas už avarinį stabdymą: blogai nukreiptas jis gali stabdyti per vėlai arba be reikalo. Naudojate savo rizika.
 
 PRIVATUMAS

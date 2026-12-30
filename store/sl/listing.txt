@@ -23,7 +23,7 @@ KAJ POTREBUJETE
 • Radarski reflektor, postavljen po navodilih vašega servisnega priročnika. Brez njega ni kalibracije.
 
 POSKUSNO
-Celotna kalibracija je doslej uspela na enem avtu: Mazda 6 2.2D iz leta 2014, radar GHP9-67Y1X. Drugi radarji se lahko odzovejo drugače.
+Celotna kalibracija je doslej uspela na enem avtu: Mazda 6 2.2D iz leta 2014, krmilni modul GHP9-67Y1X. Drugi radarji se lahko odzovejo drugače.
 Ta radar skrbi tudi za zaviranje v sili: če je slabo poravnan, lahko zavre prepozno ali brez razloga. Uporabljate na lastno odgovornost.
 
 ZASEBNOST

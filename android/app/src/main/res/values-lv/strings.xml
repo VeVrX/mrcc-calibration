@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radars neprasa kalibrēšanu. Veiciet to tikai tad, ja radars ir noņemts, nomainīts vai saņēmis triecienu.</string>
     <string name="radar_other">Lietotnei nezināms radars</string>
     <string name="radar_other_note">Tā detaļas numurs nav Mazda radara numurs, tāpēc tam nekas netiks sūtīts.</string>
-    <string name="part">Detaļas numurs</string>
+    <string name="part">Automašīnas vadības bloks</string>
     <string name="part_proven">Jau kalibrēts ar šo metodi</string>
     <string name="part_unproven">Ar šo metodi vēl nav mēģināts</string>
     <string name="codes">Kļūdu kodi</string>
@@ -267,4 +267,5 @@
     <string name="start_usb">Sākt ar USB kabeli</string>
     <string name="other_adapter">Lietot citu adapteri</string>
     <string name="privacy">Privātuma politika</string>
+    <string name="module_update">Mazda konstatēja, ka automašīnas vadības bloka programmatūra garos braucienos var izraisīt C1A67-78 dažām Mazda 6, kas ražotas 2012. un 2013. gadā ASV tirgum. Atjauninājums neļauj kļūdai atgriezties, bet radaru no jauna nenoregulē: tam vajadzīga kalibrēšana. Jautājiet pārstāvim, vai jūsu automašīnai tas ir uzstādīts.</string>
 </resources>

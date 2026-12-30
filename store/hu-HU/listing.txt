@@ -23,7 +23,7 @@ MI KELL HOZZÁ
 • Radarreflektor, a javítási kézikönyv szerint elhelyezve. Nélküle nincs kalibrálás.
 
 KÍSÉRLETI
-Teljes kalibrálás eddig egyetlen autón sikerült: 2014-es Mazda 6 2.2D, radar: GHP9-67Y1X. Más radarok másként válaszolhatnak.
+Teljes kalibrálás eddig egyetlen autón sikerült: 2014-es Mazda 6 2.2D, vezérlőegység: GHP9-67Y1X. Más radarok másként válaszolhatnak.
 Ez a radar a vészfékezést is szolgálja: rosszul beállítva későn vagy indokolatlanul fékezhet. Saját felelősségére használja.
 
 ADATVÉDELEM

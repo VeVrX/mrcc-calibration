@@ -23,7 +23,7 @@ Kod se vraća odmah nakon brisanja i blokira pokretanje. Alati koji čekaju 15 s
 • Radarski reflektor, postavljen prema vašem servisnom priručniku. Bez njega nema kalibracije.
 
 EKSPERIMENTALNO
-Potpuna kalibracija zasad je uspjela na jednom autu: Mazda 6 2.2D iz 2014., radar GHP9-67Y1X. Drugi radari mogu odgovoriti drukčije.
+Potpuna kalibracija zasad je uspjela na jednom autu: Mazda 6 2.2D iz 2014., upravljački modul GHP9-67Y1X. Drugi radari mogu odgovoriti drukčije.
 Ovaj radar služi i za kočenje u nuždi: loše poravnat, može zakočiti prekasno ili bez razloga. Koristite na vlastitu odgovornost.
 
 PRIVATNOST

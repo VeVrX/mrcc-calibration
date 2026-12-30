@@ -24,7 +24,7 @@
     <string name="radar_ok_note">El radar no pide calibración. Hazla solo si se ha desmontado, sustituido o golpeado.</string>
     <string name="radar_other">Radar desconocido para la app</string>
     <string name="radar_other_note">Su referencia no es la de un radar Mazda, así que no se le enviará nada.</string>
-    <string name="part">Referencia</string>
+    <string name="part">Módulo de control del vehículo</string>
     <string name="part_proven">Ya calibrado con este método</string>
     <string name="part_unproven">Aún no probado con este método</string>
     <string name="codes">Códigos de avería</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Empezar con el cable USB</string>
     <string name="other_adapter">Usar otro adaptador</string>
     <string name="privacy">Política de privacidad</string>
+    <string name="module_update">Mazda ha comprobado que el software del módulo de control del vehículo puede provocar C1A67-78 en viajes largos, en algunos Mazda 6 fabricados en 2012 y 2013 para EE. UU. La actualización evita que la avería vuelva, pero no realinea el radar: para eso hace falta la calibración. Pregunta en un concesionario si tu coche la tiene.</string>
 </resources>

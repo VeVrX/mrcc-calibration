@@ -23,7 +23,7 @@ BẠN CẦN GÌ
 • Một tấm phản xạ radar, đặt đúng theo sổ tay sửa chữa. Không có thì không hiệu chuẩn được.
 
 THỬ NGHIỆM
-Cho đến nay mới có một xe hiệu chuẩn trọn vẹn thành công: Mazda 6 2.2D đời 2014, radar GHP9-67Y1X. Radar khác có thể phản hồi khác.
+Cho đến nay mới có một xe hiệu chuẩn trọn vẹn thành công: Mazda 6 2.2D đời 2014, mô-đun điều khiển xe GHP9-67Y1X. Radar khác có thể phản hồi khác.
 Radar này cũng phục vụ phanh khẩn cấp: nếu căn chỉnh sai, nó có thể phanh trễ hoặc phanh vô cớ. Tự chịu rủi ro khi sử dụng.
 
 RIÊNG TƯ

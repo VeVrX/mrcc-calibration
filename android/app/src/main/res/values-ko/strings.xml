@@ -24,7 +24,7 @@
     <string name="radar_ok_note">레이더가 캘리브레이션을 요청하지 않습니다. 탈거, 교체 또는 충격을 받은 경우에만 실시하세요.</string>
     <string name="radar_other">이 앱이 알지 못하는 레이더</string>
     <string name="radar_other_note">부품 번호가 Mazda 레이더의 번호가 아니므로 아무것도 전송하지 않습니다.</string>
-    <string name="part">부품 번호</string>
+    <string name="part">차량 컨트롤 모듈</string>
     <string name="part_proven">이 앱의 방식으로 캘리브레이션 확인됨</string>
     <string name="part_unproven">이 방식으로는 아직 시도되지 않음</string>
     <string name="codes">고장 코드</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">USB 케이블로 시작</string>
     <string name="other_adapter">다른 어댑터 사용</string>
     <string name="privacy">개인정보처리방침</string>
+    <string name="module_update">Mazda는 미국용으로 2012년과 2013년에 생산된 일부 Mazda 6에서 차량 컨트롤 모듈의 소프트웨어가 장거리 주행 중 C1A67-78을 일으킬 수 있음을 확인했습니다. 업데이트는 고장이 다시 나타나는 것을 막지만 레이더를 다시 정렬하지는 않습니다. 정렬하려면 캘리브레이션이 필요합니다. 내 차에 적용되었는지 딜러에게 문의하세요.</string>
 </resources>

@@ -23,7 +23,7 @@ Kód sa hneď po vymazaní vráti a spustenie zablokuje. Nástroje, ktoré čaka
 • Radarový odrážač umiestnený podľa vašej dielenskej príručky. Bez neho kalibrácia nie je možná.
 
 EXPERIMENTÁLNE
-Úplná kalibrácia zatiaľ prebehla úspešne na jedinom aute: Mazda 6 2.2D z roku 2014, radar GHP9-67Y1X. Iné radary môžu reagovať inak.
+Úplná kalibrácia zatiaľ prebehla úspešne na jedinom aute: Mazda 6 2.2D z roku 2014, riadiaca jednotka GHP9-67Y1X. Iné radary môžu reagovať inak.
 Tento radar slúži aj na núdzové brzdenie: zle nastavený môže brzdiť neskoro alebo bezdôvodne. Používate na vlastné riziko.
 
 SÚKROMIE

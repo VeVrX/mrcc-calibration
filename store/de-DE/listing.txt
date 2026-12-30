@@ -23,7 +23,7 @@ WAS SIE BRAUCHEN
 • Einen Radarreflektor, aufgestellt nach Ihrem Werkstatthandbuch. Ohne ihn keine Kalibrierung.
 
 EXPERIMENTELL
-Eine vollständige Kalibrierung ist bisher an einem Auto gelungen: ein Mazda 6 2.2D von 2014, Radar GHP9-67Y1X. Andere Radare können anders antworten.
+Eine vollständige Kalibrierung ist bisher an einem Auto gelungen: ein Mazda 6 2.2D von 2014, Fahrzeugsteuergerät GHP9-67Y1X. Andere Radare können anders antworten.
 Dieser Radar dient auch der Notbremsung: Schlecht ausgerichtet, kann er zu spät oder grundlos bremsen. Nutzung auf eigene Gefahr.
 
 PRIVAT

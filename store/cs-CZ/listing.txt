@@ -23,7 +23,7 @@ CO POTŘEBUJETE
 • Radarový odražeč umístěný podle vaší dílenské příručky. Bez něj kalibrace není možná.
 
 EXPERIMENTÁLNÍ
-Úplná kalibrace zatím proběhla úspěšně na jediném autě: Mazda 6 2.2D z roku 2014, radar GHP9-67Y1X. Jiné radary mohou reagovat jinak.
+Úplná kalibrace zatím proběhla úspěšně na jediném autě: Mazda 6 2.2D z roku 2014, řídicí jednotka GHP9-67Y1X. Jiné radary mohou reagovat jinak.
 Tento radar slouží také k nouzovému brzdění: špatně seřízený může brzdit pozdě nebo bezdůvodně. Používáte na vlastní riziko.
 
 SOUKROMÍ

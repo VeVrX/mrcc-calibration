@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radarn begär ingen kalibrering. Gör en bara om den har demonterats, bytts eller fått en stöt.</string>
     <string name="radar_other">Appen känner inte radarn</string>
     <string name="radar_other_note">Artikelnumret tillhör inte en Mazda-radar, så inget skickas till den.</string>
-    <string name="part">Artikelnummer</string>
+    <string name="part">Fordonets styrenhet</string>
     <string name="part_proven">Kalibrerad med appens metod</string>
     <string name="part_unproven">Inte provad med denna metod än</string>
     <string name="codes">Felkoder</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Starta med USB-kabeln</string>
     <string name="other_adapter">Använd en annan adapter</string>
     <string name="privacy">Integritetspolicy</string>
+    <string name="module_update">Mazda har konstaterat att programvaran i fordonets styrenhet kan utlösa C1A67-78 under långa körningar på vissa Mazda 6 byggda 2012 och 2013 för USA. Uppdateringen hindrar att felet kommer tillbaka, men riktar inte in radarn på nytt: det kräver kalibreringen. Fråga en återförsäljare om din bil har fått den.</string>
 </resources>

@@ -23,7 +23,7 @@ DET HÄR BEHÖVER DU
 • En radarreflektor, placerad enligt din verkstadshandbok. Utan den, ingen kalibrering.
 
 EXPERIMENTELL
-En fullständig kalibrering har hittills lyckats på en bil: en Mazda 6 2.2D från 2014, radar GHP9-67Y1X. Andra radarer kan svara annorlunda.
+En fullständig kalibrering har hittills lyckats på en bil: en Mazda 6 2.2D från 2014, styrenhet GHP9-67Y1X. Andra radarer kan svara annorlunda.
 Den här radarn används även för nödbromsning: är den dåligt inriktad kan den bromsa för sent eller utan anledning. Användning på egen risk.
 
 PRIVAT

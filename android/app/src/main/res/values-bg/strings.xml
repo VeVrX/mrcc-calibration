@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Радарът не изисква калибриране. Правете го само ако е бил свалян, сменян или ударен.</string>
     <string name="radar_other">Радар, непознат за приложението</string>
     <string name="radar_other_note">Каталожният му номер не е на радар на Mazda, затова нищо няма да му бъде изпратено.</string>
-    <string name="part">Каталожен номер</string>
+    <string name="part">Управляващ модул на автомобила</string>
     <string name="part_proven">Вече калибриран по този метод</string>
     <string name="part_unproven">Още не е пробван с този метод</string>
     <string name="codes">Кодове на грешки</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Започнете с USB кабела</string>
     <string name="other_adapter">Друг адаптер</string>
     <string name="privacy">Политика за поверителност</string>
+    <string name="module_update">Mazda е установила, че софтуерът на управляващия модул на автомобила може да предизвика C1A67-78 при дълго шофиране при някои Mazda 6, произведени през 2012 и 2013 г. за САЩ. Актуализацията предотвратява връщането на повредата, но не настройва радара отново: за това е нужно калибрирането. Попитайте дилър дали автомобилът ви я има.</string>
 </resources>

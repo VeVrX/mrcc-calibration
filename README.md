@@ -32,7 +32,7 @@ Routines: `30 21` initialisation, `20 2F` aiming. The result is read with `31 03
 
 ## What it was proven on
 
-One car: a 2014 Mazda 6 2.2D with radar `GHP9-67Y1X-G`, through an OBDLink MX. Aiming passed on
+One car: a 2014 Mazda 6 2.2D with vehicle control module `GHP9-67Y1X-G`, through an OBDLink MX. Aiming passed on
 2026-12-29 in direct mode, at 12.2 V. The same radar refused every start made without a
 recent clear, and accepted one 3.1 s after it. Code 7 came back when no target was in
 front of the car, though the manual gives it another meaning.
@@ -44,9 +44,18 @@ they were not checked for other models.
 That run was made with the prototype this app was rebuilt from. Tell us how other radars answer: the
 app can share its log, which holds no VIN.
 
+## The software update from Mazda
+
+On some 2014 Mazda 6 sold in the USA, the vehicle control module's software could set C1A67-78 on long
+drives: bulletin [01-016/14](https://static.nhtsa.gov/odi/tsbs/2014/SB-10059443-0335.pdf) and service program
+[SSPA1](https://static.nhtsa.gov/odi/tsbs/2016/MC-10117762-9999.pdf). The update stops the fault coming back;
+it does not realign the radar, and Mazda asks for the aiming after it when C1A67-78 was stored. Its software
+number then ends in 44 (`GHP9-67Y10---44`): the app reads it, and mentions the update only when it is not found.
+The car above had it, installed by its owner with FORScan, and its aiming was still refused: that refusal is what this app gets past.
+
 ## What the app will not do
 
-- Write anything unless the part number is that of a Mazda radar (`xxxx-67Yxx`).
+- Write anything unless the part number is one of Mazda's for this system (`xxxx-67Yxx`).
 - Start while the car moves, the engine runs, or either is unknown.
 - Send a free command: `RadarCar.ALLOWED` lists every request to the car.
 

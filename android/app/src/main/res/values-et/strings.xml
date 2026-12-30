@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar ei nõua kalibreerimist. Tee seda ainult siis, kui radar on eemaldatud, vahetatud või saanud löögi.</string>
     <string name="radar_other">Rakendusele tundmatu radar</string>
     <string name="radar_other_note">Selle osanumber ei ole Mazda radari oma, seega ei saadeta sellele midagi.</string>
-    <string name="part">Osanumber</string>
+    <string name="part">Sõiduki juhtplokk</string>
     <string name="part_proven">Selle meetodiga juba kalibreeritud</string>
     <string name="part_unproven">Selle meetodiga veel proovimata</string>
     <string name="codes">Veakoodid</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Alusta USB-kaabliga</string>
     <string name="other_adapter">Kasuta teist adapterit</string>
     <string name="privacy">Privaatsuspoliitika</string>
+    <string name="module_update">Mazda on leidnud, et sõiduki juhtploki tarkvara võib pikkadel sõitudel põhjustada koodi C1A67-78 mõnel USA jaoks 2012. ja 2013. aastal toodetud Mazda 6 autol. Uuendus hoiab ära vea naasmise, kuid ei joonda radarit uuesti: selleks on vaja kalibreerimist. Küsige esindusest, kas teie autol on see tehtud.</string>
 </resources>

@@ -24,7 +24,7 @@
     <string name="radar_ok_note">The radar does not ask for a calibration. Do one only if it was removed, replaced or knocked.</string>
     <string name="radar_other">Not a radar this app knows</string>
     <string name="radar_other_note">Its part number is not that of a Mazda radar, so nothing will be sent to it.</string>
-    <string name="part">Part number</string>
+    <string name="part">Vehicle control module</string>
     <string name="part_proven">Calibrated with this app’s method</string>
     <string name="part_unproven">Not tried yet with this method</string>
     <string name="codes">Fault codes</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Start with the USB cable</string>
     <string name="other_adapter">Use another adapter</string>
     <string name="privacy">Privacy policy</string>
+    <string name="module_update">Mazda found that the software of the vehicle control module can cause C1A67-78 on long drives, on some Mazda 6 built in 2012 and 2013 for the USA. Its update stops the fault coming back, but does not realign the radar: that takes the calibration. Ask a dealer whether your car has it.</string>
 </resources>

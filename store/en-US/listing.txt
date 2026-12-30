@@ -23,7 +23,7 @@ WHAT YOU NEED
 • A radar reflector, placed as your workshop manual says. Without it, no calibration.
 
 EXPERIMENTAL
-A full calibration has passed on one car so far: a 2014 Mazda 6 2.2D, radar GHP9-67Y1X. Other radars may answer differently.
+A full calibration has passed on one car so far: a 2014 Mazda 6 2.2D, vehicle control module GHP9-67Y1X. Other radars may answer differently.
 This radar also serves the emergency braking: badly aligned, it may brake late or for nothing. Use at your own risk.
 
 PRIVATE

@@ -23,7 +23,7 @@ CE QU'IL VOUS FAUT
 • Un réflecteur radar, placé comme le dit votre manuel d'atelier. Sans lui, pas de calibration.
 
 EXPÉRIMENTAL
-Une calibration complète a réussi sur une seule voiture pour l'instant : une Mazda 6 2.2D de 2014, radar GHP9-67Y1X. D'autres radars peuvent répondre autrement.
+Une calibration complète a réussi sur une seule voiture pour l'instant : une Mazda 6 2.2D de 2014, module de contrôle du véhicule GHP9-67Y1X. D'autres radars peuvent répondre autrement.
 Ce radar sert aussi au freinage d'urgence : mal aligné, il peut freiner trop tard ou sans raison. À vos risques.
 
 PRIVÉ

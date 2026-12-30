@@ -24,7 +24,7 @@
     <string name="radar_ok_note">เรดาร์ไม่ได้ขอให้ปรับเทียบ ให้ทำเฉพาะเมื่อมีการถอด เปลี่ยน หรือถูกกระแทก</string>
     <string name="radar_other">เรดาร์ที่แอปนี้ไม่รู้จัก</string>
     <string name="radar_other_note">หมายเลขอะไหล่ไม่ใช่ของเรดาร์ Mazda จึงจะไม่ส่งสิ่งใดไปยังเรดาร์นี้</string>
-    <string name="part">หมายเลขอะไหล่</string>
+    <string name="part">กล่องควบคุมรถ</string>
     <string name="part_proven">เคยปรับเทียบด้วยวิธีของแอปนี้แล้ว</string>
     <string name="part_unproven">ยังไม่เคยลองด้วยวิธีนี้</string>
     <string name="codes">รหัสข้อขัดข้อง</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">เริ่มด้วยสาย USB</string>
     <string name="other_adapter">ใช้อะแดปเตอร์อื่น</string>
     <string name="privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="module_update">Mazda พบว่าซอฟต์แวร์ของกล่องควบคุมรถอาจทำให้เกิด C1A67-78 เมื่อขับทางไกล ใน Mazda 6 บางคันที่ผลิตในปี 2012 และ 2013 สำหรับสหรัฐฯ การอัปเดตช่วยป้องกันไม่ให้ข้อขัดข้องกลับมา แต่ไม่ได้ปรับแนวเรดาร์ใหม่: ต้องทำการปรับเทียบ โปรดสอบถามศูนย์บริการว่ารถของคุณได้รับการอัปเดตแล้วหรือไม่</string>
 </resources>

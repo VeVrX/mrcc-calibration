@@ -23,7 +23,7 @@ APA YANG ANDA PERLUKAN
 • Reflektor radar, diletakkan mengikut manual bengkel anda. Tanpanya tiada penentukuran.
 
 PERCUBAAN
-Setakat ini penentukuran penuh berjaya pada sebuah kereta sahaja: Mazda 6 2.2D 2014, radar GHP9-67Y1X. Radar lain mungkin menjawab secara berbeza.
+Setakat ini penentukuran penuh berjaya pada sebuah kereta sahaja: Mazda 6 2.2D 2014, modul kawalan kenderaan GHP9-67Y1X. Radar lain mungkin menjawab secara berbeza.
 Radar ini juga digunakan untuk brek kecemasan: jika tersalah jajar, ia mungkin membrek lewat atau tanpa sebab. Guna atas risiko anda sendiri.
 
 PRIVASI

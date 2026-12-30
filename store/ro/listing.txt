@@ -23,7 +23,7 @@ DE CE AVEȚI NEVOIE
 • Un reflector radar, așezat așa cum indică manualul de atelier. Fără el nu există calibrare.
 
 EXPERIMENTAL
-Până acum, o calibrare completă a reușit pe o singură mașină: o Mazda 6 2.2D din 2014, radar GHP9-67Y1X. Alte radare pot răspunde diferit.
+Până acum, o calibrare completă a reușit pe o singură mașină: o Mazda 6 2.2D din 2014, modul de control al vehiculului GHP9-67Y1X. Alte radare pot răspunde diferit.
 Acest radar servește și la frânarea de urgență: dacă este aliniat greșit, poate frâna târziu sau fără motiv. Utilizați pe propriul risc.
 
 CONFIDENȚIALITATE

@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Tutka ei pyydä kalibrointia. Tee se vain, jos tutka on irrotettu, vaihdettu tai saanut iskun.</string>
     <string name="radar_other">Sovellus ei tunne tutkaa</string>
     <string name="radar_other_note">Sen osanumero ei ole Mazdan tutkan, joten sille ei lähetetä mitään.</string>
-    <string name="part">Osanumero</string>
+    <string name="part">Ajoneuvon ohjainyksikkö</string>
     <string name="part_proven">Kalibroitu tällä menetelmällä</string>
     <string name="part_unproven">Ei vielä kokeiltu tällä menetelmällä</string>
     <string name="codes">Vikakoodit</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Aloita USB-kaapelilla</string>
     <string name="other_adapter">Käytä toista sovitinta</string>
     <string name="privacy">Tietosuojakäytäntö</string>
+    <string name="module_update">Mazda on todennut, että ajoneuvon ohjainyksikön ohjelmisto voi aiheuttaa koodin C1A67-78 pitkillä ajomatkoilla joissakin Yhdysvaltoihin vuosina 2012 ja 2013 valmistetuissa Mazda 6 -autoissa. Päivitys estää vikaa palaamasta, mutta ei suuntaa tutkaa uudelleen: siihen tarvitaan kalibrointi. Kysy jälleenmyyjältä, onko autosi saanut sen.</string>
 </resources>

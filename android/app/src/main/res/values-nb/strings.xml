@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radaren ber ikke om kalibrering. Utfør den bare hvis radaren har vært demontert, byttet eller fått et støt.</string>
     <string name="radar_other">Appen kjenner ikke radaren</string>
     <string name="radar_other_note">Delenummeret tilhører ikke en Mazda-radar, så ingenting sendes til den.</string>
-    <string name="part">Delenummer</string>
+    <string name="part">Bilens styreenhet</string>
     <string name="part_proven">Kalibrert med denne metoden</string>
     <string name="part_unproven">Ikke prøvd med denne metoden ennå</string>
     <string name="codes">Feilkoder</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Start med USB-kabelen</string>
     <string name="other_adapter">Bruk en annen adapter</string>
     <string name="privacy">Personvernerklæring</string>
+    <string name="module_update">Mazda har funnet at programvaren i bilens styreenhet kan utløse C1A67-78 på lange turer, på noen Mazda 6 bygget i 2012 og 2013 for USA. Oppdateringen hindrer at feilen kommer tilbake, men retter ikke inn radaren på nytt: det krever kalibreringen. Spør en forhandler om bilen din har fått den.</string>
 </resources>

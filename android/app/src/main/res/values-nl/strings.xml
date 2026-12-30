@@ -24,7 +24,7 @@
     <string name="radar_ok_note">De radar vraagt niet om kalibratie. Doe het alleen als hij is gedemonteerd, vervangen of aangestoten.</string>
     <string name="radar_other">Radar onbekend voor de app</string>
     <string name="radar_other_note">Het onderdeelnummer is niet van een Mazda-radar, dus er wordt niets naartoe gestuurd.</string>
-    <string name="part">Onderdeelnummer</string>
+    <string name="part">Regeleenheid van het voertuig</string>
     <string name="part_proven">Gekalibreerd met deze methode</string>
     <string name="part_unproven">Nog niet geprobeerd met deze methode</string>
     <string name="codes">Foutcodes</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Starten met de USB-kabel</string>
     <string name="other_adapter">Andere adapter gebruiken</string>
     <string name="privacy">Privacybeleid</string>
+    <string name="module_update">Mazda heeft vastgesteld dat de software van de regeleenheid van het voertuig op lange ritten C1A67-78 kan veroorzaken, bij sommige Mazda 6-modellen die in 2012 en 2013 voor de VS zijn gebouwd. De update voorkomt dat de fout terugkomt, maar lijnt de radar niet opnieuw uit: daarvoor is de kalibratie nodig. Vraag een dealer of uw auto de update heeft.</string>
 </resources>

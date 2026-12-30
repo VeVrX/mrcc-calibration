@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar không yêu cầu hiệu chuẩn. Chỉ hiệu chuẩn khi radar đã được tháo, thay mới hoặc bị va đập.</string>
     <string name="radar_other">Radar ứng dụng không nhận biết</string>
     <string name="radar_other_note">Mã phụ tùng không phải của radar Mazda, nên sẽ không có gì được gửi đến nó.</string>
-    <string name="part">Mã phụ tùng</string>
+    <string name="part">Mô-đun điều khiển xe</string>
     <string name="part_proven">Đã hiệu chuẩn được bằng cách của ứng dụng này</string>
     <string name="part_unproven">Chưa thử bằng cách này</string>
     <string name="codes">Mã lỗi</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">Bắt đầu với cáp USB</string>
     <string name="other_adapter">Dùng bộ chuyển đổi khác</string>
     <string name="privacy">Chính sách quyền riêng tư</string>
+    <string name="module_update">Mazda phát hiện phần mềm của mô-đun điều khiển xe có thể gây ra C1A67-78 khi chạy đường dài, trên một số xe Mazda 6 sản xuất năm 2012 và 2013 cho thị trường Mỹ. Bản cập nhật giúp lỗi không quay lại, nhưng không căn chỉnh lại radar: việc đó cần hiệu chuẩn. Hãy hỏi đại lý xem xe của bạn đã được cập nhật chưa.</string>
 </resources>

@@ -78,6 +78,9 @@ class RadarCarTest {
         assertEquals(listOf("C1A67-78"), r.codes)
         assertTrue(r.isProven && r.isMazda && r.axisFault)
         assertFalse(r.copy(hardware = "KD49-67Y1X", software = null).isProven)
+        assertTrue(r.hasUpdate)
+        assertFalse(r.copy(software = "GHP9-67Y10---43").hasUpdate)
+        assertFalse(r.copy(software = null).hasUpdate)
     }
 
     @Test fun unreadCodesAreNotNoCodes() = runBlocking {

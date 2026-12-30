@@ -24,7 +24,7 @@
     <string name="radar_ok_note">雷达没有要求校准。只有在雷达拆卸、更换或受到撞击后才需要校准。</string>
     <string name="radar_other">本应用不认识的雷达</string>
     <string name="radar_other_note">其零件号不是 Mazda 雷达的零件号，因此不会向它发送任何内容。</string>
-    <string name="part">零件号</string>
+    <string name="part">车辆控制模块</string>
     <string name="part_proven">已用本应用的方法校准成功</string>
     <string name="part_unproven">尚未用此方法尝试过</string>
     <string name="codes">故障码</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">使用 USB 数据线开始</string>
     <string name="other_adapter">使用其他适配器</string>
     <string name="privacy">隐私政策</string>
+    <string name="module_update">Mazda 发现，在 2012 年和 2013 年为美国市场生产的部分 Mazda 6 上，车辆控制模块的软件可能在长途行驶时引发 C1A67-78。更新可防止故障再次出现，但不会重新对准雷达：这需要校准。请向经销商确认您的车是否已更新。</string>
 </resources>

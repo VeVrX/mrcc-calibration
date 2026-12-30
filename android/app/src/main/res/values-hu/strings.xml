@@ -24,7 +24,7 @@
     <string name="radar_ok_note">A radar nem kér kalibrálást. Csak akkor végezze el, ha ki volt szerelve, kicserélték vagy ütés érte.</string>
     <string name="radar_other">Az alkalmazás nem ismeri ezt a radart</string>
     <string name="radar_other_note">Az alkatrészszáma nem Mazda radaré, ezért semmit nem küldünk neki.</string>
-    <string name="part">Alkatrészszám</string>
+    <string name="part">A jármű vezérlőegysége</string>
     <string name="part_proven">Kalibrálva az alkalmazás módszerével</string>
     <string name="part_unproven">Ezzel a módszerrel még nem próbálták</string>
     <string name="codes">Hibakódok</string>
@@ -266,4 +266,5 @@
     <string name="start_usb">Indítás USB-kábellel</string>
     <string name="other_adapter">Másik adapter használata</string>
     <string name="privacy">Adatvédelmi irányelvek</string>
+    <string name="module_update">A Mazda megállapította, hogy a jármű vezérlőegységének szoftvere hosszú utakon C1A67-78 kódot okozhat egyes, az USA számára 2012-ben és 2013-ban gyártott Mazda 6 autókon. A frissítés megakadályozza, hogy a hiba visszatérjen, de nem állítja be újra a radart: ahhoz a kalibrálás kell. Kérdezze meg a márkakereskedőt, hogy az autója megkapta-e.</string>
 </resources>

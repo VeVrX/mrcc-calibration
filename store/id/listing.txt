@@ -23,7 +23,7 @@ YANG ANDA BUTUHKAN
 • Reflektor radar, dipasang sesuai buku manual bengkel Anda. Tanpa itu tidak ada kalibrasi.
 
 EKSPERIMENTAL
-Sejauh ini kalibrasi penuh baru berhasil pada satu mobil: Mazda 6 2.2D tahun 2014, radar GHP9-67Y1X. Radar lain bisa menjawab berbeda.
+Sejauh ini kalibrasi penuh baru berhasil pada satu mobil: Mazda 6 2.2D tahun 2014, modul kontrol kendaraan GHP9-67Y1X. Radar lain bisa menjawab berbeda.
 Radar ini juga melayani pengereman darurat: jika salah disetel, pengereman bisa terlambat atau terjadi tanpa sebab. Gunakan dengan risiko sendiri.
 
 PRIVASI

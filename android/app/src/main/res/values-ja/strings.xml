@@ -24,7 +24,7 @@
     <string name="radar_ok_note">レーダーはキャリブレーションを要求していません。取り外し、交換、または衝撃があった場合にのみ実施してください。</string>
     <string name="radar_other">このアプリが対応していないレーダー</string>
     <string name="radar_other_note">部品番号が Mazda のレーダーのものではないため、このレーダーには何も送信しません。</string>
-    <string name="part">部品番号</string>
+    <string name="part">車両コントロールモジュール</string>
     <string name="part_proven">このアプリの方法でキャリブレーション実績あり</string>
     <string name="part_unproven">この方法はまだ試されていません</string>
     <string name="codes">故障コード</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">USB ケーブルで始める</string>
     <string name="other_adapter">別のアダプターを使う</string>
     <string name="privacy">プライバシーポリシー</string>
+    <string name="module_update">Mazda によると、米国向けに2012年と2013年に生産された一部の Mazda 6 では、車両コントロールモジュールのソフトウェアが原因で、長距離走行時に C1A67-78 が発生することがあります。更新版は再発を防ぎますが、レーダーの向きは直しません。それにはキャリブレーションが必要です。お車が更新済みかどうか販売店に確認してください。</string>
 </resources>

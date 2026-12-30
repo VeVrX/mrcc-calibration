@@ -24,7 +24,7 @@
     <string name="radar_ok_note">Radar kalibráciu nežiada. Urobte ju len vtedy, ak bol demontovaný, vymenený alebo dostal úder.</string>
     <string name="radar_other">Radar, ktorý aplikácia nepozná</string>
     <string name="radar_other_note">Jeho číslo dielu nepatrí radaru Mazda, takže sa doň nič neodošle.</string>
-    <string name="part">Číslo dielu</string>
+    <string name="part">Riadiaca jednotka vozidla</string>
     <string name="part_proven">Skalibrovaný metódou tejto aplikácie</string>
     <string name="part_unproven">Táto metóda na ňom ešte nebola skúšaná</string>
     <string name="codes">Chybové kódy</string>
@@ -268,4 +268,5 @@
     <string name="start_usb">Začať s káblom USB</string>
     <string name="other_adapter">Použiť iný adaptér</string>
     <string name="privacy">Zásady ochrany súkromia</string>
+    <string name="module_update">Mazda zistila, že softvér riadiacej jednotky vozidla môže pri dlhých jazdách vyvolať C1A67-78 na niektorých autách Mazda 6 vyrobených v rokoch 2012 a 2013 pre USA. Aktualizácia bráni návratu poruchy, ale radar znova nenastaví: na to je potrebná kalibrácia. Spýtajte sa predajcu, či ju vaše auto má.</string>
 </resources>

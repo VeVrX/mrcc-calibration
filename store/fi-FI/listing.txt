@@ -23,7 +23,7 @@ MITÄ TARVITSET
 • Tutkaheijastimen, asetettuna korjaamokäsikirjasi mukaan. Ilman sitä ei voi kalibroida.
 
 KOKEELLINEN
-Täysi kalibrointi on toistaiseksi onnistunut yhdessä autossa: Mazda 6 2.2D vuodelta 2014, tutka GHP9-67Y1X. Muut tutkat voivat vastata eri tavalla.
+Täysi kalibrointi on toistaiseksi onnistunut yhdessä autossa: Mazda 6 2.2D vuodelta 2014, ohjainyksikkö GHP9-67Y1X. Muut tutkat voivat vastata eri tavalla.
 Tämä tutka hoitaa myös hätäjarrutuksen: väärin suunnattuna se voi jarruttaa myöhään tai turhaan. Käytät omalla vastuullasi.
 
 YKSITYINEN

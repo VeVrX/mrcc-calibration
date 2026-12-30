@@ -24,7 +24,7 @@
     <string name="radar_ok_note">雷達未要求校正。只有在雷達拆裝、更換或受到撞擊後才需要校正。</string>
     <string name="radar_other">本應用程式不認得的雷達</string>
     <string name="radar_other_note">其零件號碼並非 Mazda 雷達的號碼，因此不會向它傳送任何內容。</string>
-    <string name="part">零件號碼</string>
+    <string name="part">車輛控制模組</string>
     <string name="part_proven">已用本應用程式的方法校正成功</string>
     <string name="part_unproven">尚未用此方法試過</string>
     <string name="codes">故障碼</string>
@@ -265,4 +265,5 @@
     <string name="start_usb">使用 USB 傳輸線開始</string>
     <string name="other_adapter">使用其他轉接器</string>
     <string name="privacy">隱私權政策</string>
+    <string name="module_update">Mazda 發現，在 2012 年和 2013 年為美國市場生產的部分 Mazda 6 上，車輛控制模組的軟體可能在長途行駛時引發 C1A67-78。更新可防止故障再次出現，但不會重新對準雷達：這需要校正。請向經銷商確認您的車是否已更新。</string>
 </resources>

@@ -23,7 +23,7 @@ MIDA VAJAD
 • Radari nurkpeegeldi, paigutatud nii, nagu sinu remondijuhend ütleb. Ilma selleta kalibreerida ei saa.
 
 KATSELINE
-Seni on täielik kalibreerimine õnnestunud ainult ühel autol: 2014. aasta Mazda 6 2.2D, radar GHP9-67Y1X. Teised radarid võivad vastata teisiti.
+Seni on täielik kalibreerimine õnnestunud ainult ühel autol: 2014. aasta Mazda 6 2.2D, juhtplokk GHP9-67Y1X. Teised radarid võivad vastata teisiti.
 See radar teenindab ka hädapidurdust: halvasti joondatuna võib see pidurdada hilja või põhjuseta. Kasutad omal vastutusel.
 
 PRIVAATSUS
